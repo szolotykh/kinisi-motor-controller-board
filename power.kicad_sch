@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Power")
-		(date "05/14/2001")
-		(rev "1")
+		(date "2026-09-09")
+		(rev "0.3.1")
 		(company "VsReality ")
 		(comment 1 "TPS54331 breakout")
 		(comment 2 "DC-DC Converter")

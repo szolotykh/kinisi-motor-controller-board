@@ -3598,7 +3598,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
 			(at 151.13 83.82 0)
 			(effects
 				(font
@@ -3638,7 +3638,29 @@
 				)
 			)
 		)
-	)
+	(property "LCSC Part #" "C22387982"
+			(at 151.13 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+(property "Part Evaluation" "47uF, 35V SMD capacitor matches the PCB 5x5.4 mm SMD footprint and capacitance/voltage requirement; schematic footprint field intentionally unchanged."
+			(at 151.13 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 142.24 83.82 180)
@@ -3807,7 +3829,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
 			(at 127 83.82 0)
 			(effects
 				(font
@@ -3847,7 +3869,29 @@
 				)
 			)
 		)
-	)
+	(property "LCSC Part #" "C22387982"
+			(at 127 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+(property "Part Evaluation" "47uF, 35V SMD capacitor matches the PCB 5x5.4 mm SMD footprint and capacitance/voltage requirement; schematic footprint field intentionally unchanged."
+			(at 127 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 118.11 83.82 180)
@@ -4016,7 +4060,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
 			(at 100.33 83.82 0)
 			(effects
 				(font
@@ -4056,7 +4100,29 @@
 				)
 			)
 		)
-	)
+	(property "LCSC Part #" "C22387982"
+			(at 100.33 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+(property "Part Evaluation" "47uF, 35V SMD capacitor matches the PCB 5x5.4 mm SMD footprint and capacitance/voltage requirement; schematic footprint field intentionally unchanged."
+			(at 100.33 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 91.44 83.82 180)
@@ -4225,7 +4291,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.4"
 			(at 76.2 83.82 0)
 			(effects
 				(font
@@ -4265,7 +4331,29 @@
 				)
 			)
 		)
-	)
+	(property "LCSC Part #" "C22387982"
+			(at 76.2 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+(property "Part Evaluation" "47uF, 35V SMD capacitor matches the PCB 5x5.4 mm SMD footprint and capacitance/voltage requirement; schematic footprint field intentionally unchanged."
+			(at 76.2 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 67.31 83.82 180)

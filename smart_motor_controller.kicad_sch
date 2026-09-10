@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Smart motor controller")
-		(date "2021-04-24")
-		(rev "Sergey")
+		(date "2026-09-09")
+		(rev "0.3.1")
 		(company "VsReality")
 	)
 	(lib_symbols
@@ -4858,17 +4858,7 @@
 		)
 		(uuid "3cd22875-9e02-4698-9b59-8657b8b2a1e6")
 	)
-	(text "App note: AN4879"
-		(exclude_from_sim no)
-		(at 231.14 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5aaf31d4-aa35-48f5-8089-66d7b99dde94")
-	)
+
 	(text "Status LED"
 		(exclude_from_sim no)
 		(at 153.67 166.37 0)
@@ -5114,18 +5104,8 @@
 		(color 0 0 0 0)
 		(uuid "b0367801-8cd2-47f6-8cde-2637c011fd74")
 	)
-	(junction
-		(at 226.06 86.36)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b3bc5b99-a6f8-4635-bbb9-ecb6fc77affd")
-	)
-	(junction
-		(at 236.22 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d15f6fb4-194c-4f8d-bbe2-855cf360aa74")
-	)
+
+
 	(junction
 		(at 41.91 77.47)
 		(diameter 0)
@@ -5140,10 +5120,7 @@
 		(at 38.1 142.24)
 		(uuid "0b71fcae-9387-4bef-94bd-7587a788f1de")
 	)
-	(no_connect
-		(at 233.68 81.28)
-		(uuid "0fcc2c21-ba34-4501-b0de-58b7679593f5")
-	)
+
 	(no_connect
 		(at 38.1 175.26)
 		(uuid "3dad5d2d-fc7d-44b8-8519-c1bfc3155dbe")
@@ -5172,10 +5149,7 @@
 		(at 73.66 142.24)
 		(uuid "6385cbd7-7818-4d2b-bbfc-164bfd1b9caf")
 	)
-	(no_connect
-		(at 73.66 124.46)
-		(uuid "6ba35909-caef-45e6-8ced-1879e18aa126")
-	)
+
 	(no_connect
 		(at 38.1 144.78)
 		(uuid "702e3b5e-f67b-477e-b49a-e609a1b61771")
@@ -5188,10 +5162,7 @@
 		(at 38.1 147.32)
 		(uuid "8c67f530-bf41-4aea-adbd-7f1b6b246779")
 	)
-	(no_connect
-		(at 73.66 147.32)
-		(uuid "9ea6a8d8-b74d-4ae8-9b7b-ecfbbc7bdd21")
-	)
+
 	(no_connect
 		(at 73.66 106.68)
 		(uuid "d0a867ac-eb0c-4d11-b823-7b3ce58c1528")
@@ -5234,16 +5205,7 @@
 		)
 		(uuid "06779ef1-79c5-418b-8475-b9214610985f")
 	)
-	(wire
-		(pts
-			(xy 250.19 114.3) (xy 251.46 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06e06bb5-dd83-474c-81d2-4752b2987551")
-	)
+
 	(wire
 		(pts
 			(xy 111.76 176.53) (xy 115.57 176.53)
@@ -5394,16 +5356,7 @@
 		)
 		(uuid "30d3130b-8ce0-457d-a1c0-9063426e18ba")
 	)
-	(wire
-		(pts
-			(xy 236.22 71.12) (xy 238.76 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34727e1b-6d27-4420-b0e5-6fbb8d2adc6c")
-	)
+
 	(wire
 		(pts
 			(xy 50.8 91.44) (xy 50.8 92.71)
@@ -5454,16 +5407,7 @@
 		)
 		(uuid "408d52a5-7e30-493f-9160-ada2437baf9c")
 	)
-	(wire
-		(pts
-			(xy 236.22 67.31) (xy 236.22 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "420d0ec4-3785-43a7-ae88-02a3c10f17b8")
-	)
+
 	(wire
 		(pts
 			(xy 93.98 31.75) (xy 97.79 31.75)
@@ -5614,16 +5558,7 @@
 		)
 		(uuid "68f9af19-e8f3-42dc-b706-8268d9e2c007")
 	)
-	(wire
-		(pts
-			(xy 223.52 86.36) (xy 226.06 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b9d419e-8d1f-4cfd-88e5-9f8cbf950067")
-	)
+
 	(wire
 		(pts
 			(xy 31.75 71.12) (xy 31.75 69.85)
@@ -6084,16 +6019,7 @@
 		)
 		(uuid "b8cdc57a-9646-4bcc-a51c-69405fd0410e")
 	)
-	(wire
-		(pts
-			(xy 236.22 71.12) (xy 233.68 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8d60e76-99b2-4480-807e-0188d34ad204")
-	)
+
 	(wire
 		(pts
 			(xy 119.38 182.88) (xy 119.38 180.34)
@@ -6214,16 +6140,7 @@
 		)
 		(uuid "d85b7d11-a0b9-4bdb-89e9-964def447b3b")
 	)
-	(wire
-		(pts
-			(xy 217.17 114.3) (xy 219.71 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "daf6ce5f-33c2-4664-8d31-ee3452c2b33b")
-	)
+
 	(wire
 		(pts
 			(xy 41.91 71.12) (xy 41.91 69.85)
@@ -6354,16 +6271,7 @@
 		)
 		(uuid "fb8dd51f-9e6d-498c-8132-0fc77e72315e")
 	)
-	(wire
-		(pts
-			(xy 222.25 119.38) (xy 224.79 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe508068-3310-4ad2-a710-ecf9f1af54a1")
-	)
+
 	(global_label "I2C2_SCL"
 		(shape input)
 		(at 233.68 25.4 180)
@@ -6464,26 +6372,7 @@
 			)
 		)
 	)
-	(global_label "USB_CONN_D+"
-		(shape input)
-		(at 233.68 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2a4b3fba-370e-4cb9-9ff4-da91db5d4269")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.68 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
+
 	(global_label "GPIO3"
 		(shape input)
 		(at 196.85 31.75 0)
@@ -6564,26 +6453,7 @@
 			)
 		)
 	)
-	(global_label "USB_CONN_D-"
-		(shape input)
-		(at 233.68 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "386cf8e2-57e9-4211-88ea-56a495ab6398")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.68 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
+
 	(global_label "CAN2_TX"
 		(shape input)
 		(at 73.66 175.26 0)
@@ -6684,26 +6554,7 @@
 			)
 		)
 	)
-	(global_label "USB_CONN_D+"
-		(shape input)
-		(at 245.11 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "53eb7cfa-4dc0-422a-b63a-8ed6f2dc7d58")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 245.11 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
+
 	(global_label "USART3_RX"
 		(shape input)
 		(at 38.1 170.18 180)
@@ -6844,26 +6695,7 @@
 			)
 		)
 	)
-	(global_label "USB_CONN_D-"
-		(shape input)
-		(at 222.25 119.38 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6d681357-d162-46d7-bdb3-b3d5330878ce")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 222.25 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
+
 	(global_label "GPIO0"
 		(shape input)
 		(at 73.66 154.94 0)
@@ -6964,26 +6796,7 @@
 			)
 		)
 	)
-	(global_label "USB_D-"
-		(shape input)
-		(at 217.17 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "76350443-911b-4b6a-9325-ec12a95e9707")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 217.17 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
+
 	(global_label "NRST"
 		(shape input)
 		(at 109.22 72.39 180)
@@ -7144,26 +6957,7 @@
 			)
 		)
 	)
-	(global_label "USB_D+"
-		(shape input)
-		(at 251.46 114.3 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9d19839b-f9d3-4f74-b61e-c226679e615c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 251.46 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
+
 	(global_label "I2C1_SDA"
 		(shape input)
 		(at 73.66 165.1 0)
@@ -7546,7 +7340,7 @@
 	)
 	(global_label "M3_OUT2"
 		(shape input)
-		(at 73.66 121.92 0)
+		(at 73.66 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7555,7 +7349,7 @@
 		)
 		(uuid "e9f455ed-17fb-4c68-8463-cef40a5c67dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.66 121.92 0)
+			(at 73.66 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7564,6 +7358,7 @@
 			)
 		)
 	)
+(global_label "USB_SENSE" (shape input) (at 73.66 121.92 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "cc5b3c39-8c4e-45e8-9c60-2394fc5879a6"))
 	(global_label "M3_OUT1"
 		(shape input)
 		(at 73.66 119.38 0)
@@ -10842,436 +10637,12 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:USB_B_Micro")
-		(at 226.06 76.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000060356179")
-		(property "Reference" "J10"
-			(at 227.5078 64.3382 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB_B_Micro"
-			(at 227.5078 66.6496 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "VsReality_Footprints:U-F-M5DD-W-L"
-			(at 229.87 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 229.87 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 226.06 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C145792"
-			(at 226.06 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a12eac8c-7d86-42c3-84df-918430334fb6")
-		)
-		(pin "2"
-			(uuid "0c2392e0-6ed8-462a-93cd-bf3082a4f835")
-		)
-		(pin "3"
-			(uuid "4fba6701-384e-4ffb-830d-d884019c5028")
-		)
-		(pin "4"
-			(uuid "72013e80-905b-41f9-9d6f-46ac079089da")
-		)
-		(pin "5"
-			(uuid "88565661-e8c8-4f18-94f3-8f822c5bcb77")
-		)
-		(pin "6"
-			(uuid "5d96f67f-de3f-4add-b7ea-0648466cd9c9")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 226.06 86.36 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000060358d03")
-		(property "Reference" "#PWR0106"
-			(at 226.06 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 226.187 90.7542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 226.06 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 226.06 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1408338c-9834-46e1-8110-611796049d75")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "#PWR0106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 234.95 116.84 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-000060361799")
-		(property "Reference" "U3"
-			(at 228.6 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USBLC6-2SC6"
-			(at 243.84 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 234.95 129.54 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 240.03 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 234.95 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C7519"
-			(at 234.95 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f323a195-230a-4af2-b638-0d2f3ac5a841")
-		)
-		(pin "2"
-			(uuid "b4437b39-c03d-4520-bb4f-a19926c92ba2")
-		)
-		(pin "3"
-			(uuid "abac7050-d385-4740-b1ec-46b8352d697c")
-		)
-		(pin "4"
-			(uuid "d2984032-daf7-42cf-8615-1027e211f0e0")
-		)
-		(pin "5"
-			(uuid "2711aa39-3b1e-4af9-9747-a6377404efcc")
-		)
-		(pin "6"
-			(uuid "09a0c57d-3463-48e3-b620-8698e1b3339e")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 236.22 67.31 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00006036575c")
-		(property "Reference" "#PWR0107"
-			(at 236.22 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 236.601 62.9158 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 236.22 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 236.22 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 236.22 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed372ebe-254d-4b27-b081-fe599f9185ef")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "#PWR0107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 234.95 127 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00006037eab7")
-		(property "Reference" "#PWR0108"
-			(at 234.95 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 235.077 131.3942 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 234.95 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 234.95 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e7f8afbb-f4d9-423a-bf6d-e754101b731b")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "#PWR0108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 234.95 106.68 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00006037edc1")
-		(property "Reference" "#PWR0109"
-			(at 234.95 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 235.331 102.2858 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 234.95 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 234.95 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 234.95 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f6b29779-abd5-485c-afe1-2c0165ec3306")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "#PWR0109")
-					(unit 1)
-				)
-			)
-		)
-	)
+
+
+
+
+
+
 	(symbol
 		(lib_id "power:+5V")
 		(at 59.69 26.67 0)
@@ -11555,71 +10926,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 238.76 71.12 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000606a33a8")
-		(property "Reference" "TP2"
-			(at 239.9792 69.9516 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5V"
-			(at 239.9792 72.263 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 243.84 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 243.84 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 238.76 71.12 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cf4910c5-e2ae-41fa-be15-6f008a569f2b")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "Switch:SW_SPST")
 		(at 120.65 77.47 90)
@@ -12536,81 +11843,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 247.65 114.3 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "74c40411-6501-4d2a-9a23-2c5518100f72")
-		(property "Reference" "R104"
-			(at 247.65 109.22 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "15"
-			(at 247.65 111.76 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 247.65 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 247.65 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 247.65 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25118"
-			(at 247.65 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "eedef009-2b05-404c-b956-2c4d6a89e0ac")
-		)
-		(pin "2"
-			(uuid "3ab28363-2a8e-4757-b77c-a4c38b310634")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "R104")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "power:+3V3")
 		(at 114.3 118.11 0)
@@ -12675,81 +11908,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 222.25 114.3 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "c365b475-8809-4267-8b4a-36cbba6493e1")
-		(property "Reference" "R103"
-			(at 222.25 109.3216 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "15"
-			(at 222.25 111.633 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 222.25 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 222.25 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 222.25 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part #" "C25118"
-			(at 222.25 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b811b47d-f0bd-46ef-acda-c91520a17159")
-		)
-		(pin "2"
-			(uuid "1e79addd-3a63-46ff-91ee-b8f75601aa2e")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "R103")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "power:GND")
 		(at 123.19 128.27 0)
@@ -13084,4 +12243,130 @@
 		)
 	)
 	(embedded_fonts no)
+(sheet
+		(at 209.55 76.2)
+		(size 30.48 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "64293081-c640-4b95-a305-01211d6c649f")
+		(property "Sheetname" "USB-C / VBUS sense"
+			(at 209.55 75.4884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 209.55 92.0246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smart_motor_controller"
+				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
+					(page "4")
+				)
+			)
+		)
+	)
+(global_label "BOOT1" (shape input) (at 73.66 147.32 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "70f84175-ed06-4fb6-b0ee-2edbce10c4ee"))
+(symbol
+		(lib_id "Device:R_Small")
+		(at 181.61 88.9 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6070d075-92a9-40eb-8fb2-f1b9a09f7b41")
+		(property "Reference" "R109"
+			(at 190.5 88.265 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 190.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 181.61 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 181.61 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C116677"
+			(at 181.61 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dc4f479b-40d6-44b0-8e77-9abb3e84bbcb")
+		)
+		(pin "2"
+			(uuid "964ebcb4-2648-4a9a-b9bb-da47ab13cc81")
+		)
+		(instances
+			(project "smart_motor_controller"
+				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
+					(reference "R109")
+					(unit 1)
+				)
+			)
+		)
+	)
+(global_label "BOOT1" (shape input) (at 181.61 82.55 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "479e6a7a-f2d7-423c-9f9f-07290047f7b1"))
+(global_label "GND" (shape input) (at 181.61 95.25 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "69aa39b9-a6bc-42f4-8a93-e6453fef62ad"))
+
+(wire (pts (xy 181.61 82.55) (xy 181.61 86.36)) (stroke (width 0) (type default)) (uuid "4ecf5d41-1958-4945-9578-2d6005ca0d7e"))
+
+(wire (pts (xy 181.61 91.44) (xy 181.61 95.25)) (stroke (width 0) (type default)) (uuid "2dd2e6d8-e7cd-4201-8a1b-5474bd3ef34f"))
 )

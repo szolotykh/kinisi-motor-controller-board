@@ -1,0 +1,703 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-09T22:32:27",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/54a8299a-8af5-4797-a59a-a6e866f823f7",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0101 Hidden pin 1 [+12V, Power input, Line]",
+                            "pos": {
+                                "x": 0.2032,
+                                "y": 0.2667
+                            },
+                            "uuid": "d4171bb9-97d2-4311-89a6-8040163c1d14"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR013 Hidden pin 1 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 0.2413,
+                                "y": 0.7874
+                            },
+                            "uuid": "fc670de4-e0b9-4cd8-8ca0-aa2b2629705f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 31 [VCAP_1, Power input, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.0922
+                            },
+                            "uuid": "b7250b0b-d988-4f98-8adc-c35de5737004"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 47 [VCAP_2, Power input, Line]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 1.1176
+                            },
+                            "uuid": "484fdd72-08eb-4e6a-b43a-62f6dca38a1c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR0110 Hidden pin 1 [+5V, Power input, Line]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 0.2667
+                            },
+                            "uuid": "66b9f136-9fa7-4a50-98ce-48ce4d23690b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR012 Hidden pin 1 [+3.3VA, Power input, Line]",
+                            "pos": {
+                                "x": 1.1557,
+                                "y": 0.2921
+                            },
+                            "uuid": "be2c52f4-f61a-4ad5-aa1d-18d968247c6f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR06 Hidden pin 1 [+3V3, Power input, Line]",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 0.2159
+                            },
+                            "uuid": "36f4e266-4e1c-4045-838f-60ff94fc55f6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Both VMOTORS and +12V are attached to the same items; VMOTORS will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Global Label 'VMOTORS'",
+                            "pos": {
+                                "x": 0.4191,
+                                "y": 0.4318
+                            },
+                            "uuid": "bc4aa2bb-12c7-41c2-8333-97d6be77bf5f"
+                        },
+                        {
+                            "description": "Symbol #PWR0101 Hidden pin 1 [+12V, Power input, Line]",
+                            "pos": {
+                                "x": 0.2032,
+                                "y": 0.2667
+                            },
+                            "uuid": "d4171bb9-97d2-4311-89a6-8040163c1d14"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C15 [C_Small]",
+                            "pos": {
+                                "x": 0.2286,
+                                "y": 1.1557
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006012a55c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C_Small]",
+                            "pos": {
+                                "x": 0.2413,
+                                "y": 0.7366
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006011074a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C_Small]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 0.7366
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006010cd6b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C16 [C_Small]",
+                            "pos": {
+                                "x": 0.3175,
+                                "y": 1.1557
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060129a68"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C_Small]",
+                            "pos": {
+                                "x": 0.4191,
+                                "y": 0.7366
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006010d219"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C_Small]",
+                            "pos": {
+                                "x": 0.5207,
+                                "y": 0.7366
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006010d3fa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C_Small]",
+                            "pos": {
+                                "x": 0.6223,
+                                "y": 0.7366
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006010ea77"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C_Small]",
+                            "pos": {
+                                "x": 0.7239,
+                                "y": 0.7366
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006010f26b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "A pin with a \"no connection\" flag is connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 22 [PA6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 0.7366,
+                                "y": 1.143
+                            },
+                            "uuid": "4ec1bca4-e82d-457b-8861-b7e57fab5507"
+                        },
+                        {
+                            "description": "No Connect",
+                            "pos": {
+                                "x": 0.7366,
+                                "y": 1.143
+                            },
+                            "uuid": "04614e1b-2e74-49dd-88ba-cd25f67affd2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "no_connect_connected"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C17 [C_Small]",
+                            "pos": {
+                                "x": 1.0414,
+                                "y": 1.8542
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006013eee9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C13 [C_Small]",
+                            "pos": {
+                                "x": 1.0668,
+                                "y": 0.3556
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600ff575"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C101 [C_Small]",
+                            "pos": {
+                                "x": 1.1049,
+                                "y": 0.7874
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060a941ae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Crystal_GND24_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol HSE1 [Crystal_GND24_Small]",
+                            "pos": {
+                                "x": 1.1176,
+                                "y": 1.8034
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060139abe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C14 [C_Small]",
+                            "pos": {
+                                "x": 1.1557,
+                                "y": 0.3556
+                            },
+                            "uuid": "00000000-0000-0000-0000-0000600ffd7a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C18 [C_Small]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.8542
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006013f6a5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'LED_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D101 [LED_Small]",
+                            "pos": {
+                                "x": 1.2065,
+                                "y": 1.1938
+                            },
+                            "uuid": "10eb1f64-79f5-405f-8c66-ea6850ac7aad"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'LED_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D3 [LED_Small]",
+                            "pos": {
+                                "x": 1.5875,
+                                "y": 1.7526
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060177581"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C202 [C_Small]",
+                            "pos": {
+                                "x": 0.8001,
+                                "y": 0.8255
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006090e47b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C203 [C_Small]",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 0.9144
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006091ec9c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C204 [C_Small]",
+                            "pos": {
+                                "x": 1.016,
+                                "y": 0.8509
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006091e757"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C205 [C_Small]",
+                            "pos": {
+                                "x": 1.1176,
+                                "y": 0.9144
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006091d5fd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C201 [C_Small]",
+                            "pos": {
+                                "x": 1.4478,
+                                "y": 0.7239
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006090dcd2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Footprint 'L_Sunlord_MWSA0518_5.4x5.2mm' not found in library 'Inductor_SMD'",
+                    "items": [
+                        {
+                            "description": "Symbol L201 [L_Small]",
+                            "pos": {
+                                "x": 1.6764,
+                                "y": 0.7747
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006091955e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C206 [C_Small]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.8255
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060a121ef"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C207 [C_Small]",
+                            "pos": {
+                                "x": 1.8161,
+                                "y": 0.8255
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060a19378"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C301 [C_Small]",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 0.8382
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060a45ba7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'DRV8870DDA' doesn't match copy in library 'Driver_Motor'",
+                    "items": [
+                        {
+                            "description": "Symbol U301 [DRV8870DDA]",
+                            "pos": {
+                                "x": 0.7493,
+                                "y": 0.4572
+                            },
+                            "uuid": "00000000-0000-0000-0000-000062347c0e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C303 [C_Small]",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 0.8382
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060a45b8f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C305 [C_Small]",
+                            "pos": {
+                                "x": 1.1811,
+                                "y": 0.8382
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060a45b77"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'DRV8870DDA' doesn't match copy in library 'Driver_Motor'",
+                    "items": [
+                        {
+                            "description": "Symbol U302 [DRV8870DDA]",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.4699
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006235cdc4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C307 [C_Small]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 0.8382
+                            },
+                            "uuid": "00000000-0000-0000-0000-000060a45b5f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'DRV8870DDA' doesn't match copy in library 'Driver_Motor'",
+                    "items": [
+                        {
+                            "description": "Symbol U303 [DRV8870DDA]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 0.4699
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006235e3df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'DRV8870DDA' doesn't match copy in library 'Driver_Motor'",
+                    "items": [
+                        {
+                            "description": "Symbol U304 [DRV8870DDA]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 0.4699
+                            },
+                            "uuid": "00000000-0000-0000-0000-00006235ebdb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        },
+        {
+            "path": "/power/",
+            "uuid_path": "/54a8299a-8af5-4797-a59a-a6e866f823f7/00000000-0000-0000-0000-0000608f63ea",
+            "violations": [
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U201 Pin 7 [GND, Output, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.8382
+                            },
+                            "uuid": "c604696b-8cc7-4de1-afb2-f32f24e1e85f"
+                        },
+                        {
+                            "description": "Symbol U201 Pin 9 [PowerPAD, Output, Line]",
+                            "pos": {
+                                "x": 1.3716,
+                                "y": 0.8636
+                            },
+                            "uuid": "9049e024-07f4-48a8-b579-9ac4a305ba6e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/Brushed motor and encoders/",
+            "uuid_path": "/54a8299a-8af5-4797-a59a-a6e866f823f7/00000000-0000-0000-0000-000060a3e5c0",
+            "violations": []
+        },
+        {
+            "path": "/USB-C / VBUS sense/",
+            "uuid_path": "/54a8299a-8af5-4797-a59a-a6e866f823f7/64293081-c640-4b95-a305-01211d6c649f",
+            "violations": []
+        }
+    ],
+    "source": "smart_motor_controller.kicad_sch"
+}
