@@ -2,7 +2,31 @@
 
 Implemented in the schematic, PCB, and companion firmware. **Fabrication status: HOLD.** This is a reviewed design revision, not a released or physically validated board. Existing manufacturing outputs belong to the earlier revision and must not be used for v0.3.1.
 
+## Final board review — 2026-09-10
+
+**Fabrication remains on hold.** The [final review](docs/v0.3.1/final-review/README.md)
+identifies motor-shunt power ratings, stale production outputs, the displaced
+SWD supply label, regulator validation needs, and warnings hidden by existing
+ignored checks. Generated reports and renders are retained locally, outside
+the commit. The zero counts below apply to the configured checks only.
+
+## Current DRC / ERC status — 2026-09-10
+
+PCB DRC and schematic ERC now pass with **zero errors and warnings**, zero
+unconnected items and zero schematic/PCB parity issues under the existing
+project rules. The cleanup preserved electrical connectivity, component and
+pad geometry, vias and the dedicated inner planes. No rules were relaxed.
+Board-specific footprints and symbols are now stored in project-local libraries.
+J9 and L201 have corrected 3D-model references.
+The 2026-09-09 verification results below are historical and superseded.
+
 ## Implemented changes
+
+J104 SWD now includes **+3V3 on pin 5** using a five-pin 2.54 mm header.
+Pins 1–4 remain GND, SWCLK, SWDIO, NRST. Pin 5 connects directly to the
++3V3 inner plane. The current header origin (pin 1) is (145.19, 57.45) mm.
+Post-change configured DRC/ERC and parity remain clean; the final review
+records the outstanding supply-label alignment issue.
 
 | References | Final selection | Source |
 |---|---|---|
@@ -69,7 +93,7 @@ The 35 V bulk rating matches the requested V4 part. Check regenerative and suppl
 
 Reports: [DRC](docs/v0.3.1/revision-drc.json), [ERC](docs/v0.3.1/revision-erc.json), [top render](docs/v0.3.1/final-3d-top.png), [bottom render](docs/v0.3.1/final-3d-bottom.png), [schematics](docs/v0.3.1/schematic/).
 
-## Final top-side and plane review
+## Historical top-side and plane review — 2026-09-09
 
 All components are on the top side. Routing uses F.Cu and B.Cu only.
 In1.Cu is reserved for +3V3 and In2.Cu for GND; the final board has **zero
@@ -106,7 +130,7 @@ and outstanding hardware validation.
 
 The original work plan is fulfilled for implementation and software/design checks; physical programming, motor tests and manufacturing release remain open. Migration scripts and baseline reports are retained under docs/v0.3.1 for review, not as a substitute for the final KiCad files.
 
-## Commit snapshot — 2026-09-10
+## Historical commit snapshot — 7ba2423
 
 The current KiCad project settings use 0.18 mm minimum hole clearance and
 hole-to-hole clearance, and a 0.20 mm minimum through-hole drill diameter.

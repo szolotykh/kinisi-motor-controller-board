@@ -269,7 +269,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "0.3.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -1042,7 +1042,7 @@
       {
         "filename": "smart_motor_controller.kicad_sch",
         "name": "smart_motor_controller",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "54a8299a-8af5-4797-a59a-a6e866f823f7"
       }
     ],
     "used_designators": "",
@@ -1051,7 +1051,7 @@
   "sheets": [
     [
       "54a8299a-8af5-4797-a59a-a6e866f823f7",
-      "Root"
+      "smart_motor_controller"
     ],
     [
       "00000000-0000-0000-0000-0000608f63ea",
@@ -1060,6 +1060,10 @@
     [
       "00000000-0000-0000-0000-000060a3e5c0",
       "Brushed motor and encoders"
+    ],
+    [
+      "64293081-c640-4b95-a305-01211d6c649f",
+      "USB-C / VBUS sense"
     ]
   ],
   "text_variables": {},

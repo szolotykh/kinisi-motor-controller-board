@@ -1,5 +1,13 @@
 # v0.3.1 review evidence
 
+Latest: [final board review](final-review/README.md) records current configured
+and expanded check results, component-rating findings, and the reviewed source
+hash. Fabrication remains on hold. New generated reports, renders and temporary
+audit scripts are retained locally and excluded from the board commit.
+
+The evidence and migration scripts listed below describe the earlier revision
+state, before the local-library cleanup and five-pin SWD header addition.
+
 See ../../README_V0.3.1.md for release status, findings and hardware tests.
 The final KiCad files at the repository root are authoritative. SHA-256
 fingerprints are in design-sha256.json. No production package is released.
