@@ -11,7 +11,7 @@
 		(uuid "f8cdc4d4-fda3-4512-b7e6-0240e50bb38e")
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 0.8 0.8)
 				(thickness 0.11)
 			)
 		)
@@ -61,7 +61,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "C_*")
+	(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 	(sheetname "/power/")
 	(sheetfile "power.kicad_sch")
 	(attr smd)

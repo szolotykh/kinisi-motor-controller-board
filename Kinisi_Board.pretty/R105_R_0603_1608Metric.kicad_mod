@@ -11,7 +11,7 @@
 		(uuid "be391e28-7911-4296-b153-662a909c5ee7")
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 0.8 0.8)
 				(thickness 0.12)
 			)
 		)
@@ -77,7 +77,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "R_*")
+	(property ki_fp_filters "*_R_0603_1608Metric")
 	(sheetname "/USB-C / VBUS sense/")
 	(sheetfile "usb.kicad_sch")
 	(attr smd)

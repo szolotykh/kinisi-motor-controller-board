@@ -5,7 +5,7 @@
 	(uuid "79d65a8e-56a2-42f3-a852-3de2f267df7c")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Screw_Terminal_01x02"
+		(symbol "Kinisi_Schematic:Connector_Screw_Terminal_01x02"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -79,7 +79,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TerminalBlock*:*"
+			(property "ki_fp_filters" "*_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical *_Ningbo_Kangnex_Elec_WJ128V_5_0_2P"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -90,7 +90,7 @@
 					)
 				)
 			)
-			(symbol "Screw_Terminal_01x02_1_1"
+			(symbol "Connector_Screw_Terminal_01x02_1_1"
 				(rectangle
 					(start -1.27 1.27)
 					(end 1.27 -3.81)
@@ -211,7 +211,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D_Schottky_Small"
+		(symbol "Kinisi_Schematic:Device_D_Schottky_Small"
 			(pin_numbers
 				(hide yes)
 			)
@@ -290,7 +290,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(property "ki_fp_filters" "*_D_SOD-123"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -301,7 +301,7 @@
 					)
 				)
 			)
-			(symbol "D_Schottky_Small_0_1"
+			(symbol "Device_D_Schottky_Small_0_1"
 				(polyline
 					(pts
 						(xy -1.27 0.762) (xy -1.27 1.016) (xy -0.762 1.016) (xy -0.762 -1.016) (xy -0.254 -1.016) (xy -0.254 -0.762)
@@ -339,7 +339,7 @@
 					)
 				)
 			)
-			(symbol "D_Schottky_Small_1_1"
+			(symbol "Device_D_Schottky_Small_1_1"
 				(pin passive line
 					(at -2.54 0 0)
 					(length 1.778)
@@ -379,7 +379,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Small"
+		(symbol "Kinisi_Schematic:Device_R_Small"
 			(pin_numbers
 				(hide yes)
 			)
@@ -458,7 +458,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_*"
+			(property "ki_fp_filters" "*_R_0603_1608Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -469,7 +469,7 @@
 					)
 				)
 			)
-			(symbol "R_Small_0_1"
+			(symbol "Device_R_Small_0_1"
 				(rectangle
 					(start -0.762 1.778)
 					(end 0.762 -1.778)
@@ -482,7 +482,7 @@
 					)
 				)
 			)
-			(symbol "R_Small_1_1"
+			(symbol "Device_R_Small_1_1"
 				(pin passive line
 					(at 0 2.54 270)
 					(length 0.762)
@@ -601,7 +601,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "C_*"
+			(property "ki_fp_filters" "*_C_0603_1608Metric *_C_1206_3216Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -748,7 +748,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Texas*HTSOP*1EP*3.9x4.9mm*P1.27mm*EP2.95x4.9mm*Mask2.4x3.1mm*"
+			(property "ki_fp_filters" "*_Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1176,7 +1176,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "smart_motor_controller-rescue:CP_Small-Device"
+		(symbol "Kinisi_Schematic:smart_motor_controller-rescue_CP_Small-Device"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1244,7 +1244,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "CP_*"
+			(property "ki_fp_filters" "*_CP_Elec_5x5.4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1255,7 +1255,7 @@
 					)
 				)
 			)
-			(symbol "CP_Small-Device_0_1"
+			(symbol "smart_motor_controller-rescue_CP_Small-Device_0_1"
 				(rectangle
 					(start -1.524 0.6858)
 					(end 1.524 0.3048)
@@ -1303,7 +1303,7 @@
 					)
 				)
 			)
-			(symbol "CP_Small-Device_1_1"
+			(symbol "smart_motor_controller-rescue_CP_Small-Device_1_1"
 				(pin passive line
 					(at 0 2.54 270)
 					(length 1.8542)
@@ -1343,7 +1343,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "smart_motor_controller-rescue:Conn_01x02_Male-Connector"
+		(symbol "Kinisi_Schematic:smart_motor_controller-rescue_Conn_01x02_Male-Connector"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1406,7 +1406,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(property "ki_fp_filters" "*_PinHeader_1x02_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1417,7 +1417,7 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_Male-Connector_1_1"
+			(symbol "smart_motor_controller-rescue_Conn_01x02_Male-Connector_1_1"
 				(rectangle
 					(start 0.8636 0.127)
 					(end 0 -0.127)
@@ -1503,7 +1503,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "smart_motor_controller-rescue:EncoderPinHeaderConnector_04-VsReality_Symbols"
+		(symbol "Kinisi_Schematic:smart_motor_controller-rescue_EncoderPinHeaderConnector_04-VsReality_Symbols"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1566,7 +1566,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
+			(property "ki_fp_filters" "*_Encoder_PinHeader_4x04_P2.54mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1577,7 +1577,7 @@
 					)
 				)
 			)
-			(symbol "EncoderPinHeaderConnector_04-VsReality_Symbols_0_1"
+			(symbol "smart_motor_controller-rescue_EncoderPinHeaderConnector_04-VsReality_Symbols_0_1"
 				(rectangle
 					(start -1.27 3.81)
 					(end 3.81 -8.89)
@@ -1590,7 +1590,7 @@
 					)
 				)
 			)
-			(symbol "EncoderPinHeaderConnector_04-VsReality_Symbols_1_1"
+			(symbol "smart_motor_controller-rescue_EncoderPinHeaderConnector_04-VsReality_Symbols_1_1"
 				(rectangle
 					(start -1.27 2.667)
 					(end 0 2.413)
@@ -3029,7 +3029,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 232.41 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -3050,7 +3050,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.15"
+		(property "Value" "0.1"
 			(at 233.9086 55.753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3093,7 +3093,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C45879"
+		(property "LCSC Part #" "C5844345"
 			(at 232.41 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3120,7 +3120,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
+		(lib_id "Kinisi_Schematic:Connector_Screw_Terminal_01x02")
 		(at 231.14 44.45 0)
 		(unit 1)
 		(body_style 1)
@@ -3352,7 +3352,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 186.69 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -3373,7 +3373,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.15"
+		(property "Value" "0.1"
 			(at 188.1886 55.753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3416,7 +3416,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C45879"
+		(property "LCSC Part #" "C5844345"
 			(at 186.69 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3443,7 +3443,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
+		(lib_id "Kinisi_Schematic:Connector_Screw_Terminal_01x02")
 		(at 185.42 44.45 0)
 		(unit 1)
 		(body_style 1)
@@ -3675,7 +3675,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 139.7 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -3696,7 +3696,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.15"
+		(property "Value" "0.1"
 			(at 141.1986 55.753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3739,7 +3739,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C45879"
+		(property "LCSC Part #" "C5844345"
 			(at 139.7 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3766,7 +3766,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
+		(lib_id "Kinisi_Schematic:Connector_Screw_Terminal_01x02")
 		(at 138.43 44.45 0)
 		(unit 1)
 		(body_style 1)
@@ -3922,7 +3922,7 @@
 		)
 	)
 	(symbol
-		(lib_id "smart_motor_controller-rescue:CP_Small-Device")
+		(lib_id "Kinisi_Schematic:smart_motor_controller-rescue_CP_Small-Device")
 		(at 151.13 83.82 0)
 		(unit 1)
 		(body_style 1)
@@ -4191,7 +4191,7 @@
 		)
 	)
 	(symbol
-		(lib_id "smart_motor_controller-rescue:CP_Small-Device")
+		(lib_id "Kinisi_Schematic:smart_motor_controller-rescue_CP_Small-Device")
 		(at 127 83.82 0)
 		(unit 1)
 		(body_style 1)
@@ -4460,7 +4460,7 @@
 		)
 	)
 	(symbol
-		(lib_id "smart_motor_controller-rescue:CP_Small-Device")
+		(lib_id "Kinisi_Schematic:smart_motor_controller-rescue_CP_Small-Device")
 		(at 100.33 83.82 0)
 		(unit 1)
 		(body_style 1)
@@ -4729,7 +4729,7 @@
 		)
 	)
 	(symbol
-		(lib_id "smart_motor_controller-rescue:CP_Small-Device")
+		(lib_id "Kinisi_Schematic:smart_motor_controller-rescue_CP_Small-Device")
 		(at 76.2 83.82 0)
 		(unit 1)
 		(body_style 1)
@@ -5074,7 +5074,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 91.44 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -5095,7 +5095,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.15"
+		(property "Value" "0.1"
 			(at 92.9386 55.753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5138,7 +5138,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C45879"
+		(property "LCSC Part #" "C5844345"
 			(at 91.44 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5165,7 +5165,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
+		(lib_id "Kinisi_Schematic:Connector_Screw_Terminal_01x02")
 		(at 90.17 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -5321,7 +5321,7 @@
 		)
 	)
 	(symbol
-		(lib_id "smart_motor_controller-rescue:Conn_01x02_Male-Connector")
+		(lib_id "Kinisi_Schematic:smart_motor_controller-rescue_Conn_01x02_Male-Connector")
 		(at 49.53 160.02 180)
 		(unit 1)
 		(body_style 1)
@@ -5401,7 +5401,7 @@
 		)
 	)
 	(symbol
-		(lib_id "smart_motor_controller-rescue:EncoderPinHeaderConnector_04-VsReality_Symbols")
+		(lib_id "Kinisi_Schematic:smart_motor_controller-rescue_EncoderPinHeaderConnector_04-VsReality_Symbols")
 		(at 44.45 127 0)
 		(mirror x)
 		(unit 1)
@@ -5743,7 +5743,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky_Small")
+		(lib_id "Kinisi_Schematic:Device_D_Schottky_Small")
 		(at 44.45 153.67 90)
 		(unit 1)
 		(body_style 1)

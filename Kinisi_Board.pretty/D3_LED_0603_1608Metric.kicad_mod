@@ -11,7 +11,7 @@
 		(uuid "ea13e94b-6186-4870-a3e6-d90c41306483")
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 0.8 0.8)
 				(thickness 0.11)
 			)
 		)
@@ -61,7 +61,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+	(property ki_fp_filters "*_LED_0603_1608Metric")
 	(sheetname "/")
 	(sheetfile "smart_motor_controller.kicad_sch")
 	(attr smd)

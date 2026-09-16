@@ -61,7 +61,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "Crystal*")
+	(property ki_fp_filters "*_Crystal_SMD_3225-4Pin_3.2x2.5mm")
 	(sheetname "/")
 	(sheetfile "smart_motor_controller.kicad_sch")
 	(attr smd)

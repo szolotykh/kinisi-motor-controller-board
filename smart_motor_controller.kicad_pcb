@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "Smart motor controller")
-		(date "2021-04-24")
-		(rev "0.1.1")
+		(date "2026-09-16")
+		(rev "0.3.1")
 		(company "VsReality")
 	)
 	(layers
@@ -166,7 +166,7 @@
 			(uuid "70cbc19d-37cc-4242-ba64-b3cd083d02d3")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -216,7 +216,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
+		(property ki_fp_filters "*_D_SOD-123")
 		(path "/00000000-0000-0000-0000-0000603c17fb")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -462,7 +462,7 @@
 			(uuid "9a5f9af9-8379-41d8-a892-0891b346b4e4")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -512,7 +512,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
+		(property ki_fp_filters "*_D_SOD-123")
 		(path "/00000000-0000-0000-0000-0000603c3d54")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -759,7 +759,7 @@
 			(uuid "ffd62836-bc22-4109-927f-2cc9860953d7")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -809,7 +809,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(property ki_fp_filters "*_LED_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-000060177581")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -997,7 +997,7 @@
 			(uuid "4cd07709-2974-4246-8e9a-8d8052d49b2e")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -1047,7 +1047,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-00006017a371")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -1264,7 +1264,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "SOT?23*")
+		(property ki_fp_filters "*_SOT-23-6")
 		(path "/64293081-c640-4b95-a305-01211d6c649f/00000000-0000-0000-0000-000060361799")
 		(sheetname "/USB-C / VBUS sense/")
 		(sheetfile "usb.kicad_sch")
@@ -1514,7 +1514,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TerminalBlock*:*")
+		(property ki_fp_filters "*_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical *_Ningbo_Kangnex_Elec_WJ128V_5_0_2P")
 		(path "/00000000-0000-0000-0000-000060318cbc")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -1827,7 +1827,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
+		(property ki_fp_filters "*_TestPoint_Pad_D1.5mm *_TestPoint_Pad_D2.0mm")
 		(path "/64293081-c640-4b95-a305-01211d6c649f/00000000-0000-0000-0000-0000606a33a8")
 		(sheetname "/USB-C / VBUS sense/")
 		(sheetfile "usb.kicad_sch")
@@ -1894,7 +1894,7 @@
 			(uuid "320ae441-0e73-4e55-8033-74f2cfcbdcd0")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.1)
 				)
 			)
@@ -1944,7 +1944,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006090dcd2")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -2111,7 +2111,7 @@
 			(uuid "a15ce5fb-39e0-43ae-9454-852665a63a55")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -2161,7 +2161,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006090e47b")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -2327,7 +2327,7 @@
 			(uuid "38037f82-b71d-49d5-8419-b7e1a0a8f346")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -2377,7 +2377,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006091ec9c")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -2543,7 +2543,7 @@
 			(uuid "d65f47ab-04cf-4c21-8689-af00ca85684d")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.1)
 				)
 			)
@@ -2593,7 +2593,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006091e757")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -2759,7 +2759,7 @@
 			(uuid "f9cae041-07ad-4152-a520-8cd7a67961f4")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -2809,7 +2809,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006091d5fd")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -2975,7 +2975,7 @@
 			(uuid "a9d5d259-4dba-4718-9a94-9348f5816a82")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -3025,7 +3025,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-000060a121ef")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -3192,7 +3192,7 @@
 			(uuid "b225261c-c33f-4c0e-afe1-8e26d4993182")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -3242,7 +3242,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-000060a19378")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -3409,7 +3409,7 @@
 			(uuid "2f4cc17a-d3d5-4b8a-bd1d-c8829924b70b")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -3459,7 +3459,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45ba7")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -3627,7 +3627,7 @@
 			(uuid "1a823452-42cb-4329-902b-f18063b39b4d")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -3677,7 +3677,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b8f")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -3845,7 +3845,7 @@
 			(uuid "dbc365d0-fb84-4bda-a75d-835ef5aa280f")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -3895,7 +3895,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b77")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -4063,7 +4063,7 @@
 			(uuid "d20e4178-30d4-4420-a2b3-ae8cf0aa69b7")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -4113,7 +4113,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b5f")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -4317,7 +4317,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TerminalBlock*:*")
+		(property ki_fp_filters "*_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical *_Ningbo_Kangnex_Elec_WJ128V_5_0_2P")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45bc5")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -4331,13 +4331,104 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start -4.3 -4.2)
+			(end -4.3 -3.4)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "17dfc26d-5fea-4048-85c4-0b369d5879dd")
+		)
+		(fp_line
+			(start -4.3 -4.2)
+			(end -3.5 -4.2)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "9cb24552-2197-45d6-b4b7-e1393736214a")
+		)
+		(fp_line
+			(start -4.3 4.6)
+			(end -4.3 3.8)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "c6384ccf-7786-46b5-b9e7-8df4aaad6e5d")
+		)
+		(fp_line
+			(start -4.3 4.6)
+			(end -3.5 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "6e62bf8a-83b1-43e3-9ac0-c4b23dd2aba8")
+		)
+		(fp_line
+			(start 4.3 -4.2)
+			(end 3.5 -4.2)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "f43ee723-7ff6-4058-91f6-80e175804ac3")
+		)
+		(fp_line
+			(start 4.3 -4.2)
+			(end 4.3 -3.4)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "d2f6e9e3-bf05-475e-a1de-6bedb5ce182a")
+		)
+		(fp_line
+			(start 4.3 4.6)
+			(end 3.5 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "d3229633-e74b-44d8-a477-2a67fe281096")
+		)
+		(fp_line
+			(start 4.3 4.6)
+			(end 4.3 3.8)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "b94408a9-38cb-4e99-8edf-898990baee08")
+		)
+		(fp_rect
+			(start -5.85 -5.65)
+			(end 5.85 5.65)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c48e4b9c-56d5-409d-bd9a-19ca9b25809f")
+		)
+		(fp_line
 			(start -5 -5)
 			(end 5 -5)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "8889e459-0a05-4f31-bd97-b5478310a751")
 		)
 		(fp_line
@@ -4347,7 +4438,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "9236b206-e6d6-4642-bcac-42ff834f240c")
 		)
 		(fp_line
@@ -4357,7 +4448,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "f4b79558-fb4a-48cd-afc1-918b192329bd")
 		)
 		(fp_line
@@ -4367,7 +4458,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "4da5a272-607e-4031-9cf6-3a003dc2cad7")
 		)
 		(fp_line
@@ -4377,7 +4468,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "8405d139-6434-459b-82f7-4e2322a59921")
 		)
 		(fp_line
@@ -4387,7 +4478,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "e9da6362-66f7-46e4-9d12-53f5d97b60a5")
 		)
 		(fp_line
@@ -4397,7 +4488,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "e001b5a7-9a32-43f6-a243-3b441aeadbfb")
 		)
 		(fp_line
@@ -4407,7 +4498,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "1210eabd-3549-4156-a182-701a13046950")
 		)
 		(pad "1" thru_hole rect
@@ -4482,7 +4573,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TerminalBlock*:*")
+		(property ki_fp_filters "*_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical *_Ningbo_Kangnex_Elec_WJ128V_5_0_2P")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b49")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -4496,13 +4587,104 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start -4.3 -4.2)
+			(end -4.3 -3.4)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "b5c8f801-e708-4fda-a0fa-49ee62e36253")
+		)
+		(fp_line
+			(start -4.3 -4.2)
+			(end -3.5 -4.2)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "959b805e-b5e7-488f-a205-45cb70e20170")
+		)
+		(fp_line
+			(start -4.3 4.6)
+			(end -4.3 3.8)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "be47f46f-695b-453a-b038-8921aa1c2cf7")
+		)
+		(fp_line
+			(start -4.3 4.6)
+			(end -3.5 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "ae81dedd-62c4-410b-a438-05068a949e2d")
+		)
+		(fp_line
+			(start 4.3 -4.2)
+			(end 3.5 -4.2)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "0113c0df-92c5-4ae8-82df-47e0e06c288e")
+		)
+		(fp_line
+			(start 4.3 -4.2)
+			(end 4.3 -3.4)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "98f75c4c-5492-4586-9f29-2a972bfffd0a")
+		)
+		(fp_line
+			(start 4.3 4.6)
+			(end 3.5 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "91a0ecf9-ffa0-4354-91d1-dd8809f47893")
+		)
+		(fp_line
+			(start 4.3 4.6)
+			(end 4.3 3.8)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "032ff49f-b492-4cf4-9a6e-8391907c6def")
+		)
+		(fp_rect
+			(start -5.85 -5.65)
+			(end 5.85 5.65)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "0be92447-a7db-452d-93f7-1ab50fa538e7")
+		)
+		(fp_line
 			(start -5 -5)
 			(end 5 -5)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "017a624a-165a-47cf-8f74-b3af4ace7cfc")
 		)
 		(fp_line
@@ -4512,7 +4694,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "dcab48fd-8f11-4b11-87e0-0cf7a94eb98d")
 		)
 		(fp_line
@@ -4522,7 +4704,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "9be0a2ae-9a25-4241-bcb2-d455d9b2f043")
 		)
 		(fp_line
@@ -4532,7 +4714,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "cd219035-bac0-4217-be47-32b8cc388ba0")
 		)
 		(fp_line
@@ -4542,7 +4724,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "61d60ac7-e4fb-48a2-9269-563d8f6cf548")
 		)
 		(fp_line
@@ -4552,7 +4734,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "169dccdc-b2d1-49a8-8194-3a6f9f3677a3")
 		)
 		(fp_line
@@ -4562,7 +4744,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "b0270aa7-9a8a-4757-9362-ccd329dddbd5")
 		)
 		(fp_line
@@ -4572,7 +4754,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "d7083e40-ac55-44f7-888d-dd9ec4c5a9ff")
 		)
 		(pad "1" thru_hole rect
@@ -4647,7 +4829,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TerminalBlock*:*")
+		(property ki_fp_filters "*_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical *_Ningbo_Kangnex_Elec_WJ128V_5_0_2P")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b2d")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -4661,13 +4843,104 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start -4.3 -4.2)
+			(end -4.3 -3.4)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "90ff0a93-e312-49f8-b39c-0e1a58fc4cbf")
+		)
+		(fp_line
+			(start -4.3 -4.2)
+			(end -3.5 -4.2)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "108b0db2-15a9-4c92-9ef8-bf5d10dc1696")
+		)
+		(fp_line
+			(start -4.3 4.6)
+			(end -4.3 3.8)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "a18eb353-0d3c-4490-bd6a-8d0f13655d8d")
+		)
+		(fp_line
+			(start -4.3 4.6)
+			(end -3.5 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "e726ef92-62c3-43a9-90b8-5548c0ec0158")
+		)
+		(fp_line
+			(start 4.3 -4.2)
+			(end 3.5 -4.2)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "c54c9144-4401-4c99-9bc6-2eed3f8eb34f")
+		)
+		(fp_line
+			(start 4.3 -4.2)
+			(end 4.3 -3.4)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "9246a9d9-7967-4973-aa2f-d4f545ddfd89")
+		)
+		(fp_line
+			(start 4.3 4.6)
+			(end 3.5 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "bc80918f-c4fb-471b-a10f-b160b8afeb4c")
+		)
+		(fp_line
+			(start 4.3 4.6)
+			(end 4.3 3.8)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "e5f1a714-8a51-42de-a0ff-a19f88ae45da")
+		)
+		(fp_rect
+			(start -5.85 -5.65)
+			(end 5.85 5.65)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "c79ce9fb-a42f-465e-8bd0-411a0ccb385f")
+		)
+		(fp_line
 			(start -5 -5)
 			(end 5 -5)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "8839f74a-f403-42a0-a135-5885f697e70a")
 		)
 		(fp_line
@@ -4677,7 +4950,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "8ba740c8-119c-4acb-a18d-49596bf2121f")
 		)
 		(fp_line
@@ -4687,7 +4960,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "505963ab-0d01-4ae1-976f-3b60dd9add78")
 		)
 		(fp_line
@@ -4697,7 +4970,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "ea976670-874a-4cee-a9b2-a58465e7064b")
 		)
 		(fp_line
@@ -4707,7 +4980,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "40d34dce-7929-43b5-abff-b74b594f8271")
 		)
 		(fp_line
@@ -4717,7 +4990,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "3722284c-260c-485c-bd5c-e97e2f50ef34")
 		)
 		(fp_line
@@ -4727,7 +5000,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "a69e0588-eccb-4467-bf2f-fac27d88bc03")
 		)
 		(fp_line
@@ -4737,7 +5010,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "9c57b23d-866f-4214-ad3f-7166261ab81b")
 		)
 		(pad "1" thru_hole rect
@@ -4812,7 +5085,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TerminalBlock*:*")
+		(property ki_fp_filters "*_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical *_Ningbo_Kangnex_Elec_WJ128V_5_0_2P")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b02")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -4826,13 +5099,104 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
+			(start -4.3 -4.2)
+			(end -4.3 -3.4)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "3e0ac094-d428-4853-9802-ce2d388f5d65")
+		)
+		(fp_line
+			(start -4.3 -4.2)
+			(end -3.5 -4.2)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "5c77c62f-698a-4701-9173-336d22145d7f")
+		)
+		(fp_line
+			(start -4.3 4.6)
+			(end -4.3 3.8)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "57649c85-4b5b-415f-8e8e-692a9c59b302")
+		)
+		(fp_line
+			(start -4.3 4.6)
+			(end -3.5 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "c8511f86-e3d1-4d00-8a94-37b16d066c84")
+		)
+		(fp_line
+			(start 4.3 -4.2)
+			(end 3.5 -4.2)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "7cde7a35-0f4b-488a-8cf9-e5e08cea176f")
+		)
+		(fp_line
+			(start 4.3 -4.2)
+			(end 4.3 -3.4)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "fd1aa7db-3510-4ed7-8f2b-43e3f57515b0")
+		)
+		(fp_line
+			(start 4.3 4.6)
+			(end 3.5 4.6)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "b752fdc4-5090-4ea0-9ea3-d0a19ee9ef0b")
+		)
+		(fp_line
+			(start 4.3 4.6)
+			(end 4.3 3.8)
+			(stroke
+				(width 0.12)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "1c9c5f0e-39cb-4a13-ad9b-e662d8b7ad0c")
+		)
+		(fp_rect
+			(start -5.85 -5.65)
+			(end 5.85 5.65)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "73565158-0635-490a-bc84-6103d8556c05")
+		)
+		(fp_line
 			(start -5 -5)
 			(end 5 -5)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "2ee5ba9f-c5c7-40e7-9649-fb6c50c94950")
 		)
 		(fp_line
@@ -4842,7 +5206,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "0ab3ca68-c903-4edb-ab74-02da34a62c37")
 		)
 		(fp_line
@@ -4852,7 +5216,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "2983d3bd-1446-4a66-a6c7-35ef4a8ea5a2")
 		)
 		(fp_line
@@ -4862,7 +5226,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "7a8c85f1-564b-432f-9dad-e94418be92ad")
 		)
 		(fp_line
@@ -4872,7 +5236,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "3324105e-6df4-4e78-b4ec-9a04118293d2")
 		)
 		(fp_line
@@ -4882,7 +5246,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "84808f90-2c12-401f-b3ab-cd9a074a6eab")
 		)
 		(fp_line
@@ -4892,7 +5256,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "e7623250-c1ed-411e-8903-a4ed23ceaaaa")
 		)
 		(fp_line
@@ -4902,7 +5266,7 @@
 				(width 0.12)
 				(type solid)
 			)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(uuid "eb17a100-5da1-4979-8d30-3070e6a23940")
 		)
 		(pad "1" thru_hole rect
@@ -4991,7 +5355,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property ki_fp_filters "*_L_0603_1608Metric *_L_Sunlord_MWSA0518_5.4x5.2mm")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006091955e")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -5196,7 +5560,7 @@
 			(uuid "57ddfdc0-9a68-4d78-9a27-83c1cacff1d1")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -5246,7 +5610,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006091b3e4")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -5413,7 +5777,7 @@
 			(uuid "a59f55f2-a484-4bba-84bc-5db6434204f1")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -5463,7 +5827,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006092124e")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -5629,7 +5993,7 @@
 			(uuid "3fc90eed-d312-41b4-b968-8f9167e90757")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -5679,7 +6043,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006091b6f7")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -5845,12 +6209,12 @@
 			(uuid "4efade31-f54d-4568-be76-5fa32ed1eca0")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
 		)
-		(property "Value" "0.15"
+		(property "Value" "0.1"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "1d87e9c7-40d1-4467-b022-ff34e6ae7d8d")
@@ -5883,7 +6247,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C45879"
+		(property "LCSC Part #" "C5844345"
 			(at 53.85 256.95 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5895,7 +6259,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45bbf")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -6061,12 +6425,12 @@
 			(uuid "31beaab4-3ed1-45ac-bc4f-3a3247213f9f")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
 		)
-		(property "Value" "0.15"
+		(property "Value" "0.1"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "b7aeea40-a88d-47d6-b7a2-4232be43d498")
@@ -6099,7 +6463,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C45879"
+		(property "LCSC Part #" "C5844345"
 			(at 79.2 282.1 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6111,7 +6475,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b43")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -6277,12 +6641,12 @@
 			(uuid "2f127774-6088-4990-90fe-07c9432c4640")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
 		)
-		(property "Value" "0.15"
+		(property "Value" "0.1"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "02931c21-c38b-46f8-a3fa-c9a6c812386a")
@@ -6315,7 +6679,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C45879"
+		(property "LCSC Part #" "C5844345"
 			(at 66.45 269.55 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6327,7 +6691,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b27")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -6493,12 +6857,12 @@
 			(uuid "d010cd40-fde8-48a9-bb2c-62bbbd82e1c6")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
 		)
-		(property "Value" "0.15"
+		(property "Value" "0.1"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "4790649c-7bdc-43cb-8f07-b18b063984e6")
@@ -6531,7 +6895,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C45879"
+		(property "LCSC Part #" "C5844345"
 			(at 92.1 294.5 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6543,7 +6907,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45afc")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -6709,7 +7073,7 @@
 			(uuid "630ee220-46a6-4d2d-a5d8-59ce883aca11")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -6759,7 +7123,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
+		(property ki_fp_filters "*_D_SOD-123")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-0000609140a9")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -7006,7 +7370,7 @@
 			(uuid "afada050-bd4e-4d12-8fa9-64964b02bffa")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -7056,7 +7420,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-000060a941ae")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -7222,7 +7586,7 @@
 			(uuid "77cfbd15-85df-4194-8cde-b8004dfcdffa")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -7272,7 +7636,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-000060aba2da")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -7476,7 +7840,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
+		(property ki_fp_filters "*_TestPoint_Pad_D1.5mm *_TestPoint_Pad_D2.0mm")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-00006090a6a0")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -7581,7 +7945,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
+		(property ki_fp_filters "*_TestPoint_Pad_D1.5mm *_TestPoint_Pad_D2.0mm")
 		(path "/00000000-0000-0000-0000-0000604a4e02")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -7696,6 +8060,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*_Diptronics?MPTFP2-V-TR?SMD?2.9x3.9x2mm")
 		(path "/00000000-0000-0000-0000-000060ab59b9")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -7705,7 +8070,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3 -1.5)
@@ -7746,6 +8111,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "5254703c-1cf3-49f8-9d12-7190d63180cd")
+		)
+		(fp_rect
+			(start -3.25 -1.75)
+			(end 3.25 1.75)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "424da90c-4772-4e34-b1fc-0e9eaf9c0ebd")
 		)
 		(fp_line
 			(start 2.25 -1.25)
@@ -7887,6 +8263,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*_Diptronics?MPTFP2-V-TR?SMD?2.9x3.9x2mm")
 		(path "/00000000-0000-0000-0000-000060a8f1da")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -7896,7 +8273,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr through_hole)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -3 -1.5)
@@ -7937,6 +8314,17 @@
 			)
 			(layer "F.SilkS")
 			(uuid "025a1e37-14fb-4184-81f0-69d9a8072e4c")
+		)
+		(fp_rect
+			(start -3.25 -1.75)
+			(end 3.25 1.75)
+			(stroke
+				(width 0.05)
+				(type default)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "70246ed7-015c-429e-a070-49712991877a")
 		)
 		(fp_line
 			(start -2 -1.25)
@@ -8030,7 +8418,7 @@
 			(uuid "62f0899a-45bd-4ecc-b4d2-3e865be882d6")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -8080,6 +8468,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*_HSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.1mm_ThermalVias")
 		(path "/00000000-0000-0000-0000-0000608f63ea/00000000-0000-0000-0000-0000608f85d2")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -8344,6 +8733,7 @@
 			(at -0.955 -1.3 90)
 			(size 0.5 0.5)
 			(drill 0.2)
+			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -8355,6 +8745,7 @@
 			(at -0.955 0 90)
 			(size 0.5 0.5)
 			(drill 0.2)
+			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -8366,6 +8757,7 @@
 			(at -0.955 1.3 90)
 			(size 0.5 0.5)
 			(drill 0.2)
+			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -8395,6 +8787,7 @@
 			(at 0.955 -1.3 90)
 			(size 0.5 0.5)
 			(drill 0.2)
+			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -8406,6 +8799,7 @@
 			(at 0.955 0 90)
 			(size 0.5 0.5)
 			(drill 0.2)
+			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -8417,6 +8811,7 @@
 			(at 0.955 1.3 90)
 			(size 0.5 0.5)
 			(drill 0.2)
+			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -8449,7 +8844,7 @@
 			(uuid "4c91730d-3fac-4508-b4ce-8fe6b56a85d8")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -8499,7 +8894,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
+		(property ki_fp_filters "*_D_SOD-123")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060c368ec")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -8783,7 +9178,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property ki_fp_filters "*_PinHeader_1x02_P2.54mm_Vertical")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060c2a5cf")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -9054,7 +9449,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property ki_fp_filters "*_Encoder_PinHeader_4x04_P2.54mm_Vertical")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060c2e219")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -9497,7 +9892,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property ki_fp_filters "*_PinHeader_1x05_P2.54mm_Vertical")
 		(path "/00000000-0000-0000-0000-000060c6e515")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -9750,7 +10145,7 @@
 			(uuid "7947e291-5b1c-499d-8079-84c36368c6a1")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -9800,7 +10195,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-00006011074a")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -9966,7 +10361,7 @@
 			(uuid "4f2de7a4-5606-4375-a1fa-e041101c1f51")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -10016,7 +10411,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-00006010cd6b")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -10182,7 +10577,7 @@
 			(uuid "23dbcfd0-e57d-47ed-a374-fa677aae8ec3")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -10232,7 +10627,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-00006010d219")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -10398,7 +10793,7 @@
 			(uuid "e58b418e-5c99-4110-9648-c53d456d36fc")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -10448,7 +10843,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-000060129a68")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -10614,7 +11009,7 @@
 			(uuid "047b5d6b-bda8-4ddc-819d-85ca46895df8")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -10664,7 +11059,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-00006013eee9")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -10830,7 +11225,7 @@
 			(uuid "eacf4a8a-f9bb-49a1-98d6-e40cd1d8f98d")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -10880,7 +11275,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-00006010d3fa")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -11046,7 +11441,7 @@
 			(uuid "377bf85c-aa53-45f8-8325-5670b19f35ce")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -11096,7 +11491,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-00006010f26b")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -11262,7 +11657,7 @@
 			(uuid "c03fe3bb-9e55-4a3a-aafd-db96c496b9ea")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -11312,7 +11707,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-0000600ff575")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -11478,7 +11873,7 @@
 			(uuid "feb27727-f0e2-4d12-8f9e-1dea108ced12")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -11528,7 +11923,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-0000600ffd7a")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -11694,7 +12089,7 @@
 			(uuid "f2e05ebf-6e9d-47f9-ac4a-3c744c530f77")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -11744,7 +12139,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-00006012a55c")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -11960,7 +12355,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Crystal*")
+		(property ki_fp_filters "*_Crystal_SMD_3225-4Pin_3.2x2.5mm")
 		(path "/00000000-0000-0000-0000-000060139abe")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -12154,7 +12549,7 @@
 			(uuid "9384c6de-ad39-42a9-91bc-d698cb00ca33")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -12204,7 +12599,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property ki_fp_filters "*_L_0603_1608Metric *_L_Sunlord_MWSA0518_5.4x5.2mm")
 		(path "/00000000-0000-0000-0000-0000602f282e")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -12370,7 +12765,7 @@
 			(uuid "1be36ce3-54ba-4d81-b262-e5b570ab7b88")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -12420,7 +12815,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-00006013f6a5")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -12586,7 +12981,7 @@
 			(uuid "b39c7d04-5106-4c45-86cd-9e9ef607a3ce")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -12636,7 +13031,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-00006013b496")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -12802,7 +13197,7 @@
 			(uuid "2fcd0437-12b7-4942-b79c-e8924c1ecfbf")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -12852,7 +13247,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 		(path "/00000000-0000-0000-0000-00006010ea77")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -13068,7 +13463,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "LQFP*10x10mm*P0.5mm*")
+		(property ki_fp_filters "*_LQFP-64_10x10mm_P0.5mm")
 		(path "/00000000-0000-0000-0000-0000600e2c7d")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -14191,7 +14586,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Texas*HTSOP*1EP*3.9x4.9mm*P1.27mm*EP2.95x4.9mm*Mask2.4x3.1mm*")
+		(property ki_fp_filters "*_Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000062347c0e")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -14464,6 +14859,7 @@
 			(at -0.65 -1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14475,6 +14871,7 @@
 			(at -0.65 0 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14486,6 +14883,7 @@
 			(at -0.65 1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14515,6 +14913,7 @@
 			(at 0.65 -1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14526,6 +14925,7 @@
 			(at 0.65 0 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14537,6 +14937,7 @@
 			(at 0.65 1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14619,7 +15020,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Texas*HTSOP*1EP*3.9x4.9mm*P1.27mm*EP2.95x4.9mm*Mask2.4x3.1mm*")
+		(property ki_fp_filters "*_Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-00006235cdc4")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -14892,6 +15293,7 @@
 			(at -0.65 -1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14903,6 +15305,7 @@
 			(at -0.65 0 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14914,6 +15317,7 @@
 			(at -0.65 1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14943,6 +15347,7 @@
 			(at 0.65 -1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14954,6 +15359,7 @@
 			(at 0.65 0 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -14965,6 +15371,7 @@
 			(at 0.65 1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15047,7 +15454,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Texas*HTSOP*1EP*3.9x4.9mm*P1.27mm*EP2.95x4.9mm*Mask2.4x3.1mm*")
+		(property ki_fp_filters "*_Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-00006235e3df")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -15320,6 +15727,7 @@
 			(at -0.65 -1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15331,6 +15739,7 @@
 			(at -0.65 0 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15342,6 +15751,7 @@
 			(at -0.65 1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15371,6 +15781,7 @@
 			(at 0.65 -1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15382,6 +15793,7 @@
 			(at 0.65 0 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15393,6 +15805,7 @@
 			(at 0.65 1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15475,7 +15888,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Texas*HTSOP*1EP*3.9x4.9mm*P1.27mm*EP2.95x4.9mm*Mask2.4x3.1mm*")
+		(property ki_fp_filters "*_Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-00006235ebdb")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -15748,6 +16161,7 @@
 			(at -0.65 -1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15759,6 +16173,7 @@
 			(at -0.65 0 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15770,6 +16185,7 @@
 			(at -0.65 1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15799,6 +16215,7 @@
 			(at 0.65 -1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15810,6 +16227,7 @@
 			(at 0.65 0 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15821,6 +16239,7 @@
 			(at 0.65 1.3 270)
 			(size 0.63 0.63)
 			(drill 0.33)
+			(property pad_prop_heatsink)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
@@ -15919,7 +16338,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/64293081-c640-4b95-a305-01211d6c649f/54371285-1daf-4869-b691-33931b6fe4f5")
 		(sheetname "/USB-C / VBUS sense/")
 		(sheetfile "usb.kicad_sch")
@@ -16085,7 +16504,7 @@
 			(uuid "143dabb4-58c0-4be6-bb00-08509bbbce9e")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -16135,7 +16554,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-000060336c1b")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -16367,7 +16786,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "CP_*")
+		(property ki_fp_filters "*_CP_Elec_5x5.4")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b58")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -16832,7 +17251,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "CP_*")
+		(property ki_fp_filters "*_CP_Elec_5x5.4")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b88")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -17231,7 +17650,7 @@
 			(uuid "c68fa609-be55-4ba8-bbdd-813bb4775be9")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -17281,7 +17700,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/00000000-0000-0000-0000-0000603369f4")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -17513,7 +17932,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "CP_*")
+		(property ki_fp_filters "*_CP_Elec_5x5.4")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45ba0")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -17907,12 +18326,12 @@
 		(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "LED")
 		(property "Reference" "D101"
-			(at 0 -1.15 0)
+			(at -0.715 -1.7 0)
 			(layer "F.SilkS")
 			(uuid "5223cda8-09ef-462e-a4ab-a17f50082e82")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -17962,7 +18381,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
+		(property ki_fp_filters "*_LED_0603_1608Metric")
 		(path "/10eb1f64-79f5-405f-8c66-ea6850ac7aad")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -18188,7 +18607,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "MountingHole*Pad*")
+		(property ki_fp_filters "*_MountingHole_3.2mm_M3_DIN965_Pad")
 		(path "/00000000-0000-0000-0000-0000608f63ea/f8cce086-532e-4d9a-be17-b8f1f74cdeb2")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -18257,7 +18676,7 @@
 			(uuid "932deb69-3a28-41bd-99a4-c5651e88ff12")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.12)
 				)
 			)
@@ -18323,7 +18742,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/64293081-c640-4b95-a305-01211d6c649f/9d654362-3d1c-4191-8ea4-d8343dc929ef")
 		(sheetname "/USB-C / VBUS sense/")
 		(sheetfile "usb.kicad_sch")
@@ -18527,7 +18946,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "MountingHole*Pad*")
+		(property ki_fp_filters "*_MountingHole_3.2mm_M3_DIN965_Pad")
 		(path "/00000000-0000-0000-0000-0000608f63ea/159a280e-9d5b-44b4-8801-2dc0738ae3f3")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -18634,7 +19053,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "MountingHole*Pad*")
+		(property ki_fp_filters "*_MountingHole_3.2mm_M3_DIN965_Pad")
 		(path "/00000000-0000-0000-0000-0000608f63ea/69090a67-43aa-4b60-b2da-69b7104e4d8f")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -18769,7 +19188,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "CP_*")
+		(property ki_fp_filters "*_CP_Elec_5x5.4")
 		(path "/00000000-0000-0000-0000-000060a3e5c0/00000000-0000-0000-0000-000060a45b70")
 		(sheetname "/Brushed motor and encoders/")
 		(sheetfile "brushed_motors_and_encoders.kicad_sch")
@@ -19234,7 +19653,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/64293081-c640-4b95-a305-01211d6c649f/0e3cf99e-4932-48e7-a907-0a9f8541193d")
 		(sheetname "/USB-C / VBUS sense/")
 		(sheetfile "usb.kicad_sch")
@@ -19400,7 +19819,7 @@
 			(uuid "aa4715b6-d3ee-49c6-b3df-3cc70fe1ad19")
 			(effects
 				(font
-					(size 0.7 0.7)
+					(size 0.8 0.8)
 					(thickness 0.11)
 				)
 			)
@@ -19450,7 +19869,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/e30cfc9b-bede-46e9-b9ef-9d3e8a862a23")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -19654,7 +20073,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_2x??_*")
+		(property ki_fp_filters "*_PinHeader_2x07_P2.54mm_Vertical")
 		(path "/e4d60ca1-7a19-4e1e-8b2a-f158ad727f9d")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -20092,7 +20511,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/6070d075-92a9-40eb-8fb2-f1b9a09f7b41")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -20311,7 +20730,7 @@
 		)
 		(property "Part Evaluation" "15 ohm, 1% 0603 (Uniroyal 0603WAF150JT5E, JLCPCB Basic) matches the schematic value, tolerance, and existing 0603 footprint. Replaces C25118, which was 47 ohm in an 0402 body - wrong value and wrong package for this USB D+/D- series position."
 			(at 0 0 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(hide yes)
 			(uuid "b0dff7f6-5f35-4545-b6b8-dfe59a571098")
 			(effects
@@ -20321,7 +20740,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/64293081-c640-4b95-a305-01211d6c649f/74c40411-6501-4d2a-9a23-2c5518100f72")
 		(sheetname "/USB-C / VBUS sense/")
 		(sheetfile "usb.kicad_sch")
@@ -20525,7 +20944,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "MountingHole*Pad*")
+		(property ki_fp_filters "*_MountingHole_3.2mm_M3_DIN965_Pad")
 		(path "/00000000-0000-0000-0000-0000608f63ea/f03554dd-b469-4572-abdc-ee301ada652c")
 		(sheetname "/power/")
 		(sheetfile "power.kicad_sch")
@@ -20660,7 +21079,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/64293081-c640-4b95-a305-01211d6c649f/c7023b63-1264-4c8b-97b3-4dc90d14260c")
 		(sheetname "/USB-C / VBUS sense/")
 		(sheetfile "usb.kicad_sch")
@@ -20879,7 +21298,7 @@
 		)
 		(property "Part Evaluation" "15 ohm, 1% 0603 (Uniroyal 0603WAF150JT5E, JLCPCB Basic) matches the schematic value, tolerance, and existing 0603 footprint. Replaces C25118, which was 47 ohm in an 0402 body - wrong value and wrong package for this USB D+/D- series position."
 			(at 0 0 0)
-			(layer "F.SilkS")
+			(layer "F.Fab")
 			(hide yes)
 			(uuid "84fed448-3eef-4ffa-a6ea-9466bf3eda00")
 			(effects
@@ -20889,7 +21308,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property ki_fp_filters "*_R_0603_1608Metric")
 		(path "/64293081-c640-4b95-a305-01211d6c649f/c365b475-8809-4267-8b4a-36cbba6493e1")
 		(sheetname "/USB-C / VBUS sense/")
 		(sheetfile "usb.kicad_sch")
@@ -21093,7 +21512,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property ki_fp_filters "*_JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical")
 		(path "/00000000-0000-0000-0000-000060ad3d5f")
 		(sheetname "/")
 		(sheetfile "smart_motor_controller.kicad_sch")
@@ -21685,7 +22104,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "USB*C*Receptacle*")
+		(property ki_fp_filters "*_USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal")
 		(path "/64293081-c640-4b95-a305-01211d6c649f/a9396d26-2bc3-49d4-9049-1866243017c1")
 		(sheetname "/USB-C / VBUS sense/")
 		(sheetfile "usb.kicad_sch")
@@ -22065,16 +22484,6 @@
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-000060c65ee5")
 	)
-	(gr_line
-		(start 167.8 63.65)
-		(end 185.7 63.65)
-		(stroke
-			(width 0.15)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "17d4bb0e-a86b-4c59-bb48-de5f51f98e93")
-	)
 	(gr_circle
 		(center 170.655113 91.2)
 		(end 170.805113 91.2)
@@ -22262,20 +22671,18 @@
 		(layer "Edge.Cuts")
 		(uuid "00000000-0000-0000-0000-000060a9f1ae")
 	)
-	(gr_text "6.5-28V"
-		(at 145 112.6 0)
-		(layer "F.SilkS")
-		(uuid "1ec928ca-bdb0-477a-9b26-9254c3ed704d")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.11)
-			)
-			(justify left bottom)
+	(gr_line
+		(start 167.8 63.65)
+		(end 185.7 63.65)
+		(stroke
+			(width 0.15)
+			(type solid)
 		)
+		(layer "F.Fab")
+		(uuid "17d4bb0e-a86b-4c59-bb48-de5f51f98e93")
 	)
 	(gr_text "GND 3.3V"
-		(at 169.05 63.65 270)
+		(at 169.05 64.1 270)
 		(layer "F.SilkS")
 		(uuid "7efbd8af-86b5-47dc-b716-9f5bd340b716")
 		(effects
@@ -22341,7 +22748,7 @@
 		)
 	)
 	(gr_text "GND 3.3V"
-		(at 184.35 63.65 270)
+		(at 184.35 64.1 270)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-000062ad7b9b")
 		(effects
@@ -22349,6 +22756,18 @@
 				(size 0.8 0.7)
 				(thickness 0.12)
 			)
+		)
+	)
+	(gr_text "6.5-28V"
+		(at 145 112.6 0)
+		(layer "F.SilkS")
+		(uuid "1ec928ca-bdb0-477a-9b26-9254c3ed704d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.11)
+			)
+			(justify left bottom)
 		)
 	)
 	(gr_text "+\n"
@@ -22428,8 +22847,8 @@
 			)
 		)
 	)
-	(gr_text "+\n"
-		(at 141.9 107.3 90)
+	(gr_text "+"
+		(at 144 107.4 90)
 		(layer "F.SilkS")
 		(uuid "00000000-0000-0000-0000-00006050450f")
 		(effects
@@ -22446,17 +22865,6 @@
 		(effects
 			(font
 				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "JLCJLCJLCJLC"
-		(at 169.5 74.74 0)
-		(layer "F.SilkS")
-		(uuid "00000000-0000-0000-0000-000060c661f1")
-		(effects
-			(font
-				(size 0.9 0.9)
 				(thickness 0.15)
 			)
 		)
@@ -22718,7 +23126,7 @@
 		)
 	)
 	(gr_text "3.3V"
-		(at 130.6 60.8 270)
+		(at 134.95 60.8 270)
 		(layer "F.SilkS")
 		(uuid "f470477a-ffd3-483e-85d6-72f37b1dd072")
 		(effects
@@ -22797,12 +23205,12 @@
 		)
 	)
 	(gr_text "6.5-28V"
-		(at 148.5 112.6 0)
+		(at 148.5 114.1 0)
 		(layer "B.SilkS")
 		(uuid "6df594ee-5005-4506-8cca-ae7dfa31da66")
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 0.8 0.8)
 				(thickness 0.11)
 			)
 			(justify left bottom mirror)
@@ -23157,7 +23565,7 @@
 		)
 	)
 	(gr_text "3.3V"
-		(at 130.6 60.8 270)
+		(at 134.95 60.8 270)
 		(layer "B.SilkS")
 		(uuid "a6b71a95-e47a-4ed3-9191-0a829f0f03b6")
 		(effects
@@ -23322,6 +23730,17 @@
 				(thickness 0.25)
 			)
 			(justify mirror)
+		)
+	)
+	(gr_text "JLCJLCJLCJLC"
+		(at 169.5 74.74 0)
+		(layer "F.Fab")
+		(uuid "00000000-0000-0000-0000-000060c661f1")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
 		)
 	)
 	(gr_text "Schematic Editor"
@@ -24143,8 +24562,8 @@
 		(uuid "2ed3bbab-96f7-4828-a48e-05892bf7de3c")
 	)
 	(segment
-		(start 171.25 83.86)
-		(end 171.225 83.835)
+		(start 171.225 83.875)
+		(end 171.25 83.9)
 		(width 0.4)
 		(layer "F.Cu")
 		(net "GND")
@@ -24479,7 +24898,7 @@
 		(uuid "9897880a-fec4-4afa-b9bd-318b48d0a929")
 	)
 	(segment
-		(start 171.225 83.835)
+		(start 171.225 83.875)
 		(end 171.225 82.6)
 		(width 0.4)
 		(layer "F.Cu")
@@ -26122,7 +26541,7 @@
 	)
 	(segment
 		(start 131.399998 71.35)
-		(end 131.699998 71.65)
+		(end 131.699999 71.65)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "USB_CONN_D-")
@@ -26154,7 +26573,7 @@
 	)
 	(segment
 		(start 131.349999 71.3)
-		(end 131.699998 71.65)
+		(end 131.699999 71.65)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "USB_CONN_D-")
@@ -26710,7 +27129,7 @@
 	)
 	(segment
 		(start 128.9025 101.55)
-		(end 130.2 101.55)
+		(end 130.449999 101.55)
 		(width 0.4)
 		(layer "F.Cu")
 		(net "+3V3")
@@ -26805,14 +27224,6 @@
 		(uuid "b34b241a-9b00-417f-9297-d37d32e14537")
 	)
 	(segment
-		(start 130.5 101.5)
-		(end 130.3 101.55)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "b66e5033-895a-4cd6-9e42-ca764d7b79b1")
-	)
-	(segment
 		(start 165.550113 90.405)
 		(end 165.555113 90.4)
 		(width 0.4)
@@ -26838,7 +27249,7 @@
 	)
 	(segment
 		(start 141.65 80.25)
-		(end 139.2 80.25)
+		(end 139 80.25)
 		(width 0.5)
 		(layer "F.Cu")
 		(net "+3V3")
@@ -26877,7 +27288,7 @@
 		(uuid "dc5836b0-ed4f-442c-adf4-89c41ff790f9")
 	)
 	(segment
-		(start 130.2 101.55)
+		(start 130.449999 101.55)
 		(end 130.5 101.5)
 		(width 0.4)
 		(layer "F.Cu")
@@ -26899,14 +27310,6 @@
 		(layer "F.Cu")
 		(net "+3V3")
 		(uuid "ea81b697-6af2-4a38-8e58-1bcd94f901e0")
-	)
-	(segment
-		(start 130.3 101.55)
-		(end 130.25 101.55)
-		(width 0.4)
-		(layer "F.Cu")
-		(net "+3V3")
-		(uuid "ef319b9a-0bb6-44b4-8064-fd5c02f3881a")
 	)
 	(segment
 		(start 166.75 81.825)

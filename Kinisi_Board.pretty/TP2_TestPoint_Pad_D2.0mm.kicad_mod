@@ -50,7 +50,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "Pin* Test*")
+	(property ki_fp_filters "*_TestPoint_Pad_D1.5mm *_TestPoint_Pad_D2.0mm")
 	(sheetname "/USB-C / VBUS sense/")
 	(sheetfile "usb.kicad_sch")
 	(duplicate_pad_numbers_are_jumpers no)

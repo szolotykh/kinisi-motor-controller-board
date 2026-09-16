@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "TerminalBlock*:*")
+	(property ki_fp_filters "*_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical *_Ningbo_Kangnex_Elec_WJ128V_5_0_2P")
 	(sheetname "/")
 	(sheetfile "smart_motor_controller.kicad_sch")
 	(zone_connect 2)

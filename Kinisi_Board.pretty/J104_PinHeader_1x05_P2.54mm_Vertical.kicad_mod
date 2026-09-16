@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "Connector*:*_1x??_*")
+	(property ki_fp_filters "*_PinHeader_1x05_P2.54mm_Vertical")
 	(sheetname "/")
 	(sheetfile "smart_motor_controller.kicad_sch")
 	(attr through_hole)

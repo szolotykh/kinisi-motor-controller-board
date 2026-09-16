@@ -11,7 +11,7 @@
 		(uuid "259d32a8-d6cd-431a-8569-b773865426c1")
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 0.8 0.8)
 				(thickness 0.11)
 			)
 		)
@@ -61,7 +61,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
+	(property ki_fp_filters "*_D_SOD-123")
 	(sheetname "/power/")
 	(sheetfile "power.kicad_sch")
 	(zone_connect 2)

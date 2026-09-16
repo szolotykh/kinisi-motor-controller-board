@@ -62,7 +62,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "SOT?23*")
+	(property ki_fp_filters "*_SOT-23-6")
 	(sheetname "/USB-C / VBUS sense/")
 	(sheetfile "usb.kicad_sch")
 	(attr smd)

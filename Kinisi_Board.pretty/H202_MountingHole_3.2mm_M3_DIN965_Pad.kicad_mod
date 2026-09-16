@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "MountingHole*Pad*")
+	(property ki_fp_filters "*_MountingHole_3.2mm_M3_DIN965_Pad")
 	(sheetname "/power/")
 	(sheetfile "power.kicad_sch")
 	(duplicate_pad_numbers_are_jumpers no)

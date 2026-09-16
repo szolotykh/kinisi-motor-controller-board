@@ -11,12 +11,12 @@
 		(uuid "668966fc-40dd-48ca-9938-4208973bfce8")
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 0.8 0.8)
 				(thickness 0.11)
 			)
 		)
 	)
-	(property "Value" "0.15"
+	(property "Value" "0.1"
 		(at 0 1.43 180)
 		(layer "F.Fab")
 		(uuid "dcf10863-81d8-4d31-ad3b-abae286b6da3")
@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(property "LCSC Part #" "C45879"
+	(property "LCSC Part #" "C5844345"
 		(at 66.45 269.55 90)
 		(layer "F.Fab")
 		(hide yes)
@@ -61,7 +61,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "R_*")
+	(property ki_fp_filters "*_R_0603_1608Metric")
 	(sheetname "/Brushed motor and encoders/")
 	(sheetfile "brushed_motors_and_encoders.kicad_sch")
 	(attr smd)

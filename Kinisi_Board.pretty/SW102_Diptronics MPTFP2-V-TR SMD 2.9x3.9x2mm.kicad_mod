@@ -59,9 +59,10 @@
 			)
 		)
 	)
+	(property ki_fp_filters "*_Diptronics?MPTFP2-V-TR?SMD?2.9x3.9x2mm")
 	(sheetname "/")
 	(sheetfile "smart_motor_controller.kicad_sch")
-	(attr through_hole)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -3 -1.5)
@@ -102,6 +103,17 @@
 		)
 		(layer "F.SilkS")
 		(uuid "5254703c-1cf3-49f8-9d12-7190d63180cd")
+	)
+	(fp_rect
+		(start -3.25 -1.75)
+		(end 3.25 1.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "424da90c-4772-4e34-b1fc-0e9eaf9c0ebd")
 	)
 	(fp_line
 		(start -2 -1.25)

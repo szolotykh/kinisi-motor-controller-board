@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "Connector*:*_1x??_*")
+	(property ki_fp_filters "*_JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical")
 	(sheetname "/")
 	(sheetfile "smart_motor_controller.kicad_sch")
 	(attr through_hole)

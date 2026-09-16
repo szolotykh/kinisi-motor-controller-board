@@ -77,7 +77,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "R_*")
+	(property ki_fp_filters "*_R_0603_1608Metric")
 	(sheetname "/")
 	(sheetfile "smart_motor_controller.kicad_sch")
 	(attr smd)

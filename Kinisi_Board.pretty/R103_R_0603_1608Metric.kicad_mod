@@ -64,7 +64,7 @@
 	)
 	(property "Part Evaluation" "15 ohm, 1% 0603 (Uniroyal 0603WAF150JT5E, JLCPCB Basic) matches the schematic value, tolerance, and existing 0603 footprint. Replaces C25118, which was 47 ohm in an 0402 body - wrong value and wrong package for this USB D+/D- series position."
 		(at 0 0 0)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(hide yes)
 		(uuid "84fed448-3eef-4ffa-a6ea-9466bf3eda00")
 		(effects
@@ -74,7 +74,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "R_*")
+	(property ki_fp_filters "*_R_0603_1608Metric")
 	(sheetname "/USB-C / VBUS sense/")
 	(sheetfile "usb.kicad_sch")
 	(attr smd)

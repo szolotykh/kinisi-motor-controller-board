@@ -61,7 +61,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "LQFP*10x10mm*P0.5mm*")
+	(property ki_fp_filters "*_LQFP-64_10x10mm_P0.5mm")
 	(sheetname "/")
 	(sheetfile "smart_motor_controller.kicad_sch")
 	(attr smd)

@@ -62,7 +62,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "Connector*:*_2x??_*")
+	(property ki_fp_filters "*_Encoder_PinHeader_4x04_P2.54mm_Vertical")
 	(sheetname "/Brushed motor and encoders/")
 	(sheetfile "brushed_motors_and_encoders.kicad_sch")
 	(attr through_hole)

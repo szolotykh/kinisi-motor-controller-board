@@ -47,12 +47,103 @@
 			)
 		)
 	)
-	(property ki_fp_filters "TerminalBlock*:*")
+	(property ki_fp_filters "*_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical *_Ningbo_Kangnex_Elec_WJ128V_5_0_2P")
 	(sheetname "/Brushed motor and encoders/")
 	(sheetfile "brushed_motors_and_encoders.kicad_sch")
 	(zone_connect 2)
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.3 -4.2)
+		(end -4.3 -3.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b5c8f801-e708-4fda-a0fa-49ee62e36253")
+	)
+	(fp_line
+		(start -4.3 -4.2)
+		(end -3.5 -4.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "959b805e-b5e7-488f-a205-45cb70e20170")
+	)
+	(fp_line
+		(start -4.3 4.6)
+		(end -4.3 3.8)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "be47f46f-695b-453a-b038-8921aa1c2cf7")
+	)
+	(fp_line
+		(start -4.3 4.6)
+		(end -3.5 4.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ae81dedd-62c4-410b-a438-05068a949e2d")
+	)
+	(fp_line
+		(start 4.3 -4.2)
+		(end 3.5 -4.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0113c0df-92c5-4ae8-82df-47e0e06c288e")
+	)
+	(fp_line
+		(start 4.3 -4.2)
+		(end 4.3 -3.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "98f75c4c-5492-4586-9f29-2a972bfffd0a")
+	)
+	(fp_line
+		(start 4.3 4.6)
+		(end 3.5 4.6)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "91a0ecf9-ffa0-4354-91d1-dd8809f47893")
+	)
+	(fp_line
+		(start 4.3 4.6)
+		(end 4.3 3.8)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "032ff49f-b492-4cf4-9a6e-8391907c6def")
+	)
+	(fp_rect
+		(start -5.85 -5.65)
+		(end 5.85 5.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0be92447-a7db-452d-93f7-1ab50fa538e7")
+	)
 	(fp_line
 		(start -5 -5)
 		(end 5 -5)
@@ -60,7 +151,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "017a624a-165a-47cf-8f74-b3af4ace7cfc")
 	)
 	(fp_line
@@ -70,7 +161,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "dcab48fd-8f11-4b11-87e0-0cf7a94eb98d")
 	)
 	(fp_line
@@ -80,7 +171,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "9be0a2ae-9a25-4241-bcb2-d455d9b2f043")
 	)
 	(fp_line
@@ -90,7 +181,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "cd219035-bac0-4217-be47-32b8cc388ba0")
 	)
 	(fp_line
@@ -100,7 +191,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "61d60ac7-e4fb-48a2-9269-563d8f6cf548")
 	)
 	(fp_line
@@ -110,7 +201,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "169dccdc-b2d1-49a8-8194-3a6f9f3677a3")
 	)
 	(fp_line
@@ -120,7 +211,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "b0270aa7-9a8a-4757-9362-ccd329dddbd5")
 	)
 	(fp_line
@@ -130,7 +221,7 @@
 			(width 0.12)
 			(type solid)
 		)
-		(layer "F.SilkS")
+		(layer "F.Fab")
 		(uuid "d7083e40-ac55-44f7-888d-dd9ec4c5a9ff")
 	)
 	(pad "1" thru_hole rect

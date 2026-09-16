@@ -61,7 +61,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+	(property ki_fp_filters "*_L_0603_1608Metric *_L_Sunlord_MWSA0518_5.4x5.2mm")
 	(sheetname "/power/")
 	(sheetfile "power.kicad_sch")
 	(zone_connect 2)
@@ -232,5 +232,14 @@
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Sunlord_MWSA0518S.step"
- (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

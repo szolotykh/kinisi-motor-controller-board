@@ -11,7 +11,7 @@
 		(uuid "43887797-a694-4bc7-8083-94bdd282709a")
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 0.8 0.8)
 				(thickness 0.11)
 			)
 		)
@@ -61,7 +61,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "R_*")
+	(property ki_fp_filters "*_R_0603_1608Metric")
 	(sheetname "/power/")
 	(sheetfile "power.kicad_sch")
 	(zone_connect 2)

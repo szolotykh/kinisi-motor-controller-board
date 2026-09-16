@@ -11,7 +11,7 @@
 		(uuid "c306bdff-2528-49f3-9cca-c6e2bc341c05")
 		(effects
 			(font
-				(size 0.7 0.7)
+				(size 0.8 0.8)
 				(thickness 0.11)
 			)
 		)
@@ -61,7 +61,7 @@
 			)
 		)
 	)
-	(property ki_fp_filters "C_*")
+	(property ki_fp_filters "*_C_0603_1608Metric *_C_1206_3216Metric")
 	(sheetname "/Brushed motor and encoders/")
 	(sheetfile "brushed_motors_and_encoders.kicad_sch")
 	(zone_connect 2)

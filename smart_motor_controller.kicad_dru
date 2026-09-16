@@ -1,0 +1,8 @@
+(version 1)
+# WJ128V-5.0 modular terminal blocks join on 10 mm centers (two 5 mm poles).
+# Their 0.6 mm joining tongues and individual assembly margins intentionally
+# share space. Allow only these three mating pairs; all other clearances apply.
+# Drawing: https://atta.szlcsc.com/upload/public/pdf/source/20260407/DE71502F3023B5C217C431E660E8AE39.pdf
+(rule "Interlocking motor terminal pairs"
+  (condition "(A.Reference == 'J301' && B.Reference == 'J303') || (A.Reference == 'J303' && B.Reference == 'J301') || (A.Reference == 'J303' && B.Reference == 'J302') || (A.Reference == 'J302' && B.Reference == 'J303') || (A.Reference == 'J302' && B.Reference == 'J304') || (A.Reference == 'J304' && B.Reference == 'J302')")
+  (constraint courtyard_clearance (min -1mm)))

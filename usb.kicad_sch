@@ -10,7 +10,7 @@
 		(company "VsReality ")
 	)
 	(lib_symbols
-		(symbol "Connector:TestPoint_Small"
+		(symbol "Kinisi_Schematic:Connector_TestPoint_Small"
 			(pin_numbers
 				(hide yes)
 			)
@@ -87,7 +87,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Pin* Test*"
+			(property "ki_fp_filters" "*_TestPoint_Pad_D1.5mm *_TestPoint_Pad_D2.0mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -98,7 +98,7 @@
 					)
 				)
 			)
-			(symbol "TestPoint_Small_0_1"
+			(symbol "Connector_TestPoint_Small_0_1"
 				(circle
 					(center 0 0)
 					(radius 0.508)
@@ -111,7 +111,7 @@
 					)
 				)
 			)
-			(symbol "TestPoint_Small_1_1"
+			(symbol "Connector_TestPoint_Small_1_1"
 				(pin passive line
 					(at 0 0 90)
 					(length 0)
@@ -133,7 +133,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Small"
+		(symbol "Kinisi_Schematic:Device_R_Small"
 			(pin_numbers
 				(hide yes)
 			)
@@ -212,7 +212,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_*"
+			(property "ki_fp_filters" "*_R_0603_1608Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -223,7 +223,7 @@
 					)
 				)
 			)
-			(symbol "R_Small_0_1"
+			(symbol "Device_R_Small_0_1"
 				(rectangle
 					(start -0.762 1.778)
 					(end 0.762 -1.778)
@@ -236,7 +236,7 @@
 					)
 				)
 			)
-			(symbol "R_Small_1_1"
+			(symbol "Device_R_Small_1_1"
 				(pin passive line
 					(at 0 2.54 270)
 					(length 0.762)
@@ -276,7 +276,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Kinisi_Validated:USBLC6-2SC6"
+		(symbol "Kinisi_Schematic:Kinisi_Validated_USBLC6-2SC6"
 			(pin_names
 				(hide yes)
 			)
@@ -351,7 +351,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "ki_fp_filters" "*_SOT-23-6"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -362,7 +362,7 @@
 					)
 				)
 			)
-			(symbol "USBLC6-2SC6_0_1"
+			(symbol "Kinisi_Validated_USBLC6-2SC6_0_1"
 				(rectangle
 					(start -7.62 -7.62)
 					(end 7.62 7.62)
@@ -716,7 +716,7 @@
 					)
 				)
 			)
-			(symbol "USBLC6-2SC6_1_1"
+			(symbol "Kinisi_Validated_USBLC6-2SC6_1_1"
 				(pin passive line
 					(at -10.16 -2.54 0)
 					(length 2.54)
@@ -828,7 +828,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Kinisi_Validated:USB_C_Receptacle_USB2.0_16P"
+		(symbol "Kinisi_Schematic:Kinisi_Validated_USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -901,7 +901,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "USB*C*Receptacle*"
+			(property "ki_fp_filters" "*_USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -912,7 +912,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_16P_0_0"
+			(symbol "Kinisi_Validated_USB_C_Receptacle_USB2.0_16P_0_0"
 				(rectangle
 					(start -0.254 -17.78)
 					(end 0.254 -16.764)
@@ -1024,7 +1024,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_16P_0_1"
+			(symbol "Kinisi_Validated_USB_C_Receptacle_USB2.0_16P_0_1"
 				(rectangle
 					(start -10.16 17.78)
 					(end 10.16 -17.78)
@@ -1225,7 +1225,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_16P_1_1"
+			(symbol "Kinisi_Validated_USB_C_Receptacle_USB2.0_16P_1_1"
 				(pin passive line
 					(at 0 -22.86 90)
 					(length 5.08)
@@ -2305,7 +2305,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Kinisi_Validated:USBLC6-2SC6")
+		(lib_id "Kinisi_Schematic:Kinisi_Validated_USBLC6-2SC6")
 		(at 138.43 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -2558,7 +2558,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint_Small")
+		(lib_id "Kinisi_Schematic:Connector_TestPoint_Small")
 		(at 144.78 49.53 0)
 		(unit 1)
 		(body_style 1)
@@ -2635,7 +2635,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 173.99 60.96 180)
 		(unit 1)
 		(body_style 1)
@@ -3041,7 +3041,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 173.99 68.58 180)
 		(unit 1)
 		(body_style 1)
@@ -3143,7 +3143,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 151.13 111.76 270)
 		(unit 1)
 		(body_style 1)
@@ -3243,7 +3243,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 137.16 57.15 90)
 		(unit 1)
 		(body_style 1)
@@ -3421,7 +3421,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Kinisi_Validated:USB_C_Receptacle_USB2.0_16P")
+		(lib_id "Kinisi_Schematic:Kinisi_Validated_USB_C_Receptacle_USB2.0_16P")
 		(at 115.57 68.58 0)
 		(unit 1)
 		(body_style 1)
@@ -3644,7 +3644,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 125.73 111.76 270)
 		(unit 1)
 		(body_style 1)
@@ -3744,7 +3744,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
+		(lib_id "Kinisi_Schematic:Device_R_Small")
 		(at 137.16 62.23 90)
 		(unit 1)
 		(body_style 1)

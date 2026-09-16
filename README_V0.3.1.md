@@ -1,24 +1,41 @@
-# Kinisi Motor Controller â€” v0.3.1
+# Kinisi Motor Controller - v0.3.1
 
-Implemented in the schematic, PCB, and companion firmware. **Fabrication status: HOLD.** This is a reviewed design revision, not a released or physically validated board. Existing manufacturing outputs belong to the earlier revision and must not be used for v0.3.1.
+## Current status - 2026-09-16
 
-## Final board review — 2026-09-10
+The restored USB-C/SWD layout and all original copper pad patterns are retained.
+R301-R304 remain 0.1 ohm / 0.5 W / 0603, YAGEO PE0603FRF570R1L / C5844345.
+All 84 component placements and 143 routing vias are unchanged. The earlier
+broad repair work remains in stash `5310f8d`.
 
-**Fabrication remains on hold.** The [final review](docs/v0.3.1/final-review/README.md)
-identifies motor-shunt power ratings, stale production outputs, the displaced
-SWD supply label, regulator validation needs, and warnings hidden by existing
-ignored checks. Generated reports and renders are retained locally, outside
-the commit. The zero counts below apply to the configured checks only.
+PCB DRC and schematic ERC now report **zero errors and zero warnings**, with
+all previously ignored checks enabled. Library metadata, switch attributes,
+thermal-pad classification, courtyards and silkscreen were corrected. Five
+trace endpoints were centered on their existing vias; electrical connectivity
+and copper pad geometry are unchanged. Inner layers remain +3V3 and GND planes.
 
-## Current DRC / ERC status — 2026-09-10
+The local symbol library now holds the board-specific footprint filters. This
+accounts for many changed metadata files without changing circuit behavior.
+One documented mechanical rule allows only the three pairs of intentionally
+interlocking motor-terminal courtyards to overlap.
 
-PCB DRC and schematic ERC now pass with **zero errors and warnings**, zero
-unconnected items and zero schematic/PCB parity issues under the existing
-project rules. The cleanup preserved electrical connectivity, component and
-pad geometry, vias and the dedicated inner planes. No rules were relaxed.
-Board-specific footprints and symbols are now stored in project-local libraries.
-J9 and L201 have corrected 3D-model references.
-The 2026-09-09 verification results below are historical and superseded.
+**Remaining:** terminal holes are still 1.2 mm versus the manufacturer's 1.5 mm
+recommendation; the hole-only change awaits a decision. Shunt procurement,
+J310/L201 fit and ratings, physical motor/regulator tests, and the unsaved
+KiCad editor buffer remain open. JLCPCB C5844345 is out of stock. The nominal
+motor trip is about 3.224 A; this is not a continuous-current rating.
+
+Manufacturing files were refreshed and verified, but are a candidate pending
+those items. No design commit, purchase or upload was made.
+
+- [Current review and bench-test plan](docs/v0.3.1/review-2026-09-16.md)
+- [Manufacturing candidate](production/v0.3.1-2026-09-16/README.md)
+- [Fabrication ZIP](production/v0.3.1-2026-09-16/fabrication.zip)
+
+## Historical implementation and validation notes
+
+The following notes preserve earlier implementation details, including the motor
+timer table. Dated findings/status statements below are historical; use the
+current review linked above for the present state.
 
 ## Implemented changes
 
