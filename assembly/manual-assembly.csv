@@ -1,4 +1,5 @@
 "Designator","Value","Footprint","LCSC (unverified for J310)"
+"F201","MINI fuse holder","Kinisi_Board:F201_Fuseholder_Blade_Mini_Keystone_3568","C5249699"
 "J9","Input 12V","Kinisi_Board:J9_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical",""
 "J101","Conn_02x07_Odd_Even","Kinisi_Board:J101_PinHeader_2x07_P2.54mm_Vertical",""
 "J102","I2C_CONN","Kinisi_Board:J102_JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical",""

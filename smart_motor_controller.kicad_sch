@@ -11565,82 +11565,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "Kinisi_Schematic:VMOTORS")
-		(at 140.97 27.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000603194b4")
-		(property "Reference" "#PWR0102"
-			(at 140.97 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VMOTORS"
-			(at 141.351 23.5458 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 140.97 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 140.97 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 140.97 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a1fb8b26-8f96-47b4-ad9d-f8273f1fc68d")
-		)
-		(instances
-			(project "smart_motor_controller"
-				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
-					(reference "#PWR0102")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(global_label "VIN_RAW" (shape passive) (at 140.97 27.94 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b6298815-4d9f-5342-b92a-234828617da4"))
 	(symbol
 		(lib_id "power:GND")
 		(at 140.97 30.48 0)
@@ -14738,4 +14663,5 @@
 		)
 	)
 	(embedded_fonts no)
+(sheet (at 209.55 106.68) (size 53.34 15.24) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0) (type solid)) (fill (color 0 0 0 0)) (uuid "6f3cfceb-52a4-5b53-a567-bd4731b6da33") (property "Sheetname" "Input protection" (at 232.41 104.14 0) (effects (font (size 1.27 1.27)) ))(property "Sheetfile" "input_protection.kicad_sch" (at 234.95 124.46 0) (effects (font (size 1.27 1.27)) ))(instances (project "smart_motor_controller" (path "/54a8299a-8af5-4797-a59a-a6e866f823f7" (page "5")))))
 )

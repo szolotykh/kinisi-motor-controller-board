@@ -1,35 +1,31 @@
 # Kinisi Motor Controller - v0.3.1
 
-## Current status - 2026-09-16
+## Current status — on-board fuse, 2026-09-17
 
-The restored USB-C/SWD layout and all original copper pad patterns are retained.
-R301-R304 remain 0.1 ohm / 0.5 W / 0603, YAGEO PE0603FRF570R1L / C5844345.
-All 84 component placements and 143 routing vias are unchanged. The earlier
-broad repair work remains in stash `5310f8d`.
+F201 is now a PCB-mounted Keystone 3568 MINI automotive blade fuse holder
+(C5249699), replacing the external-fuse arrangement. J9 feeds F201 before the
+LM74500-Q1 / CSD18540Q5B reverse-polarity stage. VMOTORS remains a back-layer region.
 
-PCB DRC and schematic ERC now report **zero errors and zero warnings**, with
-all previously ignored checks enabled. Library metadata, switch attributes,
-thermal-pad classification, courtyards and silkscreen were corrected. Five
-trace endpoints were centered on their existing vias; electrical connectivity
-and copper pad geometry are unchanged. Inner layers remain +3V3 and GND planes.
+The buck converter core rotated 90° and moved right, with local input/soft-start
+adjustments. Its power LED stays nearby, and NRST moved right. Original footprint
+patterns and holes, 0603 shunts, motor/USB/SWD placements, J9 and the board outline
+are preserved. All 89 footprints are on top; inner layers remain +3V3 and GND planes.
 
-The local symbol library now holds the board-specific footprint filters. This
-accounts for many changed metadata files without changing circuit behavior.
-One documented mechanical rule allows only the three pairs of intentionally
-interlocking motor-terminal courtyards to overlap.
+Full DRC/ERC: **zero errors and warnings**, with zero unconnected items or schematic
+mismatches. Reviewed saved copper fills, exported images and all new/moved via holes.
+Manufacturing files now contain 71 SMD references / 40 BOM groups, 11 manual
+components and 89 total placement rows.
 
-**Remaining:** terminal holes are still 1.2 mm versus the manufacturer's 1.5 mm
-recommendation; the hole-only change awaits a decision. Shunt procurement,
-J310/L201 fit and ratings, physical motor/regulator tests, and the unsaved
-KiCad editor buffer remain open. JLCPCB C5844345 is out of stock. The nominal
-motor trip is about 3.224 A; this is not a continuous-current rating.
+This is a **prototype candidate**. Fuse amperage, holder procurement
+(LCSC out of stock at this check), enclosure fit, effective C208 capacitance and
+physical electrical/thermal validation remain open, along with prior shunt,
+connector and inductor qualifications. R301–R304 remain 0.1 ohm / 0.5 W / 0603;
+the nominal 3.224 A motor trip is not a continuous-current rating. Earlier broad
+repair work remains stashed and was not reapplied.
 
-Manufacturing files were refreshed and verified, but are a candidate pending
-those items. No design commit, purchase or upload was made.
-
-- [Current review and bench-test plan](docs/v0.3.1/review-2026-09-16.md)
-- [Manufacturing candidate](production/v0.3.1-2026-09-16/README.md)
-- [Fabrication ZIP](production/v0.3.1-2026-09-16/fabrication.zip)
+- [Current review and exported images](docs/v0.3.1/onboard-fuse-review-2026-09-17.md)
+- [Manufacturing candidate](production/v0.3.1-onboard-fuse-2026-09-17/README.md)
+- [Fabrication ZIP](production/v0.3.1-onboard-fuse-2026-09-17/fabrication.zip)
 
 ## Historical implementation and validation notes
 
