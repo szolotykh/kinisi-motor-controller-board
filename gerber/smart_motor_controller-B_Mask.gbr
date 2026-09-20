@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*%
-%TF.CreationDate,2026-09-17T00:01:56-07:00*%
+%TF.CreationDate,2026-09-19T22:54:42-07:00*%
 %TF.ProjectId,smart_motor_controller,736d6172-745f-46d6-9f74-6f725f636f6e,0.3.1*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Bot*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.6) date 2026-09-17 00:01:56*
+G04 Created by KiCad (PCBNEW 10.0.6) date 2026-09-19 22:54:42*
 %MOMM*%
 %LPD*%
 G01*
@@ -46,9 +46,9 @@ G04 Aperture macros list end*
 G04 APERTURE END LIST*
 D10*
 %TO.C,J9*%
-X14000000Y-56000000D03*
-D11*
 X19000000Y-56000000D03*
+D11*
+X14000000Y-56000000D03*
 %TD*%
 D12*
 %TO.C,J301*%
@@ -144,10 +144,10 @@ X68300000Y-40450000D03*
 %TD*%
 D17*
 %TO.C,F201*%
-X3800000Y-39960000D03*
-X7200000Y-39960000D03*
-X3800000Y-30040000D03*
-X7200000Y-30040000D03*
+X3800000Y-44960000D03*
+X7200000Y-44960000D03*
+X3800000Y-35040000D03*
+X7200000Y-35040000D03*
 %TD*%
 D18*
 %TO.C,H203*%

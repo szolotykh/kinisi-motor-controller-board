@@ -1,31 +1,30 @@
 # Kinisi Motor Controller - v0.3.1
 
-## Current status — on-board fuse, 2026-09-17
+## Current status - power-area layout, 2026-09-19
 
-F201 is now a PCB-mounted Keystone 3568 MINI automotive blade fuse holder
-(C5249699), replacing the external-fuse arrangement. J9 feeds F201 before the
-LM74500-Q1 / CSD18540Q5B reverse-polarity stage. VMOTORS remains a back-layer region.
+The MOSFET gate connection now stays entirely on the front layer, removing the
+trace and two vias that crossed the back-layer VMOTORS region. F201 moved down
+5 mm, the buck group moved up 1.5 mm, and Q201 moved up 2.5 mm. The power LED
+remains beside the converter. Local controller/capacitor placement and supply
+routing were adjusted; original footprints, shunts, connectors and inner planes
+are preserved.
 
-The buck converter core rotated 90° and moved right, with local input/soft-start
-adjustments. Its power LED stays nearby, and NRST moved right. Original footprint
-patterns and holes, 0603 shunts, motor/USB/SWD placements, J9 and the board outline
-are preserved. All 89 footprints are on top; inner layers remain +3V3 and GND planes.
+J9 is rotated 180 degrees: positive is left toward the fuse, ground right in
+the component-side view. The hole locations are unchanged. SWD pin 4 now has
+NRST labels on both sides. C208/C209 are closer to U202 with shorter front-layer
+connections, and the power-area capacitor references now sit beside the correct parts.
 
-Full DRC/ERC: **zero errors and warnings**, with zero unconnected items or schematic
-mismatches. Reviewed saved copper fills, exported images and all new/moved via holes.
-Manufacturing files now contain 71 SMD references / 40 BOM groups, 11 manual
-components and 89 total placement rows.
+Full DRC/ERC reports zero violations, zero unconnected items and zero schematic
+parity issues. All 89 schematic links match and native pad/drill geometry is
+unchanged. This checkpoint includes the latest user layout edits following `6f51f28`.
 
-This is a **prototype candidate**. Fuse amperage, holder procurement
-(LCSC out of stock at this check), enclosure fit, effective C208 capacitance and
-physical electrical/thermal validation remain open, along with prior shunt,
-connector and inductor qualifications. R301–R304 remain 0.1 ohm / 0.5 W / 0603;
-the nominal 3.224 A motor trip is not a continuous-current rating. Earlier broad
-repair work remains stashed and was not reapplied.
+This remains a prototype candidate. Fuse amperage, procurement, enclosure fit,
+effective C208 capacitance and electrical/thermal qualification remain open.
+Existing shunt, connector and inductor qualifications also remain open.
 
-- [Current review and exported images](docs/v0.3.1/onboard-fuse-review-2026-09-17.md)
-- [Manufacturing candidate](production/v0.3.1-onboard-fuse-2026-09-17/README.md)
-- [Fabrication ZIP](production/v0.3.1-onboard-fuse-2026-09-17/fabrication.zip)
+- [Current review and images](docs/v0.3.1/layout-checkpoint-2026-09-19.md)
+- [Manufacturing candidate](production/v0.3.1-power-layout-2026-09-19/README.md)
+- [Fabrication ZIP](production/v0.3.1-power-layout-2026-09-19/fabrication.zip)
 
 ## Historical implementation and validation notes
 
