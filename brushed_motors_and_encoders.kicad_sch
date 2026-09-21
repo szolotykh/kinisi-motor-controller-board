@@ -2776,7 +2776,7 @@
 			)
 		)
 	)
-	(global_label "M2_OUT2"
+	(global_label "M1_OUT2"
 		(shape input)
 		(at 160.02 46.99 180)
 		(effects
@@ -2820,7 +2820,7 @@
 			)
 		)
 	)
-	(global_label "M2_OUT1"
+	(global_label "M1_OUT1"
 		(shape input)
 		(at 160.02 44.45 180)
 		(effects
@@ -2842,7 +2842,7 @@
 			)
 		)
 	)
-	(global_label "M1_OUT1"
+	(global_label "M2_OUT1"
 		(shape input)
 		(at 113.03 44.45 180)
 		(effects
@@ -2864,7 +2864,7 @@
 			)
 		)
 	)
-	(global_label "M1_OUT2"
+	(global_label "M2_OUT2"
 		(shape input)
 		(at 113.03 46.99 180)
 		(effects
@@ -3163,7 +3163,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000060a45b02")
-		(property "Reference" "J304"
+		(property "Reference" "J303"
 			(at 229.87 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3185,7 +3185,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:J304_Ningbo_Kangnex_Elec_WJ128V_5_0_2P"
+		(property "Footprint" "Kinisi_Board:J303_Ningbo_Kangnex_Elec_WJ128V_5_0_2P"
 			(at 231.14 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3226,7 +3226,7 @@
 		(instances
 			(project "smart_motor_controller"
 				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7/00000000-0000-0000-0000-000060a3e5c0"
-					(reference "J304")
+					(reference "J303")
 					(unit 1)
 				)
 			)
@@ -3519,7 +3519,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000060a45b2d")
-		(property "Reference" "J303"
+		(property "Reference" "J301"
 			(at 184.15 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3530,7 +3530,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "M2_CONN"
+		(property "Value" "M1_CONN"
 			(at 184.15 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3541,7 +3541,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:J303_Ningbo_Kangnex_Elec_WJ128V_5_0_2P"
+		(property "Footprint" "Kinisi_Board:J301_Ningbo_Kangnex_Elec_WJ128V_5_0_2P"
 			(at 185.42 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3582,7 +3582,7 @@
 		(instances
 			(project "smart_motor_controller"
 				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7/00000000-0000-0000-0000-000060a3e5c0"
-					(reference "J303")
+					(reference "J301")
 					(unit 1)
 				)
 			)
@@ -3886,7 +3886,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "M1_CONN"
+		(property "Value" "M2_CONN"
 			(at 137.16 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5307,7 +5307,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000060a45bc5")
-		(property "Reference" "J301"
+		(property "Reference" "J300"
 			(at 88.9 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5329,7 +5329,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:J301_Ningbo_Kangnex_Elec_WJ128V_5_0_2P"
+		(property "Footprint" "Kinisi_Board:J300_Ningbo_Kangnex_Elec_WJ128V_5_0_2P"
 			(at 90.17 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5370,7 +5370,7 @@
 		(instances
 			(project "smart_motor_controller"
 				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7/00000000-0000-0000-0000-000060a3e5c0"
-					(reference "J301")
+					(reference "J300")
 					(unit 1)
 				)
 			)

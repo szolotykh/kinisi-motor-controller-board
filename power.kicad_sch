@@ -3475,7 +3475,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nf"
+		(property "Value" "47pF"
 			(at 93.7768 92.583 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3518,7 +3518,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C57112"
+		(property "LCSC Part #" "C1671"
 			(at 91.44 91.44 0)
 			(hide yes)
 			(show_name no)

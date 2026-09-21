@@ -7345,7 +7345,7 @@
 			)
 		)
 	)
-	(global_label "M1_OUT1"
+	(global_label "M2_OUT1"
 		(shape input)
 		(at 38.1 162.56 180)
 		(effects
@@ -7741,7 +7741,7 @@
 			)
 		)
 	)
-	(global_label "M2_OUT1"
+	(global_label "M1_OUT1"
 		(shape input)
 		(at 38.1 157.48 180)
 		(effects
@@ -7763,7 +7763,7 @@
 			)
 		)
 	)
-	(global_label "M1_OUT2"
+	(global_label "M2_OUT2"
 		(shape input)
 		(at 38.1 165.1 180)
 		(effects
@@ -8049,7 +8049,7 @@
 			)
 		)
 	)
-	(global_label "M2_OUT2"
+	(global_label "M1_OUT2"
 		(shape input)
 		(at 38.1 160.02 180)
 		(effects

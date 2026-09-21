@@ -6,7 +6,7 @@
 	(property "Reference" "J301"
 		(at 2.8 6.1 0)
 		(layer "F.Fab")
-		(uuid "bf1fb261-2c1a-4cb3-a75f-b22812e71ec1")
+		(uuid "b5539207-3c13-4428-980b-f114881532c7")
 		(effects
 			(font
 				(size 1 1)
@@ -14,10 +14,10 @@
 			)
 		)
 	)
-	(property "Value" "M0_CONN"
+	(property "Value" "M1_CONN"
 		(at 0.5 -6 0)
 		(layer "F.Fab")
-		(uuid "78ecf2fa-4b6f-4e08-b732-749097fc56ba")
+		(uuid "583d8bb4-25ab-4c3a-aaec-037238d52bc1")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bb6bb005-8db0-4d71-8386-12de35760c57")
+		(uuid "266b7667-d627-44f5-9e65-c6b377d3b473")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "0f843045-bb35-4b55-a46a-1c7deb19cbc4")
+		(uuid "617ed4e8-bdc7-4771-9a68-a81429eb1a49")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -61,7 +61,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "17dfc26d-5fea-4048-85c4-0b369d5879dd")
+		(uuid "601ff3ee-9215-4239-8193-373d13e8b143")
 	)
 	(fp_line
 		(start -4.3 -4.2)
@@ -71,7 +71,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "9cb24552-2197-45d6-b4b7-e1393736214a")
+		(uuid "c4bba893-46f0-412a-a9ba-9eb98693bf1f")
 	)
 	(fp_line
 		(start -4.3 4.6)
@@ -81,7 +81,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "c6384ccf-7786-46b5-b9e7-8df4aaad6e5d")
+		(uuid "61cbab35-401b-4d0c-b4e2-dee3dd9ad849")
 	)
 	(fp_line
 		(start -4.3 4.6)
@@ -91,7 +91,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "6e62bf8a-83b1-43e3-9ac0-c4b23dd2aba8")
+		(uuid "bcef4cb3-f67a-4195-8a69-403dee433894")
 	)
 	(fp_line
 		(start 4.3 -4.2)
@@ -101,7 +101,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "f43ee723-7ff6-4058-91f6-80e175804ac3")
+		(uuid "f5479027-8e8a-4450-a159-df04cdc0c6f8")
 	)
 	(fp_line
 		(start 4.3 -4.2)
@@ -111,7 +111,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "d2f6e9e3-bf05-475e-a1de-6bedb5ce182a")
+		(uuid "7c465610-fa5b-463f-9780-62eb68779723")
 	)
 	(fp_line
 		(start 4.3 4.6)
@@ -121,7 +121,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "d3229633-e74b-44d8-a477-2a67fe281096")
+		(uuid "d394d73c-d8a7-485c-9afa-a25cdfe34fec")
 	)
 	(fp_line
 		(start 4.3 4.6)
@@ -131,7 +131,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "b94408a9-38cb-4e99-8edf-898990baee08")
+		(uuid "e630ba31-7537-4d75-81f0-d3863a253a7a")
 	)
 	(fp_rect
 		(start -5.85 -5.65)
@@ -142,7 +142,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "c48e4b9c-56d5-409d-bd9a-19ca9b25809f")
+		(uuid "a07e8566-b13c-4851-bdd7-dee052225a8b")
 	)
 	(fp_line
 		(start -5 -5)
@@ -152,7 +152,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "8889e459-0a05-4f31-bd97-b5478310a751")
+		(uuid "4f054e29-d884-4ad0-a49e-366b1931b3d2")
 	)
 	(fp_line
 		(start -5 5)
@@ -162,7 +162,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "9236b206-e6d6-4642-bcac-42ff834f240c")
+		(uuid "ce845a9e-6b70-4d74-9af5-09d1e409275e")
 	)
 	(fp_line
 		(start -5 5.3)
@@ -172,7 +172,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "f4b79558-fb4a-48cd-afc1-918b192329bd")
+		(uuid "e1e859e2-317b-4e09-a304-71160fb66968")
 	)
 	(fp_line
 		(start 5 -5)
@@ -182,7 +182,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "4da5a272-607e-4031-9cf6-3a003dc2cad7")
+		(uuid "3d2642b9-6c60-4eba-bc1e-3721848ca025")
 	)
 	(fp_line
 		(start 5 -5)
@@ -192,7 +192,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "8405d139-6434-459b-82f7-4e2322a59921")
+		(uuid "fa8a95ac-ed90-441c-b1d2-04ae6a6848e7")
 	)
 	(fp_line
 		(start 5 5.3)
@@ -202,7 +202,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e9da6362-66f7-46e4-9d12-53f5d97b60a5")
+		(uuid "b8e0d74f-fa19-4d8d-a80b-e6a520b0bd50")
 	)
 	(fp_line
 		(start 5.6 -5)
@@ -212,7 +212,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "e001b5a7-9a32-43f6-a243-3b441aeadbfb")
+		(uuid "fabf5699-0306-410f-8f17-c11b1f778464")
 	)
 	(fp_line
 		(start 5.6 5.3)
@@ -222,7 +222,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "1210eabd-3549-4156-a182-701a13046950")
+		(uuid "56e8ca2f-3b2e-45f4-9247-6d0862bf58d9")
 	)
 	(pad "1" thru_hole rect
 		(at -2.5 0 90)
@@ -230,7 +230,7 @@
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "8b0b4f3e-b007-41d5-a575-a79f4391e65f")
+		(uuid "4dbc2a67-402e-40b2-81ed-fdccc73c1ccd")
 	)
 	(pad "2" thru_hole circle
 		(at 2.5 0)
@@ -238,7 +238,7 @@
 		(drill 1.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "94fff25b-eba3-40bf-9ef0-86e5e36827d7")
+		(uuid "c78bba9b-6294-433d-bdfe-46892cb7c7e9")
 	)
 	(embedded_fonts no)
 )

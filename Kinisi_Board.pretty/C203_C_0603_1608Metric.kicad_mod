@@ -16,7 +16,7 @@
 			)
 		)
 	)
-	(property "Value" "10nf"
+	(property "Value" "47pF"
 		(at 0 1.43 180)
 		(layer "F.Fab")
 		(uuid "8f028467-fab9-4b5e-95de-831cf73ea7fc")
@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(property "LCSC Part #" "C57112"
+	(property "LCSC Part #" "C1671"
 		(at 275.67 183.3 180)
 		(layer "F.Fab")
 		(hide yes)
