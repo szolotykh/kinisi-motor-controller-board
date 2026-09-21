@@ -24185,7 +24185,7 @@
 			)
 		)
 	)
-	(gr_text "6.5-28V"
+	(gr_text "6.5-24V"
 		(at 145 112.6 0)
 		(layer "F.SilkS")
 		(uuid "1ec928ca-bdb0-477a-9b26-9254c3ed704d")
@@ -24576,7 +24576,7 @@
 			)
 		)
 	)
-	(gr_text "6.5-28V"
+	(gr_text "6.5-24V"
 		(at 148.5 114.1 0)
 		(layer "B.SilkS")
 		(uuid "6df594ee-5005-4506-8cca-ae7dfa31da66")
