@@ -1064,6 +1064,10 @@
     [
       "64293081-c640-4b95-a305-01211d6c649f",
       "USB-C / VBUS sense"
+    ],
+    [
+      "6f3cfceb-52a4-5b53-a567-bd4731b6da33",
+      "Input protection"
     ]
   ],
   "text_variables": {},
