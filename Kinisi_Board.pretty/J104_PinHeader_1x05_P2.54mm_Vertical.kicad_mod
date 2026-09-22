@@ -58,7 +58,7 @@
 		(start -1.33 -1.33)
 		(end 0 -1.33)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -68,7 +68,7 @@
 		(start -1.33 0)
 		(end -1.33 -1.33)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -78,7 +78,7 @@
 		(start -1.33 1.27)
 		(end -1.33 11.49)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -88,7 +88,7 @@
 		(start -1.33 1.27)
 		(end 1.33 1.27)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -98,7 +98,7 @@
 		(start -1.33 11.49)
 		(end 1.33 11.49)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -108,7 +108,7 @@
 		(start 1.33 1.27)
 		(end 1.33 11.49)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -218,7 +218,7 @@
 	(pad "1" thru_hole rect
 		(at 0 0)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "3e55adfe-8723-4fe1-8ed7-bf5a70e6676f")
@@ -226,7 +226,7 @@
 	(pad "2" thru_hole oval
 		(at 0 2.54)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "452aa978-ea74-406d-9374-1541f5667dae")
@@ -234,7 +234,7 @@
 	(pad "3" thru_hole oval
 		(at 0 5.08)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "b2540c31-c49a-4e36-8ab9-08e2221f3b35")
@@ -242,7 +242,7 @@
 	(pad "4" thru_hole oval
 		(at 0 7.62)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "e68e2142-bacf-4582-8f6e-ce914572fdb4")
@@ -250,7 +250,7 @@
 	(pad "5" thru_hole oval
 		(at 0 10.16)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "42925b22-38df-405a-9e5d-948a58bab24f")

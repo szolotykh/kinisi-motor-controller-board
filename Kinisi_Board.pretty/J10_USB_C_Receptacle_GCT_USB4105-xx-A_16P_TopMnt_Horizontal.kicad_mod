@@ -12,8 +12,8 @@
 		(uuid "ea660cc3-3a0d-4830-855c-054c373be020")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -89,7 +89,7 @@
 		(start -4.67 -0.1)
 		(end -4.67 -1.8)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -99,7 +99,7 @@
 		(start 4.67 -0.1)
 		(end 4.67 -1.8)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -176,8 +176,8 @@
 		(uuid "8eb0020f-318b-4bfe-966d-293942009238")
 	)
 	(pad "A1" smd roundrect
-		(at -3.2 -3.68)
-		(size 0.6 1.15)
+		(at -3.2 -3.7)
+		(size 0.6 1.11)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "44ff6e70-0da7-4764-aed2-04c5ef5e2efa")
@@ -225,15 +225,15 @@
 		(uuid "087a91e6-9fa7-4339-8b21-4d88649e202f")
 	)
 	(pad "A12" smd roundrect
-		(at 3.2 -3.68)
-		(size 0.6 1.15)
+		(at 3.2 -3.7)
+		(size 0.6 1.11)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "2ff60f94-8042-49da-bdea-e7d8fe810f0f")
 	)
 	(pad "B1" smd roundrect
-		(at 3.2 -3.68)
-		(size 0.6 1.15)
+		(at 3.2 -3.7)
+		(size 0.6 1.11)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "be23ed5c-34b4-4b9d-9103-f35b7e7e56c6")
@@ -281,8 +281,8 @@
 		(uuid "035f6dbe-4e77-49b5-84c0-85f43f4581e8")
 	)
 	(pad "B12" smd roundrect
-		(at -3.2 -3.68)
-		(size 0.6 1.15)
+		(at -3.2 -3.7)
+		(size 0.6 1.11)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "b6a7b628-b8cd-472c-a57f-3bd927e5140b")

@@ -5554,7 +5554,7 @@
 				)
 			)
 		)
-		(property "Value" "Encoder Commector"
+		(property "Value" "4x TSW-104-07-G-S"
 			(at 52.07 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5596,7 +5596,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C213462"
+		(property "LCSC Part #" ""
 			(at 44.45 127 0)
 			(hide yes)
 			(show_name no)

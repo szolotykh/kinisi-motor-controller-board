@@ -16,7 +16,7 @@
 			)
 		)
 	)
-	(property "Value" "Input 12V"
+	(property "Value" "Input 6.5-24V"
 		(at 2.5 4 0)
 		(layer "F.Fab")
 		(uuid "23486734-9f3c-438b-8ae6-c50458ed5cdc")
@@ -59,7 +59,7 @@
 		(start -2.71 -1.41)
 		(end -2.71 1.41)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -69,7 +69,7 @@
 		(start -2.71 -1.41)
 		(end -1.01 -2.71)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -79,7 +79,7 @@
 		(start -2.71 1.41)
 		(end -1.01 2.71)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -89,7 +89,7 @@
 		(start -1.01 -2.71)
 		(end 7.71 -2.71)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -99,7 +99,7 @@
 		(start -1.01 2.71)
 		(end 7.71 2.71)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -109,7 +109,7 @@
 		(start 7.71 -2.71)
 		(end 7.71 2.71)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")

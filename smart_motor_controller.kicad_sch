@@ -2037,7 +2037,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*_L_0603_1608Metric *_L_Sunlord_MWSA0518_5.4x5.2mm"
+			(property "ki_fp_filters" "*_L_0603_1608Metric *_L_Sunlord_MWSA0518_5.4x5.2mm *_L_YJYCOIN_YSPI0530"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11453,7 +11453,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Input 12V"
+		(property "Value" "Input 6.5-24V"
 			(at 148.082 27.9654 0)
 			(show_name no)
 			(do_not_autoplace no)

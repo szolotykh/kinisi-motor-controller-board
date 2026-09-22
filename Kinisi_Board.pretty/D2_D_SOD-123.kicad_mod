@@ -11,8 +11,8 @@
 		(uuid "f4c47120-2956-4c0d-bd78-ce4c535c062d")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.11)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -71,7 +71,7 @@
 		(start -2.25 -1)
 		(end -2.25 1)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -81,7 +81,7 @@
 		(start -2.25 -1)
 		(end 1.65 -1)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -91,7 +91,7 @@
 		(start -2.25 1)
 		(end 1.65 1)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")

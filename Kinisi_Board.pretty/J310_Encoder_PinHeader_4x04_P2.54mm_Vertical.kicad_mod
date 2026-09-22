@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Through hole straight pin header, 4x04, 2.54mm pitch, double rows")
+	(descr "Four Samtec TSW-104-07-G-S 1x4 strips; 1.02 mm finished holes")
 	(tags "Through hole pin header THT 2x04 2.54mm double row")
 	(property "Reference" "J310"
 		(at 1.27 -2.33 180)
@@ -16,7 +16,7 @@
 			)
 		)
 	)
-	(property "Value" "Encoder Commector"
+	(property "Value" "4x TSW-104-07-G-S"
 		(at 1.27 9.95 180)
 		(layer "F.Fab")
 		(uuid "80bd9ac9-6cd9-4806-9bd6-6cebdae8a0c4")
@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(property "LCSC Part #" "C213462"
+	(property "LCSC Part #" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
@@ -71,7 +71,7 @@
 		(start -1.33 -1.33)
 		(end 0 -1.33)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -81,7 +81,7 @@
 		(start -1.33 0)
 		(end -1.33 -1.33)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -91,7 +91,7 @@
 		(start -1.33 1.27)
 		(end -1.33 8.95)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -101,7 +101,7 @@
 		(start -1.33 1.27)
 		(end 1.27 1.27)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -111,7 +111,7 @@
 		(start -1.33 8.95)
 		(end 9.07 8.95)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -121,7 +121,7 @@
 		(start 1.27 -1.33)
 		(end 9.07 -1.33)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -131,7 +131,7 @@
 		(start 1.27 1.27)
 		(end 1.27 -1.33)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -141,7 +141,7 @@
 		(start 9.07 -1.33)
 		(end 9.07 8.95)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -251,7 +251,7 @@
 	(pad "1" thru_hole rect
 		(at 0 0)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "a5ac338f-a9d6-48c6-a467-07739df85eb3")
@@ -259,7 +259,7 @@
 	(pad "1" thru_hole rect
 		(at 0 2.54)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "32d0a2f8-375a-4e6b-930e-b1b643bf9a33")
@@ -267,7 +267,7 @@
 	(pad "1" thru_hole rect
 		(at 0 5.08)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "ffc459a9-4a42-495b-a1cd-33c6c2b9756b")
@@ -275,7 +275,7 @@
 	(pad "1" thru_hole rect
 		(at 0 7.62)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "e6796d91-c3b0-4847-9b12-e093ef5a7e06")
@@ -283,7 +283,7 @@
 	(pad "2" thru_hole oval
 		(at 2.54 0)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "12972605-3e67-4432-9417-a61544f40b92")
@@ -291,7 +291,7 @@
 	(pad "2" thru_hole oval
 		(at 2.54 2.54)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "33555620-0127-4a8e-bddd-d6731848b815")
@@ -299,7 +299,7 @@
 	(pad "2" thru_hole oval
 		(at 2.54 5.08)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "103562d3-042e-4b01-9296-4ba001b5539a")
@@ -307,7 +307,7 @@
 	(pad "2" thru_hole oval
 		(at 2.54 7.62)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "8065e7cf-deb9-49a6-a045-077086c8ef4b")
@@ -315,7 +315,7 @@
 	(pad "3" thru_hole oval
 		(at 5.08 0)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "1677ec53-a58e-4cb2-bab2-8e5d7acf83c9")
@@ -323,7 +323,7 @@
 	(pad "4" thru_hole oval
 		(at 7.62 0)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "92606a8a-5369-4abf-8fa9-2ca134788722")
@@ -331,7 +331,7 @@
 	(pad "5" thru_hole oval
 		(at 5.08 2.54)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "976af5c0-0837-41d4-bbf7-63367ed2d525")
@@ -339,7 +339,7 @@
 	(pad "6" thru_hole oval
 		(at 7.62 2.54)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "1fd213d1-42ca-4d89-a361-320657ad327a")
@@ -347,7 +347,7 @@
 	(pad "7" thru_hole oval
 		(at 5.08 5.08)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "0b52f391-1be0-4bb4-a5d9-3badd356edcb")
@@ -355,7 +355,7 @@
 	(pad "8" thru_hole oval
 		(at 7.62 5.08)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "d056ed2c-de73-4318-8588-9fa50c9aeca8")
@@ -363,7 +363,7 @@
 	(pad "9" thru_hole oval
 		(at 5.08 7.62)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "9d7cf6fa-96cd-48ef-9bd9-b9a53f83b367")
@@ -371,7 +371,7 @@
 	(pad "10" thru_hole oval
 		(at 7.62 7.62)
 		(size 1.7 1.7)
-		(drill 1)
+		(drill 1.02)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "0ea68e01-fbd1-4f61-946b-741962744494")

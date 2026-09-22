@@ -68,7 +68,7 @@
 		(start -3 -1.5)
 		(end -3 1.5)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -78,7 +78,7 @@
 		(start -3 -1.5)
 		(end 3 -1.5)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -88,7 +88,7 @@
 		(start 3 -1.5)
 		(end 3 1.5)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -98,7 +98,7 @@
 		(start 3 1.5)
 		(end -3 1.5)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type solid)
 		)
 		(layer "F.SilkS")
@@ -188,4 +188,15 @@
 		(uuid "e497629d-da71-45d2-9198-19bb691fb858")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/kinisi.3dshapes/SW-SMD_L4.0-W2.9-LS4.8-1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -10,8 +10,8 @@
 		(uuid "07f90cd0-f4b0-4648-9fa6-f10c709760b4")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -76,7 +76,7 @@
 		(start -3.5 -2.63)
 		(end -2.75 -2.63)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -86,7 +86,7 @@
 		(start 2.5 -2.63)
 		(end -2.5 -2.63)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -96,7 +96,7 @@
 		(start 2.5 2.63)
 		(end -2.5 2.63)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
@@ -358,4 +358,15 @@
 		(uuid "603c0033-1f56-4dba-98dd-6bd41a3c8e17")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-8-1EP_6x5mm_P1.27mm_EP4x4mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
