@@ -73,6 +73,13 @@
 			)
 		)
 	)
+		(property "FT Rotation Offset" "180"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf7b4096-b868-49b6-be58-6b7991d2caaf")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
 	(property "Manufacturer Part Number" "LM74500QDDFRQ1"
 		(at 0 0 0)
 		(layer "F.SilkS")

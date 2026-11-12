@@ -3463,7 +3463,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "https://gct.co/download?name=USB4105.pdf&type=PDFDrawing"
 			(at 119.38 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3485,7 +3485,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C3025063"
+		(property "LCSC Part #" "C5184243"
 			(at 119.38 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3496,7 +3496,40 @@
 				)
 			)
 		)
-		(property "Part Evaluation" "USB4105-GF-A-060 is the GCT USB-C receptacle matched to the existing top-mount USB4105 footprint."
+		(property "FT Origin" "Anchor"
+			(at 119.38 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "FT Position Offset" "0,1.3025"
+			(at 119.38 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "USB4105-GF-A-120"
+			(at 119.38 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Evaluation" "C5184243 / USB4105-GF-A-120: shared USB4105 land pattern; 1.20 mm shell stakes. Verified 0.60 x 1.70/1.40 mm plated slots and 0.65 mm locating holes on 1.6 mm PCB. Existing GND pad trim retained."
 			(at 119.38 68.58 0)
 			(hide yes)
 			(show_name no)

@@ -59,6 +59,13 @@
 			)
 		)
 	)
+		(property "FT Rotation Offset" "-90"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3a3ea9d-0a24-4288-aa34-fdbde0e01058")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
 	(property "Manufacturer Part Number" "CSD18540Q5B"
 		(at 0 0 0)
 		(layer "F.SilkS")

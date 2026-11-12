@@ -67,6 +67,18 @@
 	(zone_connect 2)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "+"
+		(at 1.65 -1.5 0)
+		(layer "F.SilkS")
+		(uuid "bfb640be-bd66-491d-b8be-15dc7d40c571")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.11)
+			)
+		)
+	)
+
 	(fp_line
 		(start -2.25 -1)
 		(end -2.25 1)

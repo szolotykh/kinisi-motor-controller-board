@@ -42,7 +42,8 @@ records the outstanding supply-label alignment issue.
 
 | References | Final selection | Source |
 |---|---|---|
-| J10 | GCT USB4105-GF-A-060, LCSC C3025063 | Exact V4 symbol and embedded USB4105 footprint |
+| J10 | GCT USB4105-GF-A-120, LCSC C5184243 | USB4105 symbol and footprint; 1.20 mm shell-stake variant |
+| U2 | ST STM32F405RGT6TR, LCSC C2054141 | Same STM32F405RGT6 device and LQFP64 package; tape-and-reel ordering suffix |
 | C302, C304, C306, C308 | FOLLON EFVM035ADA470M0554, 47 ÂµF / 35 V, LCSC C22387982 | Exact V4 CP_Elec_5x5.4 footprint; positive pad 1 to VMOTORS |
 | R105, R106 | Independent 5.1 kÎ© CC1/CC2 pulldowns, 0603 | V4 circuit |
 | R107, R108 | 4.7 kÎ© top / 10 kÎ© bottom VBUS divider, 0603 | V4 circuit |

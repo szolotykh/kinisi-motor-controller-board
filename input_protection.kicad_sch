@@ -1538,6 +1538,13 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 142.24 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
 		(property "Manufacturer Part Number" "CSD18540Q5B"
 			(at 142.24 60.96 0)
 			(hide yes)
@@ -1748,6 +1755,13 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "FT Rotation Offset" "180"
+			(at 111.76 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
 		)
 		(property "Manufacturer Part Number" "LM74500QDDFRQ1"
 			(at 111.76 91.44 0)

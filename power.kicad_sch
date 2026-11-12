@@ -2673,7 +2673,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nf"
+		(property "Value" "100nF"
 			(at 147.1168 73.533 0)
 			(show_name no)
 			(do_not_autoplace no)

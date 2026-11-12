@@ -1,10 +1,13 @@
 # v0.3.1 power-layout manufacturing candidate - 2026-09-19
 
+**Historical record only.** Its order BOM and placement CSVs were removed.
+Use the current files in the root `manufacturing` directory for ordering.
+
 The fuse is 5 mm lower, the buck group is 1.5 mm higher and the MOSFET gate route
 is entirely on the front layer. This replaces the 2026-09-17 layout package.
 
 - fabrication.zip: 11 Gerbers, separate PTH/NPTH drills and job file.
-- assembly/: 71 SMD placements, 40 BOM groups, 11 manual parts, 89 total positions.
+- assembly/: historical notes and manual-parts record only.
 - verification/: DRC/ERC, saved-fill DRC, routing/geometry and schematic-link audits.
 - manifest.json: source CAD/library and packaged-output hashes.
 

@@ -1,8 +1,10 @@
-# Assembly files — v0.3.1, 2026-09-19
+# Historical assembly notes — v0.3.1, 2026-09-19
 
-The SMD BOM and SMD-pos files contain the same 71 top-side references (40 BOM
-groups). The all-pos file includes all 89 footprints and is reference only.
-Eleven through-hole components are listed separately in manual-assembly.csv.
+The obsolete BOM and placement CSVs were removed. Use the current root
+`manufacturing` directory for ordering.
+
+Eleven through-hole components are retained in manual-assembly.csv as a
+historical record.
 
 F201 is the Keystone 3568 MINI blade fuse **holder**, C5249699. It is included in
 the manual list, not the SMD BOM. The fuse insert is purchased separately; select

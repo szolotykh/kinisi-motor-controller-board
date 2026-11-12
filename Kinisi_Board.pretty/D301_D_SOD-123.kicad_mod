@@ -66,6 +66,18 @@
 	(sheetfile "brushed_motors_and_encoders.kicad_sch")
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "+"
+		(at 1.65 -1.5 0)
+		(layer "F.SilkS")
+		(uuid "1e12c4ef-b515-4425-8e1d-bd4e774d711e")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.11)
+			)
+		)
+	)
+
 	(fp_line
 		(start -2.25 -1)
 		(end -2.25 1)

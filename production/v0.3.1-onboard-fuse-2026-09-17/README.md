@@ -1,11 +1,14 @@
 # v0.3.1 on-board fuse manufacturing candidate — 2026-09-17
 
+**Historical record only.** Its order BOM and placement CSVs were removed.
+Use the current files in the root `manufacturing` directory for ordering.
+
 Current saved design: PCB-mounted Keystone 3568 MINI fuse holder F201 and
 LM74500-Q1 / CSD18540Q5B reverse-polarity protection. This package supersedes the
 2026-09-16 external-fuse candidate.
 
 - fabrication.zip: 11 Gerbers, separate plated/non-plated drill files and job file.
-- assembly/: 71 SMD positions / 40 BOM groups, 11 manual parts, 89 full positions.
+- assembly/: historical notes and manual-parts record only.
 - verification/: zero-error/warning DRC and ERC, saved-fill DRC and routing audit.
 - manifest.json: hashes of source CAD/library files and all packaged outputs.
 

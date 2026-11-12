@@ -66,6 +66,18 @@
 	(sheetfile "smart_motor_controller.kicad_sch")
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "+"
+		(at 2.2 0 0)
+		(layer "F.SilkS")
+		(uuid "fdc16f57-c5c1-48c9-b64c-583db4acfde8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+
 	(fp_line
 		(start -1.485 -0.735)
 		(end -1.485 0.735)

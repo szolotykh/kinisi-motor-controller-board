@@ -4144,7 +4144,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 139.9032 82.677 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4413,7 +4413,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 115.7732 82.677 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4682,7 +4682,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 89.1032 82.677 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4951,7 +4951,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 64.9732 82.677 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6039,6 +6039,13 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 74.93 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
 		(pin "1"
 			(uuid "d3c18ebe-64ca-4bee-b52a-cdb7d97f691b")
 		)
@@ -6225,6 +6232,13 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 123.19 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
 		(pin "1"
 			(uuid "fa54b836-cf3e-4e40-93b3-fd8c7afbb071")
 		)
@@ -6335,6 +6349,13 @@
 				)
 			)
 		)
+		(property "FT Rotation Offset" "-90"
+			(at 170.18 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
+		)
 		(pin "1"
 			(uuid "0ffdcbba-7dbe-4ca2-9885-f7aa391484f2")
 		)
@@ -6444,6 +6465,13 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "FT Rotation Offset" "-90"
+			(at 215.9 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1 1)))
 		)
 		(pin "1"
 			(uuid "6d91d103-5ebd-4fbc-a70a-fb676fa36410")
