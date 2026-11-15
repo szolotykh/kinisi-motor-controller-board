@@ -258,6 +258,11 @@ offsets relative to raw KiCad angles, to avoid adding a second library correctio
 
 The [2026-09-19 review](../docs/v0.3.1/power-layout-review-2026-09-19.md) is historical.
 Motor, regulator, fuse coordination and 24 V input-transient qualification need
-prototype measurements. The 3.224 A current limit and 15 A fuse do not establish
+prototype measurements. The approximately 1.5 A nominal current limit and 15 A fuse do not establish
 continuous board ratings. Check total 3.3 V loading against the 1 A D201 stage,
 and validate startup/load transients and regeneration before high-load use.
+
+R301-R304 now specify C28129073 (ROHM LTR10LEZPFLR220, 0.22 ohm, 1 W, 0508).
+Only 9 pieces were listed at JLCPCB on 2026-11-12; five boards need 20 before
+assembly allowance. Procurement remains pending. See the
+[current-limit notes](../docs/v0.3.1/current-limit-0508.md).

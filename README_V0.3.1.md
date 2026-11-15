@@ -1,6 +1,14 @@
 # Kinisi Motor Controller - v0.3.1
 
-## Current status - power-area layout, 2026-09-19
+## Current status - fixed current limit, 2026-11-12
+
+R301-R304 now use 0.22 ohm, 1 W ROHM 0508 shunts (C28129073), targeting
+approximately 1.5 A nominal current regulation with the existing VREF connection.
+See [current-limit selection and layout](docs/v0.3.1/current-limit-0508.md) and
+the [current manufacturing package](manufacturing/README.md).
+Procurement for five boards and physical thermal qualification remain pending.
+
+## Historical power-area checkpoint, 2026-09-19
 
 The MOSFET gate connection now stays entirely on the front layer, removing the
 trace and two vias that crossed the back-layer VMOTORS region. F201 moved down

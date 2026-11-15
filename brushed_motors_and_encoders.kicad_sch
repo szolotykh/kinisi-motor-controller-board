@@ -614,7 +614,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*_R_0603_1608Metric R_Shunt_ROHM_LTR18_0612"
+			(property "ki_fp_filters" "*_R_0603_1608Metric R_Shunt_ROHM_LTR18_0612 R_Shunt_ROHM_LTR10L_0508"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1885,7 +1885,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "I = 3.3/(10*R)"
+	(text "I = VREF/(10*R); 0.22 ohm: ~1.5 A"
 		(exclude_from_sim no)
 		(at 55.88 68.58 0)
 		(effects
@@ -3050,7 +3050,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1"
+		(property "Value" "0.22"
 			(at 233.9086 55.753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3061,7 +3061,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_Shunt_ROHM_LTR18_0612"
+		(property "Footprint" "Kinisi_Board:R_Shunt_ROHM_LTR10L_0508"
 			(at 232.41 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3072,7 +3072,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/348/ltr_low_e-3009655.pdf"
+		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/ltr-low-e.pdf"
 			(at 232.41 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3093,7 +3093,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C426512"
+		(property "LCSC Part #" "C28129073"
 			(at 232.41 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3115,7 +3115,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTR18EZPFLR100"
+		(property "MPN" "LTR10LEZPFLR220"
 			(at 232.41 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3126,7 +3126,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5 W"
+		(property "Power" "1 W"
 			(at 232.41 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3406,7 +3406,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1"
+		(property "Value" "0.22"
 			(at 188.1886 55.753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3417,7 +3417,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_Shunt_ROHM_LTR18_0612"
+		(property "Footprint" "Kinisi_Board:R_Shunt_ROHM_LTR10L_0508"
 			(at 186.69 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3428,7 +3428,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/348/ltr_low_e-3009655.pdf"
+		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/ltr-low-e.pdf"
 			(at 186.69 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3449,7 +3449,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C426512"
+		(property "LCSC Part #" "C28129073"
 			(at 186.69 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3471,7 +3471,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTR18EZPFLR100"
+		(property "MPN" "LTR10LEZPFLR220"
 			(at 186.69 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3482,7 +3482,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5 W"
+		(property "Power" "1 W"
 			(at 186.69 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3762,7 +3762,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1"
+		(property "Value" "0.22"
 			(at 141.1986 55.753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3773,7 +3773,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_Shunt_ROHM_LTR18_0612"
+		(property "Footprint" "Kinisi_Board:R_Shunt_ROHM_LTR10L_0508"
 			(at 139.7 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3784,7 +3784,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/348/ltr_low_e-3009655.pdf"
+		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/ltr-low-e.pdf"
 			(at 139.7 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3805,7 +3805,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C426512"
+		(property "LCSC Part #" "C28129073"
 			(at 139.7 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3827,7 +3827,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTR18EZPFLR100"
+		(property "MPN" "LTR10LEZPFLR220"
 			(at 139.7 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3838,7 +3838,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5 W"
+		(property "Power" "1 W"
 			(at 139.7 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5194,7 +5194,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1"
+		(property "Value" "0.22"
 			(at 92.9386 55.753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5205,7 +5205,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_Shunt_ROHM_LTR18_0612"
+		(property "Footprint" "Kinisi_Board:R_Shunt_ROHM_LTR10L_0508"
 			(at 91.44 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5216,7 +5216,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/348/ltr_low_e-3009655.pdf"
+		(property "Datasheet" "https://fscdn.rohm.com/en/products/databook/datasheet/passive/resistor/chip_resistor/ltr-low-e.pdf"
 			(at 91.44 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5237,7 +5237,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C426512"
+		(property "LCSC Part #" "C28129073"
 			(at 91.44 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5259,7 +5259,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTR18EZPFLR100"
+		(property "MPN" "LTR10LEZPFLR220"
 			(at 91.44 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5270,7 +5270,7 @@
 				)
 			)
 		)
-		(property "Power" "1.5 W"
+		(property "Power" "1 W"
 			(at 91.44 54.61 0)
 			(hide yes)
 			(show_name no)

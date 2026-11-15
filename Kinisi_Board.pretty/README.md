@@ -10,3 +10,7 @@ machine. DRC library comparison remains enabled; future geometry edits
 should be reviewed and saved to the corresponding project footprint.
 This snapshot does not itself certify a manufacturer's recommended land
 pattern or fabrication capability.
+
+`R_Shunt_ROHM_LTR10L_0508` is the ROHM LTR10L wide-terminal land pattern:
+0.74 x 2.20 mm pads, 0.50 mm gap. See the
+[selection and source drawings](../docs/v0.3.1/current-limit-0508.md).
