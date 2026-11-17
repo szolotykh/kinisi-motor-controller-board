@@ -262,7 +262,9 @@ prototype measurements. The approximately 1.5 A nominal current limit and 15 A f
 continuous board ratings. Check total 3.3 V loading against the 1 A D201 stage,
 and validate startup/load transients and regeneration before high-load use.
 
-R301-R304 now specify C28129073 (ROHM LTR10LEZPFLR220, 0.22 ohm, 1 W, 0508).
-Only 9 pieces were listed at JLCPCB on 2026-11-12; five boards need 20 before
-assembly allowance. Procurement remains pending. See the
-[current-limit notes](../docs/v0.3.1/current-limit-0508.md).
+R301-R304 now specify C2074770 (Panasonic ERJ-6DSFR10V, 0.1 ohm, 0.5 W, 0805).
+R305-R312 add one 1.2 kohm / 1 kohm 0603 VREF divider per driver, using C22765
+and C21190. The three resistor types were listed in sufficient stock for five
+boards on 2026-11-14; allocation is not reserved. The current export contains
+42 BOM groups and 79 SMD placements. See the
+[current-limit notes](../docs/v0.3.1/current-limit.md).

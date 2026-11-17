@@ -1,12 +1,13 @@
 # Kinisi Motor Controller - v0.3.1
 
-## Current status - fixed current limit, 2026-11-12
+## Current status - fixed current limit, 2026-11-14
 
-R301-R304 now use 0.22 ohm, 1 W ROHM 0508 shunts (C28129073), targeting
-approximately 1.5 A nominal current regulation with the existing VREF connection.
-See [current-limit selection and layout](docs/v0.3.1/current-limit-0508.md) and
-the [current manufacturing package](manufacturing/README.md).
-Procurement for five boards and physical thermal qualification remain pending.
+Each driver now uses a 0.1 ohm, 0.5 W Panasonic 0805 shunt (C2074770) and
+1.2 kohm / 1 kohm 0603 VREF divider, targeting approximately 1.5 A nominal
+current regulation. See [current-limit selection and layout](docs/v0.3.1/current-limit.md)
+and the [current manufacturing package](manufacturing/README.md).
+The three resistor types were listed in stock; order allocation and physical
+thermal qualification remain pending.
 
 ## Historical power-area checkpoint, 2026-09-19
 
