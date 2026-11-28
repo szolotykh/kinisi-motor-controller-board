@@ -721,7 +721,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*_R_0603_1608Metric R_Shunt_ROHM_LTR18_0612 R_Shunt_ROHM_LTR10L_0508 R_Shunt_Panasonic_ERJ6D_0805 R_VREF_0603_1608Metric"
+			(property "ki_fp_filters" "*_R_0603_1608Metric R_Shunt_ROHM_LTR18_0612 R_Shunt_ROHM_LTR10L_0508 R_Shunt_Panasonic_ERJ6D_0805 R_VREF_0603_1608Metric R_VREF_0402_1005Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)

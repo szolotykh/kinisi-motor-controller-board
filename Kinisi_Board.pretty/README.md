@@ -13,8 +13,9 @@ pattern or fabrication capability.
 
 `R_Shunt_Panasonic_ERJ6D_0805` is the active 0.1 ohm shunt land pattern:
 1.10 x 1.40 mm pads, 1.00 mm gap, 3.20 mm span, following Panasonic's general
-0805 land recommendations. `R_VREF_0603_1608Metric` stores the standard KiCad
-0603 geometry locally for the VREF divider resistors. See the
+0805 land recommendations. `R_VREF_0402_1005Metric` stores the standard KiCad
+0402 geometry locally for the active VREF divider resistors. The preceding
+`R_VREF_0603_1608Metric` footprint is retained for earlier checkpoints. See the
 [selection and source drawings](../docs/v0.3.1/current-limit.md).
 
 `R_Shunt_ROHM_LTR10L_0508` is retained for the preceding checkpoint; it is not

@@ -263,8 +263,8 @@ continuous board ratings. Check total 3.3 V loading against the 1 A D201 stage,
 and validate startup/load transients and regeneration before high-load use.
 
 R301-R304 now specify C2074770 (Panasonic ERJ-6DSFR10V, 0.1 ohm, 0.5 W, 0805).
-R305-R312 add one 1.2 kohm / 1 kohm 0603 VREF divider per driver, using C22765
-and C21190. The three resistor types were listed in sufficient stock for five
-boards on 2026-11-14; allocation is not reserved. The current export contains
+R305-R312 use one 1.2 kohm / 1 kohm 0402 VREF divider per driver, using C25862
+and C11702. Both divider types were checked in stock on 2026-11-17; the shunt
+snapshot is dated 2026-11-14. Allocation is not reserved. The current export contains
 42 BOM groups and 79 SMD placements. See the
 [current-limit notes](../docs/v0.3.1/current-limit.md).

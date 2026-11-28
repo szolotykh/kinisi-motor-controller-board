@@ -10,8 +10,8 @@ package are preserved in checkpoint commit `e64764f`.
 | Function | References | Value / rating | Package | Manufacturer part | JLCPCB |
 |---|---|---|---|---|---|
 | ISEN to GND | R301-R304 | 0.1 ohm, 0.5 W, 1% | 0805 | Panasonic ERJ-6DSFR10V | C2074770 |
-| +3V3 to VREF | R305, R307, R309, R311 | 1.2 kohm, 0.1 W, 1% | 0603 | UNI-ROYAL 0603WAF1201T5E | C22765 |
-| VREF to GND | R306, R308, R310, R312 | 1 kohm, 0.1 W, 1% | 0603 | UNI-ROYAL 0603WAF1001T5E | C21190 |
+| +3V3 to VREF | R305, R307, R309, R311 | 1.2 kohm, 0.0625 W, 1% | 0402 | UNI-ROYAL 0402WGF1201TCE | C25862 |
+| VREF to GND | R306, R308, R310, R312 | 1 kohm, 0.0625 W, 1% | 0402 | UNI-ROYAL 0402WGF1001TCE | C11702 |
 
 Each channel has its own divider. R305/R306 serve U301 (M0), R309/R310 serve
 U303 (M1), R307/R308 serve U302 (M2), and R311/R312 serve U304 (M3).
@@ -52,8 +52,21 @@ land-pattern ranges (a = 1.0-1.4, b = 3.2-3.8, c = 0.9-1.4 mm). The body is
 2.0 x 1.25 mm. The generic KiCad 0805 STEP model represents its package;
 it is not a manufacturer-specific mechanical model.
 
-The dividers use the standard KiCad 0603 geometry stored in the project-local
-`R_VREF_0603_1608Metric` footprint. They sit immediately beside each driver's
+The dividers use the standard KiCad 0402 geometry stored in the project-local
+`R_VREF_0402_1005Metric` footprint, with 0.54 x 0.64 mm pads at 1.02 mm pitch.
+The nominal resistor body is 1.0 x 0.5 mm. On 2026-11-17 the dividers were
+shrunk from 0603 without changing their values, nets or tolerances.
+Each pair is horizontal and stacked 1.00 mm center-to-center at the driver's
+upper-left corner. This clears the former lower-resistor position for front
+GND copper along the driver's left side. Short front-layer supply and VREF
+tracks connect the new pad positions. Each pair moved 0.15 mm closer to its
+driver after the initial placement. The four existing +3V3 vias and four
+unrouted GND stitching vias were brought into the local divider groups;
+no vias were added. Each supply connection is a single 45-degree segment.
+Driver thermal-pad vias and the single-via ISEN connections are unchanged.
+C101's reference text moved for clearance.
+Each dissipates less than 5% of its nominal 62.5 mW rating at a 3.3 V rail.
+They sit immediately beside each driver's
 VREF pin, with routing on F.Cu. Existing driver, shunt and other component
 anchors stay fixed. The ISEN and GND stubs meet the resized shunt pads.
 The direct +3V3-to-VREF stubs are replaced by divider connections; the four
@@ -68,6 +81,10 @@ connected by a straight 0.8 mm front-layer trace. The two outer vias and their
 stubs were removed from each shunt on 2026-11-17. The front GND pour and driver
 thermal-pad vias are retained. Physical thermal qualification remains required.
 
+The 2026-11-21 layout widens both motor-output pours beside each 0805 shunt.
+A local F.Cu zone-fill keepout surrounds each shunt's GND pad and return trace
+up to the via center, so the pour cannot add a parallel connection at the pad.
+
 
 The generator publishes 42 BOM groups and 79 SMD placements, including the
 eight new divider resistors. Existing JLCPCB rotation and position corrections
@@ -78,13 +95,13 @@ physical qualification.
 
 ## Procurement snapshot
 
-JLCPCB's public component-detail service reported the following on 2026-11-14:
+JLCPCB's public component-detail service reported the following snapshots:
 
-| Part | Listed stock | Required for five boards, before assembly allowance |
-|---|---:|---:|
-| C2074770 | 9,234 | 20 |
-| C22765 | 2,026,377 | 20 |
-| C21190 | 27,134,977 | 20 |
+| Part | Check date | Listed stock | Required for five boards, before assembly allowance |
+|---|---|---:|---:|
+| C2074770 | 2026-11-14 | 9,234 | 20 |
+| C25862 | 2026-11-17 | 758,026 | 20 |
+| C11702 | 2026-11-17 | 30,393,775 | 20 |
 
 All three were listed for SMD assembly. Stock is not reserved; confirm allocation
 in the actual order. This check covers the three selected resistor types, not
@@ -96,5 +113,6 @@ the entire board BOM.
 - [Panasonic ERJ6DSFR10V specifications](https://industrial.panasonic.com/ww/products/pt/current-sensing-chip-resistors/models/ERJ6DSFR10V)
 - [Panasonic land-pattern drawing, page 1](https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/DMM0000COL17.pdf)
 - [JLCPCB C2074770](https://jlcpcb.com/partdetail/C2074770)
-- [JLCPCB C22765](https://jlcpcb.com/partdetail/C22765)
-- [JLCPCB C21190](https://jlcpcb.com/partdetail/C21190)
+- [UNI-ROYAL thick-film resistor datasheet, package and power specifications](https://xonstorage.z8.web.core.windows.net/pdf/uniroyal_0402wgf787jtce_apr22_xonlink.pdf)
+- [JLCPCB C25862](https://jlcpcb.com/partdetail/C25862)
+- [JLCPCB C11702](https://jlcpcb.com/partdetail/C11702)

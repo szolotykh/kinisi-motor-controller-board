@@ -1,9 +1,9 @@
 # Kinisi Motor Controller - v0.3.1
 
-## Current status - fixed current limit, 2026-11-14
+## Current status - fixed current limit, 2026-11-17
 
 Each driver now uses a 0.1 ohm, 0.5 W Panasonic 0805 shunt (C2074770) and
-1.2 kohm / 1 kohm 0603 VREF divider, targeting approximately 1.5 A nominal
+1.2 kohm / 1 kohm 0402 VREF divider, targeting approximately 1.5 A nominal
 current regulation. See [current-limit selection and layout](docs/v0.3.1/current-limit.md)
 and the [current manufacturing package](manufacturing/README.md).
 The three resistor types were listed in stock; order allocation and physical

@@ -614,7 +614,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*_R_0603_1608Metric R_Shunt_ROHM_LTR18_0612 R_Shunt_ROHM_LTR10L_0508 R_Shunt_Panasonic_ERJ6D_0805 R_VREF_0603_1608Metric"
+			(property "ki_fp_filters" "*_R_0603_1608Metric R_Shunt_ROHM_LTR18_0612 R_Shunt_ROHM_LTR10L_0508 R_Shunt_Panasonic_ERJ6D_0805 R_VREF_0603_1608Metric R_VREF_0402_1005Metric"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6473,7 +6473,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_VREF_0603_1608Metric"
+		(property "Footprint" "Kinisi_Board:R_VREF_0402_1005Metric"
 			(at 74.9300 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -6484,7 +6484,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.uni-royal.cn/"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF1201TCE_C25862.pdf"
 			(at 74.9300 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -6505,7 +6505,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C22765"
+		(property "LCSC Part #" "C25862"
 			(at 74.9300 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -6527,7 +6527,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1201T5E"
+		(property "MPN" "0402WGF1201TCE"
 			(at 74.9300 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -6538,7 +6538,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1 W"
+		(property "Power" "0.0625 W"
 			(at 74.9300 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -6597,7 +6597,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_VREF_0603_1608Metric"
+		(property "Footprint" "Kinisi_Board:R_VREF_0402_1005Metric"
 			(at 74.9300 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -6608,7 +6608,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.uni-royal.cn/"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
 			(at 74.9300 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -6629,7 +6629,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C21190"
+		(property "LCSC Part #" "C11702"
 			(at 74.9300 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -6651,7 +6651,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 74.9300 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -6662,7 +6662,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1 W"
+		(property "Power" "0.0625 W"
 			(at 74.9300 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -6881,7 +6881,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_VREF_0603_1608Metric"
+		(property "Footprint" "Kinisi_Board:R_VREF_0402_1005Metric"
 			(at 123.1900 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -6892,7 +6892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.uni-royal.cn/"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF1201TCE_C25862.pdf"
 			(at 123.1900 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -6913,7 +6913,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C22765"
+		(property "LCSC Part #" "C25862"
 			(at 123.1900 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -6935,7 +6935,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1201T5E"
+		(property "MPN" "0402WGF1201TCE"
 			(at 123.1900 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -6946,7 +6946,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1 W"
+		(property "Power" "0.0625 W"
 			(at 123.1900 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7005,7 +7005,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_VREF_0603_1608Metric"
+		(property "Footprint" "Kinisi_Board:R_VREF_0402_1005Metric"
 			(at 123.1900 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7016,7 +7016,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.uni-royal.cn/"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
 			(at 123.1900 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7037,7 +7037,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C21190"
+		(property "LCSC Part #" "C11702"
 			(at 123.1900 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7059,7 +7059,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 123.1900 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7070,7 +7070,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1 W"
+		(property "Power" "0.0625 W"
 			(at 123.1900 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7289,7 +7289,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_VREF_0603_1608Metric"
+		(property "Footprint" "Kinisi_Board:R_VREF_0402_1005Metric"
 			(at 170.1800 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7300,7 +7300,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.uni-royal.cn/"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF1201TCE_C25862.pdf"
 			(at 170.1800 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7321,7 +7321,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C22765"
+		(property "LCSC Part #" "C25862"
 			(at 170.1800 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7343,7 +7343,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1201T5E"
+		(property "MPN" "0402WGF1201TCE"
 			(at 170.1800 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7354,7 +7354,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1 W"
+		(property "Power" "0.0625 W"
 			(at 170.1800 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7413,7 +7413,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_VREF_0603_1608Metric"
+		(property "Footprint" "Kinisi_Board:R_VREF_0402_1005Metric"
 			(at 170.1800 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7424,7 +7424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.uni-royal.cn/"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
 			(at 170.1800 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7445,7 +7445,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C21190"
+		(property "LCSC Part #" "C11702"
 			(at 170.1800 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7467,7 +7467,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 170.1800 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7478,7 +7478,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1 W"
+		(property "Power" "0.0625 W"
 			(at 170.1800 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7697,7 +7697,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_VREF_0603_1608Metric"
+		(property "Footprint" "Kinisi_Board:R_VREF_0402_1005Metric"
 			(at 215.9000 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7708,7 +7708,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.uni-royal.cn/"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0402WGF1201TCE_C25862.pdf"
 			(at 215.9000 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7729,7 +7729,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C22765"
+		(property "LCSC Part #" "C25862"
 			(at 215.9000 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7751,7 +7751,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1201T5E"
+		(property "MPN" "0402WGF1201TCE"
 			(at 215.9000 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7762,7 +7762,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1 W"
+		(property "Power" "0.0625 W"
 			(at 215.9000 100.3300 0)
 			(hide yes)
 			(show_name no)
@@ -7821,7 +7821,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R_VREF_0603_1608Metric"
+		(property "Footprint" "Kinisi_Board:R_VREF_0402_1005Metric"
 			(at 215.9000 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7832,7 +7832,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.uni-royal.cn/"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
 			(at 215.9000 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7853,7 +7853,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C21190"
+		(property "LCSC Part #" "C11702"
 			(at 215.9000 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7875,7 +7875,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 215.9000 110.4900 0)
 			(hide yes)
 			(show_name no)
@@ -7886,7 +7886,7 @@
 				)
 			)
 		)
-		(property "Power" "0.1 W"
+		(property "Power" "0.0625 W"
 			(at 215.9000 110.4900 0)
 			(hide yes)
 			(show_name no)
