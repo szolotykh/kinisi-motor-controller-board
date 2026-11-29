@@ -5801,9 +5801,27 @@
 		(color 0 0 0 0)
 		(uuid "db20d086-c190-4862-a100-fb993c378c61")
 	)
-	(no_connect
-		(at 38.1 142.24)
-		(uuid "0b71fcae-9387-4bef-94bd-7587a788f1de")
+	(global_label "GPIO0"
+		(shape bidirectional)
+		(at 38.1000 142.2400 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5fd0c131-d053-4771-a936-769022287bc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.1000 142.2400 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(no_connect
 		(at 38.1 175.26)
@@ -5833,9 +5851,27 @@
 		(at 73.66 142.24)
 		(uuid "6385cbd7-7818-4d2b-bbfc-164bfd1b9caf")
 	)
-	(no_connect
-		(at 38.1 144.78)
-		(uuid "702e3b5e-f67b-477e-b49a-e609a1b61771")
+	(global_label "GPIO1"
+		(shape bidirectional)
+		(at 38.1000 144.7800 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f8a80984-7f6b-4fd9-bf2a-f6f250ccae35")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.1000 144.7800 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(no_connect
 		(at 38.1 180.34)
@@ -7081,7 +7117,7 @@
 			)
 		)
 	)
-	(global_label "CAN2_RX"
+	(global_label "USART3_RX"
 		(shape input)
 		(at 196.85 26.67 0)
 		(effects
@@ -7125,7 +7161,7 @@
 			)
 		)
 	)
-	(global_label "I2C1_SCL"
+	(global_label "FRAM_SCL"
 		(shape input)
 		(at 73.66 162.56 0)
 		(effects
@@ -7147,7 +7183,7 @@
 			)
 		)
 	)
-	(global_label "GPIO3"
+	(global_label "GPIO5"
 		(shape input)
 		(at 196.85 31.75 0)
 		(effects
@@ -7213,7 +7249,7 @@
 			)
 		)
 	)
-	(global_label "CAN2_TX"
+	(global_label "USART3_TX"
 		(shape input)
 		(at 184.15 26.67 180)
 		(effects
@@ -7301,7 +7337,7 @@
 			)
 		)
 	)
-	(global_label "GPIO2"
+	(global_label "GPIO4"
 		(shape input)
 		(at 184.15 31.75 180)
 		(effects
@@ -7477,18 +7513,18 @@
 			)
 		)
 	)
-	(global_label "I2C1_SCL"
-		(shape input)
-		(at 196.85 36.83 0)
+	(global_label "GPIO1"
+		(shape bidirectional)
+		(at 196.8500 36.8300 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "6652e604-c406-4841-a801-f024976720d0")
+		(uuid "a4f10e92-eb91-4db8-a0e0-f949792ad1a0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.85 36.83 0)
+			(at 196.8500 36.8300 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7499,7 +7535,7 @@
 			)
 		)
 	)
-	(global_label "GPIO3"
+	(global_label "GPIO5"
 		(shape input)
 		(at 38.1 172.72 180)
 		(effects
@@ -7521,7 +7557,7 @@
 			)
 		)
 	)
-	(global_label "GPIO0"
+	(global_label "GPIO2"
 		(shape input)
 		(at 73.66 154.94 0)
 		(effects
@@ -7609,7 +7645,7 @@
 			)
 		)
 	)
-	(global_label "GPIO0"
+	(global_label "GPIO2"
 		(shape input)
 		(at 184.15 34.29 180)
 		(effects
@@ -7675,18 +7711,18 @@
 			)
 		)
 	)
-	(global_label "I2C1_SDA"
-		(shape input)
-		(at 184.15 36.83 180)
+	(global_label "GPIO0"
+		(shape bidirectional)
+		(at 184.1500 36.8300 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "77f5c82d-a88a-4b58-8ea1-38206041b307")
+		(uuid "69e2afe1-a551-4eed-8ecd-297713698e86")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 36.83 0)
+			(at 184.1500 36.8300 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7807,7 +7843,7 @@
 			)
 		)
 	)
-	(global_label "USART3_TX"
+	(global_label "CAN2_TX"
 		(shape input)
 		(at 184.15 29.21 180)
 		(effects
@@ -7829,7 +7865,7 @@
 			)
 		)
 	)
-	(global_label "I2C1_SDA"
+	(global_label "FRAM_SDA"
 		(shape input)
 		(at 73.66 165.1 0)
 		(effects
@@ -8005,7 +8041,7 @@
 			)
 		)
 	)
-	(global_label "GPIO1"
+	(global_label "GPIO3"
 		(shape input)
 		(at 196.85 34.29 0)
 		(effects
@@ -8093,7 +8129,7 @@
 			)
 		)
 	)
-	(global_label "GPIO1"
+	(global_label "GPIO3"
 		(shape input)
 		(at 73.66 152.4 0)
 		(effects
@@ -8335,7 +8371,7 @@
 			)
 		)
 	)
-	(global_label "USART3_RX"
+	(global_label "CAN2_RX"
 		(shape input)
 		(at 196.85 29.21 0)
 		(effects
@@ -8379,7 +8415,7 @@
 			)
 		)
 	)
-	(global_label "GPIO2"
+	(global_label "GPIO4"
 		(shape input)
 		(at 38.1 137.16 180)
 		(effects
@@ -11062,7 +11098,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R7_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 161.29 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -11094,7 +11130,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C22775"
+		(property "LCSC Part #" "C25076"
 			(at 161.29 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -11779,7 +11815,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R14_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 107.95 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -11811,7 +11847,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C4190"
+		(property "LCSC Part #" "C25879"
 			(at 107.95 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -11870,7 +11906,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R15_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 115.57 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -11902,7 +11938,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C4190"
+		(property "LCSC Part #" "C25879"
 			(at 115.57 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -12949,7 +12985,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R101_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 158.75 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12981,7 +13017,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C116677"
+		(property "LCSC Part #" "C25744"
 			(at 158.75 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14374,7 +14410,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R102_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 123.19 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -14406,7 +14442,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C22787"
+		(property "LCSC Part #" "C25079"
 			(at 123.19 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -14724,6 +14760,49 @@
 			(project "smart_motor_controller"
 				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
 					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 246.38 76.2)
+		(size 35.56 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8ad1ef9f-8509-5683-9923-c33c20ee2963")
+		(property "Sheetname" "FRAM"
+			(at 269.24 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sheetfile" "memory.kicad_sch"
+			(at 271.78 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "smart_motor_controller"
+				(path "/54a8299a-8af5-4797-a59a-a6e866f823f7"
+					(page "6")
 				)
 			)
 		)

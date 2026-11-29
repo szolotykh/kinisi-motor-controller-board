@@ -1,5 +1,30 @@
 # Kinisi Motor Controller - v0.3.1
 
+## J101 expansion header on the private-FRAM layout
+
+Viewed from the component side with J101 at the top edge, the rightmost four
+pins form the 3.3 V UART connection. TX and RX are named from the Kinisi
+controller's perspective. Connect Kinisi TX to the host's RX, Kinisi RX to the
+host's TX, and join the grounds.
+
+| Row, from left to right | Left end | GPIO 0/1 | GPIO 2/3 | GPIO 4/5 | CAN | UART | Right end |
+|---|---|---|---|---|---|---|---|
+| Nearest board edge | 13 GND | 11 GPIO 0 | 9 GPIO 2 | 7 GPIO 4 | 5 TX | 3 TX | 1 GND |
+| Toward MCU | 14 3.3 V | 12 GPIO 1 | 10 GPIO 3 | 8 GPIO 5 | 6 RX | 4 RX | 2 3.3 V |
+
+Earlier v0.3.1 layouts put UART on pins 5/6 and CAN on 3/4. Check cable
+pin assignments when moving between layouts. CAN2_TX and CAN2_RX are
+MCU-side transceiver signals. J102 continues to carry the external I²C2 bus.
+
+The component side labels GPIO channels 0–5 by number. The CAN and UART
+columns show TX on the board-edge row and RX on the inner row, with each
+interface name on the third row. The back numbers all ten signal pins 0–9.
+Both sides mark GND and 3.3V at each end of J101.
+Channels 6/7 share the CAN TX/RX pins and channels 8/9 share the UART TX/RX
+pins. Use firmware built for this private-FRAM layout. Earlier v0.3.1 firmware
+uses a different channel order and exposes the onboard memory bus on channels
+8/9. UART command transport also requires firmware support.
+
 ## Current status - fixed current limit, 2026-11-17
 
 Each driver now uses a 0.1 ohm, 0.5 W Panasonic 0805 shunt (C2074770) and

@@ -2667,7 +2667,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R107_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 173.99 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2699,7 +2699,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23162"
+		(property "LCSC Part #" "C25900"
 			(at 173.99 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2710,7 +2710,7 @@
 				)
 			)
 		)
-		(property "Part Evaluation" "4.7k ohm, 1% 0603 matches the schematic value, tolerance requirement, and existing 0603 footprint."
+		(property "Part Evaluation" "4K7 ohm nominal, 1%, 0402."
 			(at 173.99 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3073,7 +3073,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R108_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 173.99 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3105,7 +3105,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C25804"
+		(property "LCSC Part #" "C25744"
 			(at 173.99 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3116,7 +3116,7 @@
 				)
 			)
 		)
-		(property "Part Evaluation" "10k ohm, 1% 0603 matches the schematic value, tolerance requirement, and existing 0603 footprint."
+		(property "Part Evaluation" "10K ohm nominal, 1%, 0402."
 			(at 173.99 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3173,7 +3173,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R104_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 151.13 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3205,7 +3205,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C22810"
+		(property "LCSC Part #" "C25083"
 			(at 151.13 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3216,7 +3216,7 @@
 				)
 			)
 		)
-		(property "Part Evaluation" "15 ohm, 1% 0603 (Uniroyal 0603WAF150JT5E, JLCPCB Basic) matches the schematic value, tolerance, and existing 0603 footprint. Replaces C25118, which was 47 ohm in an 0402 body - wrong value and wrong package for this USB D+/D- series position."
+		(property "Part Evaluation" "15 ohm, 1%, 0402."
 			(at 151.13 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3275,7 +3275,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R105_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 137.16 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3307,7 +3307,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23186"
+		(property "LCSC Part #" "C25905"
 			(at 137.16 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3318,7 +3318,7 @@
 				)
 			)
 		)
-		(property "Part Evaluation" "5.1k ohm, 1% 0603 matches the schematic value, tolerance requirement, and existing 0603 footprint."
+		(property "Part Evaluation" "5.1k ohm nominal, 1%, 0402."
 			(at 137.16 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3707,7 +3707,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R103_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3739,7 +3739,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C22810"
+		(property "LCSC Part #" "C25083"
 			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3750,7 +3750,7 @@
 				)
 			)
 		)
-		(property "Part Evaluation" "15 ohm, 1% 0603 (Uniroyal 0603WAF150JT5E, JLCPCB Basic) matches the schematic value, tolerance, and existing 0603 footprint. Replaces C25118, which was 47 ohm in an 0402 body - wrong value and wrong package for this USB D+/D- series position."
+		(property "Part Evaluation" "15 ohm, 1%, 0402."
 			(at 125.73 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3809,7 +3809,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Kinisi_Board:R106_R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 137.16 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3841,7 +3841,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C23186"
+		(property "LCSC Part #" "C25905"
 			(at 137.16 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3852,7 +3852,7 @@
 				)
 			)
 		)
-		(property "Part Evaluation" "5.1k ohm, 1% 0603 matches the schematic value, tolerance requirement, and existing 0603 footprint."
+		(property "Part Evaluation" "5.1k ohm nominal, 1%, 0402."
 			(at 137.16 62.23 0)
 			(hide yes)
 			(show_name no)
