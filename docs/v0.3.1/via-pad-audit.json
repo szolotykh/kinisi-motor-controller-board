@@ -1,0 +1,6 @@
+{
+  "added_vias_checked": 23,
+  "minimum_copper_to_SMD_land_gap_mm": 0.22,
+  "required_gap_mm": 0.1,
+  "violations": []
+}

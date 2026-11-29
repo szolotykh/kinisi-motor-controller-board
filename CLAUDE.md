@@ -22,10 +22,24 @@ Companion repos (all under https://github.com/szolotykh):
 ## Fabrication workflow (JLCPCB)
 
 Production targets JLCPCB. When finalizing a revision, regenerate and commit production data together:
-- Gerbers + drill files → `gerber/`
-- BOM (CSV, with LCSC part numbers) + pick-and-place position CSV → `assembly/`
+- All current manufacturing files → `manufacturing/`: Gerbers, drills, `kinisi.zip`,
+  the SMD BOM (with LCSC part numbers), and the SMD position CSV.
 
-The BOM's LCSC part column feeds JLCPCB assembly — keep it populated. `kicad-cli` is not on PATH; on Windows it ships at `C:\Program Files\KiCad\9.0\bin\kicad-cli.exe`.
+Regenerate the complete manufacturing package with `python manufacturing/generate.py`.
+It checks DRC/ERC, builds the SMD BOM from the saved schematic, validates it
+against the PCB, and publishes the Gerbers, drills, ZIP and placement CSV together.
+For placement-only refreshes use `python manufacturing/export_placement.py`.
+It applies the component `FT Rotation Offset` and `FT Position Offset` fields to a fresh KiCad SMD
+export. Do not overwrite it with a raw KiCad position export or rotate routed
+footprints to correct JLCPCB's model orientation. Store future corrections in
+schematic and PCB fields, and mirror them into the local footprint library.
+Position offsets are comma-separated x,y millimetres in footprint-local axes;
+the exporter transforms them using the raw PCB rotation. Its origin is the
+footprint anchor (`FT Origin=Anchor`), and offsets never move the routed pads.
+
+The BOM's LCSC part column feeds JLCPCB assembly — keep it populated. The current
+design requires KiCad CLI 10 or newer. The generator detects the per-user KiCad
+installation, or accepts an explicit `--kicad-cli` path.
 
 ## Revisions & git
 

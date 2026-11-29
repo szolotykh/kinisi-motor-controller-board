@@ -1,4 +1,8 @@
 (sym_lib_table
   (version 7)
   (lib (name "smart_motor_controller-rescue")(type "KiCad")(uri "${KIPRJMOD}/smart_motor_controller-rescue.kicad_sym")(options "")(descr ""))
+  (lib (name "Kinisi_Validated")(type "KiCad")(uri "${KIPRJMOD}/Kinisi_Validated.kicad_sym")(options "")(descr "Validated USB symbols copied from V4"))
+
+  (lib (name "Kinisi_Schematic")(type "KiCad")(uri "${KIPRJMOD}/Kinisi_Schematic.kicad_sym")(options "")(descr "Board-specific symbols with reviewed pin electrical types"))
+ (lib (name "Kinisi_Protection") (type "KiCad") (uri "${KIPRJMOD}/Kinisi_Protection.kicad_sym") (options "") (descr "Input protection; verified against TI datasheets"))
 )

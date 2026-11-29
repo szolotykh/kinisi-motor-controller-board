@@ -1,0 +1,152 @@
+[
+  {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "before_segments": 127,
+    "after_segments": 6
+  },
+  {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "before_segments": 10,
+    "after_segments": 4
+  },
+  {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "before_segments": 4,
+    "after_segments": 2
+  },
+  {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "before_segments": 44,
+    "after_segments": 4
+  },
+  {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "before_segments": 35,
+    "after_segments": 2
+  },
+  {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "before_segments": 11,
+    "after_segments": 3
+  },
+  {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "before_segments": 7,
+    "after_segments": 2
+  },
+  {
+    "net": "+5V",
+    "layer": "F.Cu",
+    "before_segments": 2,
+    "after_segments": 2
+  },
+  {
+    "net": "VMOTORS",
+    "layer": "F.Cu",
+    "before_segments": 12,
+    "after_segments": 2
+  },
+  {
+    "net": "VMOTORS",
+    "layer": "F.Cu",
+    "before_segments": 18,
+    "after_segments": 2
+  },
+  {
+    "net": "VMOTORS",
+    "layer": "F.Cu",
+    "before_segments": 18,
+    "after_segments": 2
+  },
+  {
+    "net": "USB_CONN_D-",
+    "layer": "F.Cu",
+    "before_segments": 2,
+    "after_segments": 2
+  },
+  {
+    "net": "USB_CONN_D-",
+    "layer": "F.Cu",
+    "before_segments": 5,
+    "after_segments": 2
+  },
+  {
+    "net": "USB_CONN_D-",
+    "layer": "B.Cu",
+    "before_segments": 12,
+    "after_segments": 4
+  },
+  {
+    "net": "USB_CONN_D+",
+    "layer": "F.Cu",
+    "before_segments": 12,
+    "after_segments": 2
+  },
+  {
+    "net": "USB_CONN_D+",
+    "layer": "B.Cu",
+    "before_segments": 12,
+    "after_segments": 4
+  },
+  {
+    "net": "BOOT1",
+    "layer": "F.Cu",
+    "before_segments": 26,
+    "after_segments": 6
+  },
+  {
+    "net": "USB_SENSE",
+    "layer": "F.Cu",
+    "before_segments": 19,
+    "after_segments": 2
+  },
+  {
+    "net": "USB_SENSE",
+    "layer": "F.Cu",
+    "before_segments": 3,
+    "after_segments": 2
+  },
+  {
+    "net": "USB_SENSE",
+    "layer": "F.Cu",
+    "before_segments": 4,
+    "after_segments": 2
+  },
+  {
+    "net": "USB_SENSE",
+    "layer": "F.Cu",
+    "before_segments": 14,
+    "after_segments": 6
+  },
+  {
+    "net": "USB_SENSE",
+    "layer": "B.Cu",
+    "before_segments": 11,
+    "after_segments": 6
+  },
+  {
+    "net": "USB_SENSE",
+    "layer": "B.Cu",
+    "before_segments": 51,
+    "after_segments": 8
+  },
+  {
+    "net": "Net-(J10-CC1)",
+    "layer": "F.Cu",
+    "before_segments": 25,
+    "after_segments": 8
+  },
+  {
+    "net": "Net-(J10-CC2)",
+    "layer": "F.Cu",
+    "before_segments": 9,
+    "after_segments": 6
+  }
+]

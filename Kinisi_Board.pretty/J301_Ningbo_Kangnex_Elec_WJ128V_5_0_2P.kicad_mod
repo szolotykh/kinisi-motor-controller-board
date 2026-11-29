@@ -1,0 +1,244 @@
+(footprint "J301_Ningbo_Kangnex_Elec_WJ128V_5_0_2P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J301"
+		(at 2.8 6.1 0)
+		(layer "F.Fab")
+		(uuid "b5539207-3c13-4428-980b-f114881532c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "M1_CONN"
+		(at 0.5 -6 0)
+		(layer "F.Fab")
+		(uuid "583d8bb4-25ab-4c3a-aaec-037238d52bc1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "266b7667-d627-44f5-9e65-c6b377d3b473")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "617ed4e8-bdc7-4771-9a68-a81429eb1a49")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property ki_fp_filters "*_AMASS_XT30UPB-M_1x02_P5.0mm_Vertical *_Ningbo_Kangnex_Elec_WJ128V_5_0_2P")
+	(sheetname "/Brushed motor and encoders/")
+	(sheetfile "brushed_motors_and_encoders.kicad_sch")
+	(zone_connect 2)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4.3 -4.2)
+		(end -4.3 -3.4)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "601ff3ee-9215-4239-8193-373d13e8b143")
+	)
+	(fp_line
+		(start -4.3 -4.2)
+		(end -3.5 -4.2)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c4bba893-46f0-412a-a9ba-9eb98693bf1f")
+	)
+	(fp_line
+		(start -4.3 4.6)
+		(end -4.3 3.8)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "61cbab35-401b-4d0c-b4e2-dee3dd9ad849")
+	)
+	(fp_line
+		(start -4.3 4.6)
+		(end -3.5 4.6)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bcef4cb3-f67a-4195-8a69-403dee433894")
+	)
+	(fp_line
+		(start 4.3 -4.2)
+		(end 3.5 -4.2)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f5479027-8e8a-4450-a159-df04cdc0c6f8")
+	)
+	(fp_line
+		(start 4.3 -4.2)
+		(end 4.3 -3.4)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7c465610-fa5b-463f-9780-62eb68779723")
+	)
+	(fp_line
+		(start 4.3 4.6)
+		(end 3.5 4.6)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d394d73c-d8a7-485c-9afa-a25cdfe34fec")
+	)
+	(fp_line
+		(start 4.3 4.6)
+		(end 4.3 3.8)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e630ba31-7537-4d75-81f0-d3863a253a7a")
+	)
+	(fp_rect
+		(start -5.85 -5.65)
+		(end 5.85 5.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a07e8566-b13c-4851-bdd7-dee052225a8b")
+	)
+	(fp_line
+		(start -5 -5)
+		(end 5 -5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4f054e29-d884-4ad0-a49e-366b1931b3d2")
+	)
+	(fp_line
+		(start -5 5)
+		(end 5 5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ce845a9e-6b70-4d74-9af5-09d1e409275e")
+	)
+	(fp_line
+		(start -5 5.3)
+		(end -5 -5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e1e859e2-317b-4e09-a304-71160fb66968")
+	)
+	(fp_line
+		(start 5 -5)
+		(end 5 5.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3d2642b9-6c60-4eba-bc1e-3721848ca025")
+	)
+	(fp_line
+		(start 5 -5)
+		(end 5.6 -5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fa8a95ac-ed90-441c-b1d2-04ae6a6848e7")
+	)
+	(fp_line
+		(start 5 5.3)
+		(end -5 5.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b8e0d74f-fa19-4d8d-a80b-e6a520b0bd50")
+	)
+	(fp_line
+		(start 5.6 -5)
+		(end 5.6 5.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fabf5699-0306-410f-8f17-c11b1f778464")
+	)
+	(fp_line
+		(start 5.6 5.3)
+		(end 5 5.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "56e8ca2f-3b2e-45f4-9247-6d0862bf58d9")
+	)
+	(pad "1" thru_hole rect
+		(at -2.5 0 90)
+		(size 2.8 2.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4dbc2a67-402e-40b2-81ed-fdccc73c1ccd")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 2.8 2.8)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c78bba9b-6294-433d-bdfe-46892cb7c7e9")
+	)
+	(embedded_fonts no)
+)

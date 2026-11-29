@@ -1,0 +1,159 @@
+{
+  "bottom_components": [],
+  "inner_layer_tracks": 0,
+  "inner_plane_nets": {
+    "In1.Cu": [
+      "+3V3"
+    ],
+    "In2.Cu": [
+      "GND"
+    ]
+  },
+  "added_vias_by_net": {
+    "+5V": 6,
+    "GND": 9,
+    "USB_CONN_D-": 2,
+    "USB_CONN_D+": 2,
+    "USB_SENSE": 4
+  },
+  "added_vias": [
+    {
+      "net": "+5V",
+      "x_mm": 136.4,
+      "y_mm": 69.2,
+      "purpose": "Outer-layer bridge across the existing USB/reset/CC routing; three pairs."
+    },
+    {
+      "net": "+5V",
+      "x_mm": 136.2,
+      "y_mm": 65.35,
+      "purpose": "Outer-layer bridge across the existing USB/reset/CC routing; three pairs."
+    },
+    {
+      "net": "+5V",
+      "x_mm": 136.4,
+      "y_mm": 70.75,
+      "purpose": "Outer-layer bridge across the existing USB/reset/CC routing; three pairs."
+    },
+    {
+      "net": "+5V",
+      "x_mm": 138.75,
+      "y_mm": 65.35,
+      "purpose": "Outer-layer bridge across the existing USB/reset/CC routing; three pairs."
+    },
+    {
+      "net": "+5V",
+      "x_mm": 131.45,
+      "y_mm": 69.1,
+      "purpose": "Outer-layer bridge across the existing USB/reset/CC routing; three pairs."
+    },
+    {
+      "net": "+5V",
+      "x_mm": 129.2,
+      "y_mm": 71.35,
+      "purpose": "Outer-layer bridge across the existing USB/reset/CC routing; three pairs."
+    },
+    {
+      "net": "GND",
+      "x_mm": 134.2,
+      "y_mm": 70.9,
+      "purpose": "Connect local top ground copper to the GND plane: U3, R105, three ceramics and four bulk capacitors."
+    },
+    {
+      "net": "GND",
+      "x_mm": 172.5,
+      "y_mm": 101.3,
+      "purpose": "Connect local top ground copper to the GND plane: U3, R105, three ceramics and four bulk capacitors."
+    },
+    {
+      "net": "GND",
+      "x_mm": 147.3,
+      "y_mm": 101.3,
+      "purpose": "Connect local top ground copper to the GND plane: U3, R105, three ceramics and four bulk capacitors."
+    },
+    {
+      "net": "GND",
+      "x_mm": 159.9,
+      "y_mm": 101.3,
+      "purpose": "Connect local top ground copper to the GND plane: U3, R105, three ceramics and four bulk capacitors."
+    },
+    {
+      "net": "GND",
+      "x_mm": 133.8,
+      "y_mm": 68.1,
+      "purpose": "Connect local top ground copper to the GND plane: U3, R105, three ceramics and four bulk capacitors."
+    },
+    {
+      "net": "GND",
+      "x_mm": 173.65,
+      "y_mm": 92.55,
+      "purpose": "Connect local top ground copper to the GND plane: U3, R105, three ceramics and four bulk capacitors."
+    },
+    {
+      "net": "GND",
+      "x_mm": 185.0,
+      "y_mm": 101.3,
+      "purpose": "Connect local top ground copper to the GND plane: U3, R105, three ceramics and four bulk capacitors."
+    },
+    {
+      "net": "GND",
+      "x_mm": 160.4,
+      "y_mm": 92.5,
+      "purpose": "Connect local top ground copper to the GND plane: U3, R105, three ceramics and four bulk capacitors."
+    },
+    {
+      "net": "GND",
+      "x_mm": 186.25,
+      "y_mm": 92.55,
+      "purpose": "Connect local top ground copper to the GND plane: U3, R105, three ceramics and four bulk capacitors."
+    },
+    {
+      "net": "USB_CONN_D-",
+      "x_mm": 131.6,
+      "y_mm": 70.05,
+      "purpose": "Connect the duplicated USB-C D- contacts on B.Cu; one pair."
+    },
+    {
+      "net": "USB_CONN_D-",
+      "x_mm": 131.7,
+      "y_mm": 71.65,
+      "purpose": "Connect the duplicated USB-C D- contacts on B.Cu; one pair."
+    },
+    {
+      "net": "USB_CONN_D+",
+      "x_mm": 132.1,
+      "y_mm": 72.6,
+      "purpose": "Connect the duplicated USB-C D+ contacts on B.Cu; one pair."
+    },
+    {
+      "net": "USB_CONN_D+",
+      "x_mm": 132.0,
+      "y_mm": 70.85,
+      "purpose": "Connect the duplicated USB-C D+ contacts on B.Cu; one pair."
+    },
+    {
+      "net": "USB_SENSE",
+      "x_mm": 138.5,
+      "y_mm": 70.0,
+      "purpose": "Outer-layer bridges across the reset trace and MCU fanout; two pairs."
+    },
+    {
+      "net": "USB_SENSE",
+      "x_mm": 172.65,
+      "y_mm": 76.8,
+      "purpose": "Outer-layer bridges across the reset trace and MCU fanout; two pairs."
+    },
+    {
+      "net": "USB_SENSE",
+      "x_mm": 138.75,
+      "y_mm": 63.65,
+      "purpose": "Outer-layer bridges across the reset trace and MCU fanout; two pairs."
+    },
+    {
+      "net": "USB_SENSE",
+      "x_mm": 137.6,
+      "y_mm": 66.75,
+      "purpose": "Outer-layer bridges across the reset trace and MCU fanout; two pairs."
+    }
+  ]
+}

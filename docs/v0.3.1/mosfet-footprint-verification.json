@@ -1,0 +1,930 @@
+{
+  "result": "PASS",
+  "datasheet": "https://www.ti.com/lit/ds/symlink/csd18540q5b.pdf",
+  "revision": "SLPS488B",
+  "pages": [
+    1,
+    8,
+    9
+  ],
+  "board_sha256": "04771efd1f57f1c2b45af0dd9036f47bcc5932eafbf5d73e0fceba9cd8623b54",
+  "footprint_sha256": "c1114c4bbb3a3bb986627aba3ef806f9a155b7bae834dc9c1c725f183087b8ee",
+  "library_pads": [
+    {
+      "number": "",
+      "xy": [
+        -2.758,
+        -1.905
+      ],
+      "size": [
+        1.072,
+        0.562
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        -2.758,
+        -0.635
+      ],
+      "size": [
+        1.072,
+        0.562
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        -2.758,
+        0.635
+      ],
+      "size": [
+        1.072,
+        0.562
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        -2.758,
+        1.905
+      ],
+      "size": [
+        1.072,
+        0.562
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        -0.05,
+        -1.569
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        -0.05,
+        -0.523
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        -0.05,
+        0.523
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        -0.05,
+        1.569
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        1.594,
+        -1.569
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        1.594,
+        -0.523
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        1.594,
+        0.523
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        1.594,
+        1.569
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        2.91,
+        -1.905
+      ],
+      "size": [
+        0.766,
+        0.508
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        2.91,
+        -0.635
+      ],
+      "size": [
+        0.766,
+        0.508
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        2.91,
+        0.635
+      ],
+      "size": [
+        0.766,
+        0.508
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        2.91,
+        1.905
+      ],
+      "size": [
+        0.766,
+        0.508
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "1",
+      "xy": [
+        -2.77,
+        -1.905
+      ],
+      "size": [
+        1.372,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": ""
+    },
+    {
+      "number": "2",
+      "xy": [
+        -2.77,
+        -0.635
+      ],
+      "size": [
+        1.372,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": ""
+    },
+    {
+      "number": "3",
+      "xy": [
+        -2.77,
+        0.635
+      ],
+      "size": [
+        1.372,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": ""
+    },
+    {
+      "number": "4",
+      "xy": [
+        -2.77,
+        1.905
+      ],
+      "size": [
+        1.372,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": ""
+    },
+    {
+      "number": "5",
+      "xy": [
+        0.941,
+        0.0
+      ],
+      "size": [
+        3.85,
+        4.52
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": ""
+    },
+    {
+      "number": "5",
+      "xy": [
+        3.161,
+        -1.905
+      ],
+      "size": [
+        0.59,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": ""
+    },
+    {
+      "number": "5",
+      "xy": [
+        3.161,
+        -0.635
+      ],
+      "size": [
+        0.59,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": ""
+    },
+    {
+      "number": "5",
+      "xy": [
+        3.161,
+        0.635
+      ],
+      "size": [
+        0.59,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": ""
+    },
+    {
+      "number": "5",
+      "xy": [
+        3.161,
+        1.905
+      ],
+      "size": [
+        0.59,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": ""
+    }
+  ],
+  "board_pads": [
+    {
+      "number": "",
+      "xy": [
+        135.595,
+        106.908
+      ],
+      "size": [
+        1.072,
+        0.562
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        136.865,
+        106.908
+      ],
+      "size": [
+        1.072,
+        0.562
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        138.135,
+        106.908
+      ],
+      "size": [
+        1.072,
+        0.562
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        139.405,
+        106.908
+      ],
+      "size": [
+        1.072,
+        0.562
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        135.931,
+        104.2
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        136.977,
+        104.2
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        138.023,
+        104.2
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        139.069,
+        104.2
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        135.931,
+        102.556
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        136.977,
+        102.556
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        138.023,
+        102.556
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        139.069,
+        102.556
+      ],
+      "size": [
+        1.294,
+        0.746
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        135.595,
+        101.24
+      ],
+      "size": [
+        0.766,
+        0.508
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        136.865,
+        101.24
+      ],
+      "size": [
+        0.766,
+        0.508
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        138.135,
+        101.24
+      ],
+      "size": [
+        0.766,
+        0.508
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "",
+      "xy": [
+        139.405,
+        101.24
+      ],
+      "size": [
+        0.766,
+        0.508
+      ],
+      "layers": [
+        "F.Paste"
+      ],
+      "net": ""
+    },
+    {
+      "number": "1",
+      "xy": [
+        135.595,
+        106.92
+      ],
+      "size": [
+        1.372,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": "VIN_FUSED"
+    },
+    {
+      "number": "2",
+      "xy": [
+        136.865,
+        106.92
+      ],
+      "size": [
+        1.372,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": "VIN_FUSED"
+    },
+    {
+      "number": "3",
+      "xy": [
+        138.135,
+        106.92
+      ],
+      "size": [
+        1.372,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": "VIN_FUSED"
+    },
+    {
+      "number": "4",
+      "xy": [
+        139.405,
+        106.92
+      ],
+      "size": [
+        1.372,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": "Net-(Q201-G)"
+    },
+    {
+      "number": "5",
+      "xy": [
+        137.5,
+        103.209
+      ],
+      "size": [
+        3.85,
+        4.52
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": "VMOTORS"
+    },
+    {
+      "number": "5",
+      "xy": [
+        135.595,
+        100.989
+      ],
+      "size": [
+        0.59,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": "VMOTORS"
+    },
+    {
+      "number": "5",
+      "xy": [
+        136.865,
+        100.989
+      ],
+      "size": [
+        0.59,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": "VMOTORS"
+    },
+    {
+      "number": "5",
+      "xy": [
+        138.135,
+        100.989
+      ],
+      "size": [
+        0.59,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": "VMOTORS"
+    },
+    {
+      "number": "5",
+      "xy": [
+        139.405,
+        100.989
+      ],
+      "size": [
+        0.59,
+        0.71
+      ],
+      "layers": [
+        "F.Cu",
+        "F.Mask"
+      ],
+      "net": "VMOTORS"
+    }
+  ],
+  "graphics": [
+    {
+      "layer": "F.Silkscreen",
+      "start": [
+        -3.5,
+        -2.63
+      ],
+      "end": [
+        -2.75,
+        -2.63
+      ]
+    },
+    {
+      "layer": "F.Silkscreen",
+      "start": [
+        2.5,
+        -2.63
+      ],
+      "end": [
+        -2.5,
+        -2.63
+      ]
+    },
+    {
+      "layer": "F.Silkscreen",
+      "start": [
+        2.5,
+        2.63
+      ],
+      "end": [
+        -2.5,
+        2.63
+      ]
+    },
+    {
+      "layer": "F.Courtyard",
+      "start": [
+        -3.75,
+        -2.85
+      ],
+      "end": [
+        3.75,
+        -2.85
+      ]
+    },
+    {
+      "layer": "F.Courtyard",
+      "start": [
+        -3.75,
+        2.85
+      ],
+      "end": [
+        -3.75,
+        -2.85
+      ]
+    },
+    {
+      "layer": "F.Courtyard",
+      "start": [
+        3.75,
+        -2.85
+      ],
+      "end": [
+        3.75,
+        2.85
+      ]
+    },
+    {
+      "layer": "F.Courtyard",
+      "start": [
+        3.75,
+        2.85
+      ],
+      "end": [
+        -3.75,
+        2.85
+      ]
+    },
+    {
+      "layer": "F.Fab",
+      "start": [
+        -3.1,
+        -2.6
+      ],
+      "end": [
+        3.1,
+        -2.6
+      ]
+    },
+    {
+      "layer": "F.Fab",
+      "start": [
+        -3.1,
+        2.6
+      ],
+      "end": [
+        -3.1,
+        -2.6
+      ]
+    },
+    {
+      "layer": "F.Fab",
+      "start": [
+        3.1,
+        -2.6
+      ],
+      "end": [
+        3.1,
+        2.6
+      ]
+    },
+    {
+      "layer": "F.Fab",
+      "start": [
+        3.1,
+        2.6
+      ],
+      "end": [
+        -3.1,
+        2.6
+      ]
+    }
+  ],
+  "assembly": {
+    "Designator": "Q201",
+    "Value": "CSD18540Q5B",
+    "Footprint": "Q201_TI_CSD18540Q5B",
+    "Mid X": "14.500000",
+    "Mid Y": "-48.650000",
+    "Rotation": "90.000000",
+    "Layer": "top"
+  },
+  "nearest_via_drill_edge_to_pad_mm": 0.316,
+  "checks": [
+    "9 copper primitives match TI dimension transcription",
+    "16 independent paste apertures match TI dimensions",
+    "Paste apertures inside copper union",
+    "Saved board geometry matches library at +90 degrees",
+    "Source, gate and drain nets correct",
+    "No via drill intersects Q201 copper",
+    "Assembly CSV rotation matches saved board"
+  ],
+  "notes": [
+    "TI rounded stencil dimensions sum to 6.587 mm versus the labelled 6.586 mm overall; retained individual dimensions (1 micrometre difference).",
+    "F.Fab is a conservative 6.2 x 5.2 mm outline, enclosing the 6.1 x 5.1 mm maximum body. Courtyard is 7.5 x 5.7 mm."
+  ]
+}
