@@ -1,0 +1,507 @@
+Processing genericSTM32F405RG (platform: ststm32; board: genericSTM32F405RG; framework: stm32cube)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/ststm32/genericSTM32F405RG.html
+PLATFORM: ST STM32 (19.7.0) > STM32F405RG (128k RAM. 1024k Flash)
+HARDWARE: STM32F405RGT6 168MHz, 128KB RAM, 1MB Flash
+DEBUG: Current (stlink) External (blackmagic, jlink, stlink)
+PACKAGES:
+ - framework-stm32cubef4 @ 1.28.1
+ - tool-ldscripts-ststm32 @ 0.2.0
+ - tool-openocd @ 2.1100.211028 (11.0)
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 64 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- hardware
+|-- FreeRTOS
+|-- utils
+|-- libcontrollers
+|-- usb
+Building in release mode
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_adc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_adc_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_can.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_cec.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_cortex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_crc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_cryp.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_cryp_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_dac.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_dac_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_dcmi.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_dcmi_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_dfsdm.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_dma.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_dma2d.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_dma_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_dsi.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_eth.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_exti.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_flash.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_flash_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_flash_ramfunc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_fmpi2c.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_fmpi2c_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_fmpsmbus.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_fmpsmbus_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_gpio.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_hash.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_hash_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_hcd.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_i2c.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_i2c_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_i2s.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_i2s_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_irda.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_iwdg.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_lptim.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_ltdc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_ltdc_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_mmc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_nand.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_nor.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_pccard.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_pcd.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_pcd_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_pwr.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_pwr_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_qspi.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_rcc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_rcc_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_rng.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_rtc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_rtc_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_sai.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_sai_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_sd.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_sdram.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_smartcard.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_smbus.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_spdifrx.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_spi.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_sram.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_tim.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_tim_ex.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_uart.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_usart.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_hal_wwdg.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_adc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_crc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_dac.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_dma.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_dma2d.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_exti.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_fmc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_fmpi2c.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_fsmc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_gpio.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_i2c.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_lptim.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_pwr.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_rcc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_rng.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_rtc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_sdmmc.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_spi.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_tim.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_usart.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_usb.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkHALDriver\Src\stm32f4xx_ll_utils.o
+Compiling .pio\build\genericSTM32F405RG\lib766\utils\message_queue.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\cmsis_os2.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\croutine.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\event_groups.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\heap_4.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\list.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\port.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\queue.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\stream_buffer.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\tasks.o
+Compiling .pio\build\genericSTM32F405RG\lib0bd\FreeRTOS\timers.o
+Compiling .pio\build\genericSTM32F405RG\libcc1\hardware\hardware_i2c.o
+Compiling .pio\build\genericSTM32F405RG\libcc1\hardware\hw_encoder.o
+Compiling .pio\build\genericSTM32F405RG\libcc1\hardware\hw_gpio.o
+Compiling .pio\build\genericSTM32F405RG\libcc1\hardware\hw_motor.o
+Compiling .pio\build\genericSTM32F405RG\libcc1\hardware\hw_timers.o
+Compiling .pio\build\genericSTM32F405RG\libcc4\libcontrollers\loop_frequency.o
+Compiling .pio\build\genericSTM32F405RG\libcc4\libcontrollers\pid_controller.o
+Compiling .pio\build\genericSTM32F405RG\libfe6\AUDIO\usbd_audio.o
+lib\utils\src\message_queue.c: In function 'enqueue_multi':
+lib\utils\src\message_queue.c:38:18: warning: unused variable 'i' [-Wunused-variable]
+     unsigned int i = 0;
+                  ^
+Compiling .pio\build\genericSTM32F405RG\lib373\CCID\usbd_ccid.o
+Compiling .pio\build\genericSTM32F405RG\lib373\CCID\usbd_ccid_cmd.o
+Compiling .pio\build\genericSTM32F405RG\lib3a9\CDC_ECM\usbd_cdc_ecm.o
+Compiling .pio\build\genericSTM32F405RG\lib505\CDC_RNDIS\usbd_cdc_rndis.o
+Compiling .pio\build\genericSTM32F405RG\lib6a8\CustomHID\usbd_customhid.o
+Compiling .pio\build\genericSTM32F405RG\libbeb\DFU\usbd_dfu.o
+Compiling .pio\build\genericSTM32F405RG\libb7f\HID\usbd_hid.o
+Compiling .pio\build\genericSTM32F405RG\libb53\MSC\usbd_msc.o
+Compiling .pio\build\genericSTM32F405RG\libb53\MSC\usbd_msc_bot.o
+Compiling .pio\build\genericSTM32F405RG\libb53\MSC\usbd_msc_data.o
+Compiling .pio\build\genericSTM32F405RG\libb53\MSC\usbd_msc_scsi.o
+Compiling .pio\build\genericSTM32F405RG\lib3b3\MTP\usbd_mtp.o
+Compiling .pio\build\genericSTM32F405RG\lib3b3\MTP\usbd_mtp_opt.o
+Compiling .pio\build\genericSTM32F405RG\lib3b3\MTP\usbd_mtp_storage.o
+lib\hardware\hardware_i2c.c: In function 'HAL_I2C_SlaveRxCpltCallback':
+lib\hardware\hardware_i2c.c:104:39: warning: pointer targets in passing argument 2 of 'enqueue' differ in signedness [-Wpointer-sign]
+             enqueue(&I2CCommandQueue, i2c_message_buffer);
+                                       ^~~~~~~~~~~~~~~~~~
+In file included from lib\hardware\hardware_i2c.c:6:0:
+lib\utils\src/message_queue.h:32:5: note: expected 'char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+ int enqueue(message_queue_t *queue, char *message);
+     ^~~~~~~
+Compiling .pio\build\genericSTM32F405RG\libfc2\Printer\usbd_printer.o
+lib\hardware\hw_encoder.c: In function 'initialize_encoder_timer':
+lib\hardware\hw_encoder.c:119:3: warning: implicit declaration of function 'Error_Handler'; did you mean 'FMC_IRQHandler'? [-Wimplicit-function-declaration]
+   Error_Handler();
+   ^~~~~~~~~~~~~
+   FMC_IRQHandler
+Compiling .pio\build\genericSTM32F405RG\lib33f\VIDEO\usbd_video.o
+lib\hardware\hw_encoder.c: In function 'HAL_TIM_Encoder_MspDeInit':
+lib\hardware\hw_encoder.c:178:9: warning: implicit declaration of function 'rcc_tim_clk_disable'; did you mean 'rcc_tim_clk_enable'? [-Wimplicit-function-declaration]
+         rcc_tim_clk_disable(encoder_configuration.timer);
+         ^~~~~~~~~~~~~~~~~~~
+         rcc_tim_clk_enable
+Compiling .pio\build\genericSTM32F405RG\libd80\CompositeBuilder\usbd_composite_builder.o
+lib\hardware\hw_motor.c: In function 'init_motor_timer':
+lib\hardware\hw_motor.c:167:13: warning: implicit declaration of function 'Error_Handler'; did you mean 'FMC_IRQHandler'? [-Wimplicit-function-declaration]
+             Error_Handler();
+             ^~~~~~~~~~~~~
+             FMC_IRQHandler
+lib\hardware\hw_encoder.c: In function 'get_encoder_info':
+lib\hardware\hw_encoder.c:139:9: warning: 'encoder_configuration' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  return encoder_configuration;
+         ^~~~~~~~~~~~~~~~~~~~~
+Compiling .pio\build\genericSTM32F405RG\libc93\Core\usbd_core.o
+Compiling .pio\build\genericSTM32F405RG\libc93\Core\usbd_ctlreq.o
+Compiling .pio\build\genericSTM32F405RG\libc93\Core\usbd_ioreq.o
+Compiling .pio\build\genericSTM32F405RG\lib5df\CDC\usbd_cdc.o
+Compiling .pio\build\genericSTM32F405RG\lib8ec\usb\usb_device.o
+Compiling .pio\build\genericSTM32F405RG\lib8ec\usb\usbd_cdc_if.o
+Compiling .pio\build\genericSTM32F405RG\lib8ec\usb\usbd_conf.o
+Compiling .pio\build\genericSTM32F405RG\lib8ec\usb\usbd_desc.o
+Compiling .pio\build\genericSTM32F405RG\src\clock_configuration.o
+Compiling .pio\build\genericSTM32F405RG\src\command_handler.o
+Compiling .pio\build\genericSTM32F405RG\src\commands_manager.o
+Compiling .pio\build\genericSTM32F405RG\src\controllers_manager.o
+Compiling .pio\build\genericSTM32F405RG\src\encoder_odometry.o
+Compiling .pio\build\genericSTM32F405RG\src\main.o
+Compiling .pio\build\genericSTM32F405RG\src\odometry_integrator.o
+Compiling .pio\build\genericSTM32F405RG\src\odometry_manager.o
+Compiling .pio\build\genericSTM32F405RG\src\os_interface_freertos.o
+Compiling .pio\build\genericSTM32F405RG\src\platform.o
+Compiling .pio\build\genericSTM32F405RG\src\platform_common.o
+Compiling .pio\build\genericSTM32F405RG\src\platform_differential.o
+Compiling .pio\build\genericSTM32F405RG\src\platform_mecanum.o
+Compiling .pio\build\genericSTM32F405RG\src\platform_omni.o
+Compiling .pio\build\genericSTM32F405RG\src\utils.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkCMSISDevice\gcc\startup_stm32f405xx.o
+Compiling .pio\build\genericSTM32F405RG\FrameworkCMSISDevice\system_stm32f4xx.o
+lib\usb\usb_device.c: In function 'MX_USB_DEVICE_Init':
+lib\usb\usb_device.c:74:5: warning: implicit declaration of function 'Error_Handler'; did you mean 'FMC_IRQHandler'? [-Wimplicit-function-declaration]
+     Error_Handler();
+     ^~~~~~~~~~~~~
+     FMC_IRQHandler
+lib\usb\usbd_cdc_if.c: In function 'CDC_Receive_FS':
+lib\usb\usbd_cdc_if.c:274:32: warning: pointer targets in passing argument 2 of 'enqueue_multi' differ in signedness [-Wpointer-sign]
+   enqueue_multi(&CommandQueue, Buf, len);
+                                ^~~
+In file included from include/main.h:7:0,
+                 from lib\usb\usbd_cdc_if.c:24:
+lib\utils\src/message_queue.h:35:5: note: expected 'char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+ int enqueue_multi(message_queue_t *queue, char *messages, unsigned int length);
+     ^~~~~~~~~~~~~
+src\clock_configuration.c: In function 'SystemClock_Config':
+src\clock_configuration.c:28:5: warning: implicit declaration of function 'Error_Handler'; did you mean 'FMC_IRQHandler'? [-Wimplicit-function-declaration]
+     Error_Handler();
+     ^~~~~~~~~~~~~
+     FMC_IRQHandler
+src\commands_manager.c:16:0: warning: "MESSAGE_QUEUE_MAX_STR_LENGTH" redefined
+ #define MESSAGE_QUEUE_MAX_STR_LENGTH sizeof(controller_command_t) + 1
+
+In file included from include/commands_manager.h:6:0,
+                 from src\commands_manager.c:4:
+lib\utils\src/message_queue.h:10:0: note: this is the location of the previous definition
+ #define MESSAGE_QUEUE_MAX_STR_LENGTH 50
+
+src\controllers_manager.c: In function 'StartControllerTask':
+src\controllers_manager.c:80:22: warning: unused variable 'seq_update' [-Wunused-variable]
+         unsigned int seq_update = 0;
+                      ^~~~~~~~~~
+src\controllers_manager.c:72:18: warning: unused variable 'seq' [-Wunused-variable]
+     unsigned int seq = 0;
+                  ^~~
+Archiving .pio\build\genericSTM32F405RG\libFrameworkCMSISDevice.a
+Linking .pio\build\genericSTM32F405RG\firmware.elf
+Checking size .pio\build\genericSTM32F405RG\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  24.2% (used 31760 bytes from 131072 bytes)
+Flash: [          ]   4.8% (used 50088 bytes from 1048576 bytes)
+Building .pio\build\genericSTM32F405RG\firmware.bin
+========================= [SUCCESS] Took 3.10 seconds =========================
+
+Processing genericSTM32F405RG_v0_3_1 (platform: ststm32; board: genericSTM32F405RG; framework: stm32cube)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/ststm32/genericSTM32F405RG.html
+PLATFORM: ST STM32 (19.7.0) > STM32F405RG (128k RAM. 1024k Flash)
+HARDWARE: STM32F405RGT6 168MHz, 128KB RAM, 1MB Flash
+DEBUG: Current (stlink) External (blackmagic, jlink, stlink)
+PACKAGES:
+ - framework-stm32cubef4 @ 1.28.1
+ - tool-ldscripts-ststm32 @ 0.2.0
+ - tool-openocd @ 2.1100.211028 (11.0)
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 64 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- hardware
+|-- FreeRTOS
+|-- utils
+|-- libcontrollers
+|-- usb
+Building in release mode
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_adc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_adc_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_can.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_cec.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_cortex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_crc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_cryp.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_cryp_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_dac.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_dac_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_dcmi.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_dcmi_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_dfsdm.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_dma.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_dma2d.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_dma_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_dsi.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_eth.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_exti.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_flash.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_flash_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_flash_ramfunc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_fmpi2c.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_fmpi2c_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_fmpsmbus.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_fmpsmbus_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_gpio.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_hash.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_hash_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_hcd.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_i2c.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_i2c_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_i2s.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_i2s_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_irda.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_iwdg.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_lptim.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_ltdc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_ltdc_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_mmc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_nand.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_nor.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_pccard.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_pcd.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_pcd_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_pwr.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_pwr_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_qspi.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_rcc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_rcc_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_rng.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_rtc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_rtc_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_sai.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_sai_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_sd.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_sdram.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_smartcard.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_smbus.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_spdifrx.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_spi.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_sram.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_tim.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_tim_ex.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_uart.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_usart.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_hal_wwdg.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_adc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_crc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_dac.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_dma.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_dma2d.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_exti.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_fmc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_fmpi2c.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_fsmc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_gpio.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_i2c.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_lptim.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_pwr.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_rcc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_rng.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_rtc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_sdmmc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_spi.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_tim.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_usart.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_usb.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkHALDriver\Src\stm32f4xx_ll_utils.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib766\utils\message_queue.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\cmsis_os2.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\croutine.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\event_groups.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\heap_4.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\list.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\port.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\queue.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\stream_buffer.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\tasks.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib0bd\FreeRTOS\timers.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libcc1\hardware\hardware_i2c.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libcc1\hardware\hw_encoder.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libcc1\hardware\hw_gpio.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libcc1\hardware\hw_motor.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libcc1\hardware\hw_timers.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libcc4\libcontrollers\loop_frequency.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libcc4\libcontrollers\pid_controller.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libfe6\AUDIO\usbd_audio.o
+lib\utils\src\message_queue.c: In function 'enqueue_multi':
+lib\utils\src\message_queue.c:38:18: warning: unused variable 'i' [-Wunused-variable]
+     unsigned int i = 0;
+                  ^
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib373\CCID\usbd_ccid.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib373\CCID\usbd_ccid_cmd.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib3a9\CDC_ECM\usbd_cdc_ecm.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib505\CDC_RNDIS\usbd_cdc_rndis.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib6a8\CustomHID\usbd_customhid.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libbeb\DFU\usbd_dfu.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libb7f\HID\usbd_hid.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libb53\MSC\usbd_msc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libb53\MSC\usbd_msc_bot.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libb53\MSC\usbd_msc_data.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libb53\MSC\usbd_msc_scsi.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib3b3\MTP\usbd_mtp.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib3b3\MTP\usbd_mtp_opt.o
+lib\hardware\hardware_i2c.c: In function 'HAL_I2C_SlaveRxCpltCallback':
+lib\hardware\hardware_i2c.c:104:39: warning: pointer targets in passing argument 2 of 'enqueue' differ in signedness [-Wpointer-sign]
+             enqueue(&I2CCommandQueue, i2c_message_buffer);
+                                       ^~~~~~~~~~~~~~~~~~
+In file included from lib\hardware\hardware_i2c.c:6:0:
+lib\utils\src/message_queue.h:32:5: note: expected 'char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+ int enqueue(message_queue_t *queue, char *message);
+     ^~~~~~~
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib3b3\MTP\usbd_mtp_storage.o
+lib\hardware\hw_encoder.c: In function 'initialize_encoder_timer':
+lib\hardware\hw_encoder.c:119:3: warning: implicit declaration of function 'Error_Handler'; did you mean 'FMC_IRQHandler'? [-Wimplicit-function-declaration]
+   Error_Handler();
+   ^~~~~~~~~~~~~
+   FMC_IRQHandler
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libfc2\Printer\usbd_printer.o
+lib\hardware\hw_encoder.c: In function 'HAL_TIM_Encoder_MspDeInit':
+lib\hardware\hw_encoder.c:178:9: warning: implicit declaration of function 'rcc_tim_clk_disable'; did you mean 'rcc_tim_clk_enable'? [-Wimplicit-function-declaration]
+         rcc_tim_clk_disable(encoder_configuration.timer);
+         ^~~~~~~~~~~~~~~~~~~
+         rcc_tim_clk_enable
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib33f\VIDEO\usbd_video.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libd80\CompositeBuilder\usbd_composite_builder.o
+lib\hardware\hw_motor.c: In function 'init_motor_timer':
+lib\hardware\hw_motor.c:167:13: warning: implicit declaration of function 'Error_Handler'; did you mean 'FMC_IRQHandler'? [-Wimplicit-function-declaration]
+             Error_Handler();
+             ^~~~~~~~~~~~~
+             FMC_IRQHandler
+lib\hardware\hw_encoder.c: In function 'get_encoder_info':
+lib\hardware\hw_encoder.c:139:9: warning: 'encoder_configuration' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  return encoder_configuration;
+         ^~~~~~~~~~~~~~~~~~~~~
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libc93\Core\usbd_core.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libc93\Core\usbd_ctlreq.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\libc93\Core\usbd_ioreq.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib5df\CDC\usbd_cdc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib8ec\usb\usb_device.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib8ec\usb\usbd_cdc_if.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib8ec\usb\usbd_conf.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\lib8ec\usb\usbd_desc.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\clock_configuration.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\command_handler.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\commands_manager.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\controllers_manager.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\encoder_odometry.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\main.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\odometry_integrator.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\odometry_manager.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\os_interface_freertos.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\platform.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\platform_common.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\platform_differential.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\platform_mecanum.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\platform_omni.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\src\utils.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkCMSISDevice\gcc\startup_stm32f405xx.o
+Compiling .pio\build\genericSTM32F405RG_v0_3_1\FrameworkCMSISDevice\system_stm32f4xx.o
+lib\usb\usb_device.c: In function 'MX_USB_DEVICE_Init':
+lib\usb\usb_device.c:74:5: warning: implicit declaration of function 'Error_Handler'; did you mean 'FMC_IRQHandler'? [-Wimplicit-function-declaration]
+     Error_Handler();
+     ^~~~~~~~~~~~~
+     FMC_IRQHandler
+lib\usb\usbd_cdc_if.c: In function 'CDC_Receive_FS':
+lib\usb\usbd_cdc_if.c:274:32: warning: pointer targets in passing argument 2 of 'enqueue_multi' differ in signedness [-Wpointer-sign]
+   enqueue_multi(&CommandQueue, Buf, len);
+                                ^~~
+In file included from include/main.h:7:0,
+                 from lib\usb\usbd_cdc_if.c:24:
+lib\utils\src/message_queue.h:35:5: note: expected 'char *' but argument is of type 'uint8_t * {aka unsigned char *}'
+ int enqueue_multi(message_queue_t *queue, char *messages, unsigned int length);
+     ^~~~~~~~~~~~~
+src\clock_configuration.c: In function 'SystemClock_Config':
+src\clock_configuration.c:28:5: warning: implicit declaration of function 'Error_Handler'; did you mean 'FMC_IRQHandler'? [-Wimplicit-function-declaration]
+     Error_Handler();
+     ^~~~~~~~~~~~~
+     FMC_IRQHandler
+src\commands_manager.c:16:0: warning: "MESSAGE_QUEUE_MAX_STR_LENGTH" redefined
+ #define MESSAGE_QUEUE_MAX_STR_LENGTH sizeof(controller_command_t) + 1
+
+In file included from include/commands_manager.h:6:0,
+                 from src\commands_manager.c:4:
+lib\utils\src/message_queue.h:10:0: note: this is the location of the previous definition
+ #define MESSAGE_QUEUE_MAX_STR_LENGTH 50
+
+src\controllers_manager.c: In function 'StartControllerTask':
+src\controllers_manager.c:80:22: warning: unused variable 'seq_update' [-Wunused-variable]
+         unsigned int seq_update = 0;
+                      ^~~~~~~~~~
+src\controllers_manager.c:72:18: warning: unused variable 'seq' [-Wunused-variable]
+     unsigned int seq = 0;
+                  ^~~
+Archiving .pio\build\genericSTM32F405RG_v0_3_1\libFrameworkCMSISDevice.a
+Linking .pio\build\genericSTM32F405RG_v0_3_1\firmware.elf
+Checking size .pio\build\genericSTM32F405RG_v0_3_1\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  24.2% (used 31760 bytes from 131072 bytes)
+Flash: [          ]   4.8% (used 50104 bytes from 1048576 bytes)
+Building .pio\build\genericSTM32F405RG_v0_3_1\firmware.bin
+========================= [SUCCESS] Took 2.75 seconds =========================
+
+Environment                Status    Duration
+-------------------------  --------  ------------
+genericSTM32F405RG         SUCCESS   00:00:03.096
+genericSTM32F405RG_v0_3_1  SUCCESS   00:00:02.746
+========================= 2 succeeded in 00:00:05.842 =========================
+
+********************************************************************************
+There is a new version 6.2.0 of PlatformIO available.
+Please upgrade it via `platformio upgrade` or `python -m pip install -U platformio` command.
+Changes: https://docs.platformio.org/en/latest/history.html
+********************************************************************************

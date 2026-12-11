@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-11-30T02:21:10.486446-08:00",
+  "kicad_version": "10.0.6",
+  "sources_sha256": {
+    "brushed_motors_and_encoders.kicad_sch": "95139289c503c6324aa67ec0e4a78c480c19be2696288bf5a9bc9356ba88ff77",
+    "input_protection.kicad_sch": "b7827861a0781485de180f554ff34e695c806350fa3db844a84e9cb5309ad3c3",
+    "memory.kicad_sch": "4c31a4175b61e89bf630ef8d291eb6b4b210cb9d6e8b3d1c31b2a97371bed037",
+    "power.kicad_sch": "49b0fcef00b9608f5a78da17228df7a1e06aa1018f66dd21285029d7890f6ebd",
+    "smart_motor_controller.kicad_dru": "ef5811e0020ca936464674f8d35867c7e30c5dfcba2268fc352c2a277f902b86",
+    "smart_motor_controller.kicad_pcb": "2d757453f963fe645112894d96770e110900e2d164ac708a9f95319ea94e61e9",
+    "smart_motor_controller.kicad_pro": "7d45d0a25b341b611fccbeeaa530afa452a92a5d8cd5bacdd2846d776c2e4a20",
+    "smart_motor_controller.kicad_sch": "baa904650a7e2f78f7ee3f7bde52491242bc2acc3c822fded5b9aeec0d892b35",
+    "usb.kicad_sch": "bcb464de43797a2bdc05e83cca9d40bf3831605a8a1d1858478c8c0eb51cd052"
+  },
+  "outputs_sha256": {
+    "kinisi.zip": "9e76ef0c56e78153edb7119bf9b48133d7361af29d2300c85747cd58a3949f54",
+    "smart_motor_controller-B_Cu.gbr": "0e1f08d3b2ddf4947d5676ba38b9fac8e8743698f9aa98479afd611d70bbd322",
+    "smart_motor_controller-B_Mask.gbr": "b2cdc995df6b21ee9af0078be146489154a870ea33ccc32d60585c7a97042c8f",
+    "smart_motor_controller-B_Paste.gbr": "80013f7ab9c8f17349e14fa3c839c56f40d77f55873f8fcd76de1123f9a8099d",
+    "smart_motor_controller-B_Silkscreen.gbr": "a01dec9f55458310036f5f9429a3bf875800345f2fe4ccd0612685494d7d91a2",
+    "smart_motor_controller-BOM.csv": "b32ff6587691add60ff06ce0f1637bf64281f94aa8a8edd694718ecf29d2fe61",
+    "smart_motor_controller-Edge_Cuts.gbr": "67af3600f021d75cc4972b0d0558633c4318af1fcb119c41ee994744f16c778b",
+    "smart_motor_controller-F_Cu.gbr": "e43d4ad54ddafb4dfb92201302fa5c5ef8e4fa1c20022b88814239c73572e2ac",
+    "smart_motor_controller-F_Mask.gbr": "f846582696c37009f762b97e812dbff1abd967b45b4b477eb48cc9d9dc806244",
+    "smart_motor_controller-F_Paste.gbr": "553568ce2a05cf7b806a852089f703adcf9f6f921fd6516c19d752c31d6552c7",
+    "smart_motor_controller-F_Silkscreen.gbr": "8b2df45a2456e6a9e8a26d3a9a6e4fb4943164bde1710901df11f9c1b41c1648",
+    "smart_motor_controller-In1_Cu.gbr": "414a2f0c1133f06df129052e24dace3e9160660b3415129cad9f53937e9f249f",
+    "smart_motor_controller-In2_Cu.gbr": "87d7955e7ac4e562d299078dcafb78240443f656ffc424e244ec762dd67ce60b",
+    "smart_motor_controller-job.gbrjob": "e7a00d0392563bc98a6f0b078f0596f82fcd267cfa4ef04871d44e5d6182f3ce",
+    "smart_motor_controller-NPTH.drl": "1ad46b80e58af2b78bf6b87cdf5b83d3af23ab6b8850a584f4496b38ff490e8d",
+    "smart_motor_controller-PTH.drl": "c3318b7dc2aecdaa0904adf6231049748ed983baafda09b6ad6805de010b0c39",
+    "smart_motor_controller-SMD-pos.csv": "7ee44ce7765071a2d5665ce3aa343b51644f5690d3619f2559b9713a848e0295"
+  },
+  "bom_groups": 44,
+  "smd_references": 83,
+  "checks": {
+    "drc": {
+      "reported_issues": 0,
+      "ignored_checks": [
+        {
+          "description": "Footprint has no courtyard defined",
+          "key": "missing_courtyard"
+        },
+        {
+          "description": "Track endpoint not centered on via",
+          "key": "track_not_centered_on_via"
+        },
+        {
+          "description": "Tuning profile track geometries",
+          "key": "tuning_profile_track_geometries"
+        },
+        {
+          "description": "Footprint doesn't match symbol's footprint filters",
+          "key": "footprint_filters_mismatch"
+        },
+        {
+          "description": "Silkscreen clearance",
+          "key": "silk_overlap"
+        },
+        {
+          "description": "Text height out of range",
+          "key": "text_height"
+        },
+        {
+          "description": "PTH inside courtyard",
+          "key": "pth_inside_courtyard"
+        },
+        {
+          "description": "NPTH inside courtyard",
+          "key": "npth_inside_courtyard"
+        },
+        {
+          "description": "Footprint component type doesn't match footprint pads",
+          "key": "footprint_type_mismatch"
+        }
+      ]
+    },
+    "erc": {
+      "reported_issues": 0,
+      "ignored_checks": [
+        {
+          "description": "Global label only appears once in the schematic",
+          "key": "single_global_label"
+        },
+        {
+          "description": "Four connection points are joined together",
+          "key": "four_way_junction"
+        },
+        {
+          "description": "Assigned footprint doesn't match footprint filters",
+          "key": "footprint_filter"
+        }
+      ]
+    }
+  },
+  "zone_fill": "Saved PCB zone fill; CAD files are not rewritten",
+  "placement_origin": "KiCad drill/place origin with component FT offsets",
+  "inventory_rechecked": false,
+  "assembly_preview_verified": false
+}

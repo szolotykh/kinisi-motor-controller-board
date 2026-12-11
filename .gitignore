@@ -28,6 +28,10 @@ fp-info-cache
 
 # Archives
 *.zip
+!manufacturing/kinisi.zip
+
+# Python exporter cache
+__pycache__/
 
 # KiCad lock files
 *.lck

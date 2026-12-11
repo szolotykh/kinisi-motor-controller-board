@@ -1,0 +1,40 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-19T21:08:17",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/54a8299a-8af5-4797-a59a-a6e866f823f7",
+            "violations": []
+        },
+        {
+            "path": "/power/",
+            "uuid_path": "/54a8299a-8af5-4797-a59a-a6e866f823f7/00000000-0000-0000-0000-0000608f63ea",
+            "violations": []
+        },
+        {
+            "path": "/Brushed motor and encoders/",
+            "uuid_path": "/54a8299a-8af5-4797-a59a-a6e866f823f7/00000000-0000-0000-0000-000060a3e5c0",
+            "violations": []
+        },
+        {
+            "path": "/USB-C / VBUS sense/",
+            "uuid_path": "/54a8299a-8af5-4797-a59a-a6e866f823f7/64293081-c640-4b95-a305-01211d6c649f",
+            "violations": []
+        },
+        {
+            "path": "/Input protection/",
+            "uuid_path": "/54a8299a-8af5-4797-a59a-a6e866f823f7/6f3cfceb-52a4-5b53-a567-bd4731b6da33",
+            "violations": []
+        }
+    ],
+    "source": "smart_motor_controller.kicad_sch"
+}

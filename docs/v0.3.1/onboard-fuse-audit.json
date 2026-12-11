@@ -1,0 +1,64 @@
+{
+  "pcb_sha256": "d10a0ff66661b53ea3cc7ee03a39165e2705f50e03c0c0780c2db991aac30a0f",
+  "footprints": 89,
+  "original_footprints_preserved": true,
+  "changed_component_positions": [
+    "D1",
+    "D2",
+    "C201",
+    "C202",
+    "C203",
+    "C204",
+    "C205",
+    "C206",
+    "C207",
+    "L201",
+    "R201",
+    "R202",
+    "R203",
+    "D201",
+    "C101",
+    "3.3V201",
+    "SW103",
+    "U201",
+    "D101",
+    "C209",
+    "R102",
+    "C208",
+    "Q201",
+    "U202"
+  ],
+  "planes": {
+    "In1.Cu": [
+      "+3V3"
+    ],
+    "In2.Cu": [
+      "GND"
+    ]
+  },
+  "inner_signal_tracks": 0,
+  "bottom_components": 0,
+  "new_via_centers_in_smd_pads": [],
+  "non_45_segments": [],
+  "all_board_pads_match_schematic_netlist": true,
+  "new_vias": 18,
+  "via_count": 191,
+  "changed_via_drills_in_smd_pads": [],
+  "holder": {
+    "part": "Keystone 3568",
+    "lcsc": "C5249699",
+    "hole_pitch_mm": [
+      9.92,
+      3.4
+    ],
+    "finished_drill_mm": 1.78,
+    "copper_pad_diameter_mm": 2.78,
+    "body_mm": [
+      16.0,
+      6.74
+    ],
+    "manufacturer_min_hole_mm": 1.6
+  },
+  "fuse_input_net": "VIN_RAW",
+  "fuse_output_net": "VIN_FUSED"
+}

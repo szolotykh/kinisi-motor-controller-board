@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-09-17T06:11:45.021976+00:00",
+  "pages_visually_inspected": 5,
+  "erc_findings": 0,
+  "protection_and_supply_pin_checks": 23,
+  "external_fuse_excluded_from_pcb_and_assembly_bom": true,
+  "schematic_sha256": {
+    "brushed_motors_and_encoders.kicad_sch": "b664476b6305a4fd56d7561aa11c39dfa706a6daacfd3186dff8e869b6d4b80e",
+    "input_protection.kicad_sch": "9b3af71bc31c976928cf8f81b48e154c5adbb004b07f20ac38bbc32008c82211",
+    "power.kicad_sch": "98621be0fbfe2441579d533e0d5fb3dcb3096c57bf2687067233b08db17461d6",
+    "smart_motor_controller.kicad_sch": "067429737783fab74b79bb611d7da781eed7121d48a3945fc21fd8a8b57a33f2",
+    "usb.kicad_sch": "e4843add7a12d0cfb9f1ff257d9c17b04245cf258b016823aa11cf5a63020151"
+  },
+  "pdf_sha256": "c202a5965cb93e330fa7a382e8661036caf702b84734e1a8495d376e8362c626"
+}

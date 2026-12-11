@@ -1,0 +1,40 @@
+{
+  "pcb_sha256": "04771efd1f57f1c2b45af0dd9036f47bcc5932eafbf5d73e0fceba9cd8623b54",
+  "footprints": 88,
+  "original_footprints_preserved": true,
+  "changed_component_positions": [
+    "D1",
+    "D2",
+    "C201",
+    "C202",
+    "C203",
+    "C204",
+    "C205",
+    "C206",
+    "C207",
+    "L201",
+    "R201",
+    "R202",
+    "R203",
+    "D201",
+    "3.3V201",
+    "U201",
+    "D101",
+    "R102"
+  ],
+  "planes": {
+    "In1.Cu": [
+      "+3V3"
+    ],
+    "In2.Cu": [
+      "GND"
+    ]
+  },
+  "inner_signal_tracks": 0,
+  "bottom_components": 0,
+  "new_via_centers_in_smd_pads": [],
+  "non_45_segments": [],
+  "all_board_pads_match_schematic_netlist": true,
+  "new_vias": 46,
+  "via_count": 186
+}
