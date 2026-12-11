@@ -1,4 +1,4 @@
-# Manufacturing files — v0.3.1, checked 2026-09-27
+# Manufacturing files — Kinisi Nano V1.0 (v0.3.1)
 
 All current fabrication and assembly files are in this directory. Upload these
 three files to JLCPCB:
@@ -13,6 +13,18 @@ The individual Gerbers, drill files and Gerber job file are also here.
 `manual-assembly.csv` and `separate-purchase.csv` describe parts fitted manually;
 they are not the JLCPCB SMD BOM. `stock-check.json` records the dated inventory
 check. Historical packages under `production/` are not current order files.
+
+### QR code and serial number
+
+The 5 × 5 mm solid square on the back silkscreen below the SWD header marks the
+QR position. In JLCPCB's **Mark on PCB** options, select **2D barcode & Number**,
+**QR code**, **5 × 5 mm**, and **Specify Position**. Set the prefix to `KN10`
+for the **Kinisi Nano V1.0** model printed on the board. Remove the random
+unique-number field and start the first run at `0001`. For unit `0001`, the
+QR code reads `KN100001` and the text beneath it reads `0001`. Check the
+starting value on subsequent orders to avoid reusing serials. Select **Confirm
+Production File** and check the back-side marking before fabrication.
+[JLCPCB marking guide](https://jlcpcb.com/help/article/how-to-mark-on-pcb)
 
 ### Regenerate the complete package
 
@@ -43,7 +55,7 @@ script; the existing inventory report keeps its original timestamp.
 
 Run the exporter regression checks with `python -B -m unittest discover -s tests`.
 
-The SMD BOM and SMD-pos files contain the same 71 top-side references (40 BOM
+The SMD BOM and SMD-pos files contain the same 83 top-side references (44 BOM
 groups). These are the only order BOM and placement CSVs in the repository.
 Eleven through-hole components are listed separately in manual-assembly.csv.
 
@@ -53,7 +65,7 @@ C209, C301, C303, C305 and C307 use YAGEO
 Consolidated values, footprints and placement offsets are retained. The earlier stock
 report checked C282519; availability of the restored C14663 has not been rechecked.
 
-The planned order is **five boards with JLCPCB SMD assembly**: 355 fitted SMD
+The planned order is **five boards with JLCPCB SMD assembly**: 415 fitted SMD
 parts before assembly attrition, including 20 motor drivers and 20 shunts.
 Purchase five fuse holders, five 10 A inserts and five 15 A inserts separately;
 only five inserts are fitted at a time. Quantities in separate-purchase.csv are
@@ -71,7 +83,7 @@ and may not print legibly. Confirm the fabrication preview before ordering.
 Current PCB DRC, schematic parity, and ERC report zero violations and
 unconnected items with saved zone fill. The project DRC setup ignores some
 silkscreen and text-height checks. The SMD placement CSV was regenerated from
-the saved PCB; all 71 placements were checked against the source coordinates
+the saved PCB; all 83 placements were checked against the source coordinates
 and saved component offsets. Supplier-specific rotation and position
 corrections are read from component fields as documented below. Sixty
 0.20 mm tracks were widened to 0.25 mm, a USB
@@ -182,7 +194,7 @@ documented assembler acceptance of the existing paste/thermal-via pattern.
 The CAD dielectric table is not an approved JLCPCB stackup.
 
 The final order preview must confirm five usable J10/C5184243 USB connectors,
-all other parts plus attrition, and pin 1/polarity/rotation of all 71 SMD parts.
+all other parts plus attrition, and pin 1/polarity/rotation of all 83 SMD parts.
 The live JLCPCB inventory check on 2026-09-27 found zero available order quantity
 for J10/C3020560 and U2/C15742 despite nonzero catalog stock. The final selected
 parts are J10/C5184243 (3,782 available on recheck) and U2/C2054141
@@ -266,5 +278,5 @@ R301-R304 now specify C2074770 (Panasonic ERJ-6DSFR10V, 0.1 ohm, 0.5 W, 0805).
 R305-R312 use one 1.2 kohm / 1 kohm 0402 VREF divider per driver, using C25862
 and C11702. Both divider types were checked in stock on 2026-11-17; the shunt
 snapshot is dated 2026-11-14. Allocation is not reserved. The current export contains
-42 BOM groups and 79 SMD placements. See the
+44 BOM groups and 83 SMD placements. See the
 [current-limit notes](../docs/v0.3.1/current-limit.md).
